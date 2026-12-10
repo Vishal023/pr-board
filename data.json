@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T06:57:26.447Z",
-  "generatedIst": "10/12/2026, 12:27:26 IST",
+  "generatedAt": "2026-12-10T06:58:15.572Z",
+  "generatedIst": "10/12/2026, 12:28:15 IST",
   "source": {
     "patchUpdated": "2026-12-10 11:38 IST",
     "channel": "#pr-reviews",
@@ -308,7 +308,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T06:00:49Z",
+        "updatedAt": "2026-12-10T06:57:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -319,19 +319,19 @@
       },
       "story": "IO-246763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4_r2",
+      "status": "NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "Atul Goel / celigo-atul",
-      "vishalReview": "COMMENTED 6257277481 at 36dc43b (2 inline + reply 4854144934 on CodeRabbit 4853368108 + general nit 7546177484)",
+      "vishalReview": "COMMENTED 6275223082 at a80d648 (r2: reply 4868637156 on alias 4854144544 + reply 4868637360 on Kanwer 4855774551)",
       "openComments": [
-        "minor: stub SQS deleteQueueOnConnectionCleanup + assert 500 in rollback error test (registeredConnections.test.js:2271)",
-        "minor: primary-read reject returns 500 not original 404 — align description (reply on CodeRabbit :290)",
-        "minor: lookup-cache alias re-read can miss on retry path (:289)",
-        "nit: topics lack test; stub helper description says once-or-every but only every-time"
+        "nit: topics case still missing; stub helper description still says once-or-every (issue 7546177484)",
+        "waiting: integrator-models follow-up for autoCreateLookupCacheAliases primary read + link on IO-246763 (thread 4854144544)",
+        "waiting: Atul reply on Kanwer Major rollback-catch contract (thread 4855774551)",
+        "hold: Jenkins Unit_Testing_ red on base 042eb9a5 — approve when green on this head"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
       "isDraft": false,
-      "hold": null
+      "hold": "ci_failing"
     },
     {
       "kind": "inbound",
@@ -791,7 +791,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T06:00:49Z",
+        "updatedAt": "2026-12-10T06:57:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -804,7 +804,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEW_RUNNING",
+      "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089"
     },
