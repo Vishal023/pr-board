@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:25:19.434Z",
-  "generatedIst": "10/12/2026, 09:55:19 IST",
+  "generatedAt": "2026-12-10T04:42:54.843Z",
+  "generatedIst": "10/12/2026, 10:12:54 IST",
   "source": {
     "patchUpdated": "2026-12-10 09:23 IST",
     "channel": "#pr-reviews",
@@ -9,11 +9,11 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 6,
-    "inbound": 13,
+    "inbound": 14,
     "authoredUnwatched": 3,
-    "waitingOnMe": 7,
-    "waitingOnOthers": 9,
-    "drafts": 6
+    "waitingOnMe": 8,
+    "waitingOnOthers": 10,
+    "drafts": 5
   },
   "outbound": [
     {
@@ -245,6 +245,42 @@
     {
       "kind": "inbound",
       "pr": {
+        "key": "celigo/resource-management#6420",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6420,
+        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
+        "url": "https://github.com/celigo/resource-management/pull/6420",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-10T04:41:21Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-246804",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
+      "status": "APPROVED",
+      "awaiting": "author-ci",
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira analysis 944512 under Saurabh Jain)",
+      "vishalReview": "APPROVED 6255629581 at 72c75d33471c8e4f3cee8ef9c65f1465e2fad7c2 (3 minor/nit inlines)",
+      "openComments": [
+        "minor: partial-copy flag write-back test (util.js:1896)",
+        "minor judgment: copies stay disabled after 422 (util.js:1929)",
+        "nit: spy restore try/finally (disableAndReinvite:1257)",
+        "minor: PR description still attempt-1 + #6424 overlap (review body)"
+      ],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
         "key": "celigo/design-docs#835",
         "owner": "celigo",
         "repo": "design-docs",
@@ -252,24 +288,24 @@
         "title": "IO-243444: Document cross-account stack sharing retirement",
         "url": "https://github.com/celigo/design-docs/pull/835",
         "state": "OPEN",
-        "isDraft": true,
+        "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-09T05:13:27Z",
+        "updatedAt": "2026-12-10T04:31:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
       },
       "story": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
-      "status": "HELD_DRAFT",
-      "awaiting": "ready_for_review",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4",
       "author": "Atul Goel / celigo-atul",
       "vishalReview": null,
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
-      "isDraft": true,
-      "hold": "draft"
+      "isDraft": false,
+      "hold": null
     },
     {
       "kind": "inbound",
@@ -284,18 +320,19 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-09T11:30:37Z",
+        "updatedAt": "2026-12-10T04:31:50Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
       "story": "IO-246763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
-      "status": "NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4_r2",
       "author": "Atul Goel / celigo-atul",
       "vishalReview": "COMMENTED 6257277481 at 36dc43b (2 inline + reply 4854144934 on CodeRabbit 4853368108 + general nit 7546177484)",
       "openComments": [
@@ -802,6 +839,33 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796799618390619"
     },
     {
+      "jira": "IO-243444",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
+      "pr": {
+        "key": "celigo/design-docs#835",
+        "owner": "celigo",
+        "repo": "design-docs",
+        "number": 835,
+        "title": "IO-243444: Document cross-account stack sharing retirement",
+        "url": "https://github.com/celigo/design-docs/pull/835",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": null,
+        "updatedAt": "2026-12-10T04:31:46Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEW_RUNNING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
+    },
+    {
       "jira": "IO-246763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
       "pr": {
@@ -815,11 +879,12 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-09T11:30:37Z",
+        "updatedAt": "2026-12-10T04:31:50Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -827,7 +892,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "NEEDS_ATTENTION",
+      "note": "REVIEW_RUNNING",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089"
     },
@@ -1033,6 +1098,35 @@
       "slackPermalink": null
     },
     {
+      "jira": "IO-246804",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
+      "pr": {
+        "key": "celigo/resource-management#6420",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6420,
+        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
+        "url": "https://github.com/celigo/resource-management/pull/6420",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-10T04:41:21Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "author"
+      ],
+      "mine": false,
+      "note": "4 open comment(s)",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
       "jira": "IO-234073",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-234073",
       "pr": {
@@ -1215,33 +1309,6 @@
     }
   ],
   "drafts": [
-    {
-      "jira": "IO-243444",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
-      "pr": {
-        "key": "celigo/design-docs#835",
-        "owner": "celigo",
-        "repo": "design-docs",
-        "number": 835,
-        "title": "IO-243444: Document cross-account stack sharing retirement",
-        "url": "https://github.com/celigo/design-docs/pull/835",
-        "state": "OPEN",
-        "isDraft": true,
-        "author": "celigo-atul",
-        "reviewDecision": null,
-        "updatedAt": "2026-12-09T05:13:27Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "waitingOn": [
-        "ready_for_review"
-      ],
-      "mine": false,
-      "note": "held as draft",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
-    },
     {
       "jira": "IO-234798",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-234798",
