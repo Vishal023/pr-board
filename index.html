@@ -6,90 +6,172 @@
   <title>PR board</title>
   <meta name="robots" content="noindex,nofollow" />
   <style>
-    body { font: 15px/1.5 system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; color: #111; }
-    h1 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
-    h2 { font-size: 14px; font-weight: 600; margin: 28px 0 8px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
-    .meta, .muted { color: #666; font-size: 13px; }
-    a { color: #06c; }
-    ul { margin: 0 0 8px; padding-left: 18px; }
-    li { margin: 6px 0; }
-    .state { color: #666; font-size: 13px; }
+    :root {
+      --bg: #ffffff;
+      --line: #e5e7eb;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --me: #b91c1c;
+      --others: #b45309;
+      --chip: #f3f4f6;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 64px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 16px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 18px; font-weight: 650; margin: 0; }
+    .meta { color: var(--muted); font-size: 13px; }
+    .meta a { color: var(--accent); text-decoration: none; }
+
+    .switch {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 4px 0 20px;
+    }
+    .switch button {
+      appearance: none;
+      border: 0;
+      background: var(--bg);
+      color: var(--muted);
+      padding: 10px 14px;
+      font: inherit;
+      cursor: pointer;
+      border-right: 1px solid var(--line);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .switch button:last-child { border-right: 0; }
+    .switch button.active { background: var(--chip); color: var(--text); font-weight: 600; }
+    .switch .count {
+      font-size: 12px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+    .switch .count.me { color: var(--me); border-color: #fecaca; }
+    .switch .count.others { color: var(--others); border-color: #fcd9a1; }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    .top { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; justify-content: space-between; }
+    .title { font-weight: 600; color: var(--text); text-decoration: none; }
+    .title:hover { color: var(--accent); }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      font-size: 12px;
+      border: 1px solid var(--line);
+      background: var(--chip);
+      border-radius: 999px;
+      padding: 2px 8px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .chip.me { color: var(--me); border-color: #fecaca; }
+    .chip.others { color: var(--others); border-color: #fcd9a1; }
+    .chip.merge { color: #166534; border-color: #bbf7d0; }
+    .links { margin-top: 6px; font-size: 13px; color: var(--muted); }
+    .links a { color: var(--accent); text-decoration: none; margin-right: 10px; }
+    .key { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; margin-right: 10px; }
+    .empty { color: var(--muted); padding: 24px 8px; text-align: center; }
     .err { color: #a00; }
   </style>
 </head>
 <body>
-  <h1>PR board</h1>
-  <p class="meta" id="meta">Loading…</p>
+  <div class="wrap">
+    <header>
+      <h1>PR board</h1>
+      <span class="meta" id="meta">Loading…</span>
+    </header>
 
-  <h2>My #pr-reviews <span class="muted" id="out-n"></span></h2>
-  <div id="outbound"></div>
+    <div class="switch" role="tablist">
+      <button type="button" class="active" data-tab="me">Waiting on me <span class="count me" id="n-me">0</span></button>
+      <button type="button" data-tab="others">Waiting on others <span class="count others" id="n-others">0</span></button>
+      <button type="button" data-tab="drafts">Drafts / unready <span class="count" id="n-drafts">0</span></button>
+    </div>
 
-  <h2>Sage inbound <span class="muted" id="in-n"></span></h2>
-  <div id="inbound"></div>
-
-  <h2>Open authored (unwatched) <span class="muted" id="uw-n"></span></h2>
-  <div id="unwatched"></div>
+    <main id="main"></main>
+  </div>
 
   <script>
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
       ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 
-    function prLine (pr, extra) {
-      const state = pr.state || (pr.isDraft ? 'DRAFT' : 'OPEN')
-      const decision = pr.reviewDecision && pr.reviewDecision !== 'REVIEW_REQUIRED'
-        ? ` · ${pr.reviewDecision}`
-        : (pr.reviewDecision === 'REVIEW_REQUIRED' ? ' · needs review' : '')
-      const humans = pr.humanReviews
-        ? ' · ' + Object.entries(pr.humanReviews).map(([k, v]) => `${k}: ${v}`).join(', ')
+    let data = null
+    let tab = 'me'
+
+    function card (item) {
+      const pr = item.pr || {}
+      const jira = item.jiraUrl
+        ? `<a href="${esc(item.jiraUrl)}" target="_blank" rel="noopener">${esc(item.jira)}</a>`
+        : (item.jira ? esc(item.jira) : '')
+      const slack = item.slackUrl
+        ? `<a href="${esc(item.slackUrl)}" target="_blank" rel="noopener">thread</a>`
         : ''
-      return `<li>
-        <a href="${esc(pr.url)}" target="_blank" rel="noopener">${esc(pr.title || pr.key)}</a>
-        <span class="state"> — ${esc(pr.key)} · ${esc(state)}${esc(decision)}${esc(humans)}${extra || ''}</span>
-      </li>`
+      const waiting = (item.waitingOn || []).map((w) => {
+        const cls = w === 'merge' ? 'merge' : (item.mine && !w.startsWith('merge') ? 'me' : 'others')
+        return `<span class="chip ${cls}">${esc(w)}</span>`
+      }).join('')
+      const note = item.note ? `<span class="chip">${esc(item.note)}</span>` : ''
+      return `
+        <div class="card">
+          <div class="top">
+            <a class="title" href="${esc(pr.url)}" target="_blank" rel="noopener">${esc(pr.title || pr.key)}</a>
+            <div class="chips">${waiting}${note}</div>
+          </div>
+          <div class="links">
+            <span class="key">${esc(pr.key)}</span>
+            ${jira}${slack}
+          </div>
+        </div>`
     }
 
-    function empty (msg) { return `<p class="muted">${esc(msg)}</p>` }
+    function render () {
+      const s = data.summary || {}
+      document.getElementById('n-me').textContent = s.waitingOnMe ?? 0
+      document.getElementById('n-others').textContent = s.waitingOnOthers ?? 0
+      document.getElementById('n-drafts').textContent = s.drafts ?? 0
+      document.getElementById('meta').innerHTML =
+        `Updated ${esc(data.generatedIst || data.generatedAt)} · <a href="data.json">data.json</a>`
+
+      const map = { me: data.waitingOnMe || [], others: data.waitingOnOthers || [], drafts: data.drafts || [] }
+      const rows = map[tab]
+      const main = document.getElementById('main')
+      main.innerHTML = rows.length
+        ? rows.map(card).join('')
+        : `<div class="empty">Nothing here.</div>`
+    }
+
+    document.querySelectorAll('.switch button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tab = btn.dataset.tab
+        document.querySelectorAll('.switch button').forEach((b) => b.classList.toggle('active', b === btn))
+        render()
+      })
+    })
 
     fetch('data.json?ts=' + Date.now())
       .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() })
-      .then((d) => {
-        document.getElementById('meta').innerHTML =
-          `Updated ${esc(d.generatedIst || d.generatedAt)} · <a href="data.json">data.json</a>`
-
-        const out = d.outbound || []
-        document.getElementById('out-n').textContent = `(${out.length})`
-        document.getElementById('outbound').innerHTML = out.length
-          ? out.map((row) => {
-              const head = [
-                row.jiraUrl ? `<a href="${esc(row.jiraUrl)}">${esc(row.jira)}</a>` : esc(row.jira || ''),
-                row.slackUrl ? `<a href="${esc(row.slackUrl)}">thread</a>` : null,
-                Object.values(row.reviewers || {}).join(', ') || null
-              ].filter(Boolean).join(' · ')
-              const items = (row.prs || []).map((p) => prLine(p)).join('')
-              return `<p class="muted">${head}</p><ul>${items}</ul>`
-            }).join('')
-          : empty('None')
-
-        const inn = d.inbound || []
-        document.getElementById('in-n').textContent = `(${inn.length})`
-        document.getElementById('inbound').innerHTML = inn.length
-          ? `<ul>${inn.map((row) => {
-              const pr = row.pr || {}
-              const extra = [
-                row.status ? ` · ${row.status}` : '',
-                row.awaiting ? ` · awaiting ${row.awaiting}` : '',
-                row.vishalReview ? ` · Vishal: ${row.vishalReview}` : ''
-              ].join('')
-              return prLine(pr, extra)
-            }).join('')}</ul>`
-          : empty('None')
-
-        const uw = d.authoredUnwatched || []
-        document.getElementById('uw-n').textContent = `(${uw.length})`
-        document.getElementById('unwatched').innerHTML = uw.length
-          ? `<ul>${uw.map((p) => prLine({ ...p, state: p.isDraft ? 'DRAFT' : 'OPEN' })).join('')}</ul>`
-          : empty('None')
-      })
+      .then((d) => { data = d; render() })
       .catch((e) => {
         document.getElementById('meta').innerHTML = `<span class="err">${esc(e.message)}</span>`
       })
