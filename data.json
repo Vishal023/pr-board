@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T05:42:26.292Z",
-  "generatedIst": "10/12/2026, 11:12:26 IST",
+  "generatedAt": "2026-12-10T05:52:10.752Z",
+  "generatedIst": "10/12/2026, 11:22:10 IST",
   "source": {
-    "patchUpdated": "2026-12-10 09:23 IST",
+    "patchUpdated": "2026-12-10 11:21 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -114,10 +114,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T05:42:08Z",
+          "updatedAt": "2026-12-10T05:46:37Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "kanwersingh": "COMMENTED"
+            "kanwersingh": "COMMENTED",
+            "celigo-atul": "APPROVED"
           },
           "live": true,
           "jira": "IO-247364",
@@ -653,7 +654,7 @@
       "title": "IO-243097: tech design to block personal email domains on Google sign-up",
       "url": "https://github.com/celigo/design-docs/pull/841",
       "isDraft": false,
-      "updatedAt": "2026-12-10T05:37:30Z"
+      "updatedAt": "2026-12-10T05:46:24Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -685,10 +686,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T05:42:08Z",
+        "updatedAt": "2026-12-10T05:46:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "APPROVED"
         },
         "live": true,
         "jira": "IO-247364",
@@ -699,7 +701,6 @@
         "pendingNote": "2026-12-10 09:07 IST: overnight behind 33 -> update-branch 634a9d5f (clean). nudge #3 Atul+Vineet ts 1796873858.532219. Next nudge #4 (cc Anusha) from 11:07 IST. Jenkins on new head pending."
       },
       "waitingOn": [
-        "Atul Goel",
         "Vineet Panwar"
       ],
       "mine": true,
@@ -1248,7 +1249,7 @@
         "title": "IO-243097: tech design to block personal email domains on Google sign-up",
         "url": "https://github.com/celigo/design-docs/pull/841",
         "isDraft": false,
-        "updatedAt": "2026-12-10T05:37:30Z"
+        "updatedAt": "2026-12-10T05:46:24Z"
       },
       "waitingOn": [
         "unknown"
