@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:01:53.872Z",
-  "generatedIst": "10/12/2026, 14:31:53 IST",
+  "generatedAt": "2026-12-10T09:13:57.332Z",
+  "generatedIst": "10/12/2026, 14:43:57 IST",
   "source": {
     "patchUpdated": "2026-12-10 14:31 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 14,
     "authoredUnwatched": 3,
-    "waitingOnMe": 6,
-    "waitingOnOthers": 9,
+    "waitingOnMe": 5,
+    "waitingOnOthers": 10,
     "drafts": 5
   },
   "outbound": [
@@ -236,7 +236,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T04:41:21Z",
+        "updatedAt": "2026-12-10T09:12:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -272,17 +272,18 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T05:12:20Z",
+        "updatedAt": "2026-12-10T09:12:56Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
       "story": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
-      "status": "NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "REVIEWING",
+      "awaiting": "re-review",
       "author": "Atul Goel / celigo-atul",
       "vishalReview": "COMMENTED 6274165382 at 5f2fccf3 (+5 replies on pr-agent threads)",
       "openComments": [
@@ -310,7 +311,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T08:59:31Z",
+        "updatedAt": "2026-12-10T09:12:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -321,19 +322,17 @@
       },
       "story": "IO-246763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4_r3",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Atul Goel / celigo-atul",
-      "vishalReview": "COMMENTED 6275223082 at a80d648 (r2: reply 4868637156 on alias 4854144544 + reply 4868637360 on Kanwer 4855774551)",
+      "vishalReview": "APPROVED 6276850665 at d8b565d (r3 CLEAN; alias reply 4869942488; Kanwer replies 4869942875/4869943189)",
       "openComments": [
-        "nit: topics case still missing; stub helper description still says once-or-every (issue 7546177484)",
-        "waiting: integrator-models follow-up for autoCreateLookupCacheAliases primary read + link on IO-246763 (thread 4854144544)",
-        "waiting: Atul reply on Kanwer Major rollback-catch contract (thread 4855774551)",
-        "hold: Jenkins Unit_Testing_ red on base 042eb9a5 — approve when green on this head"
+        "nit: stale once-or-every stub line in description (non-blocking)",
+        "note: Vishal023 cannot GraphQL-resolve review threads (FORBIDDEN) — Atul/Kanwer may resolve alias 4854144544"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
       "isDraft": false,
-      "hold": "ci_failing"
+      "hold": null
     },
     {
       "kind": "inbound",
@@ -771,40 +770,10 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T05:12:20Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "NEEDS_ATTENTION",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
-    },
-    {
-      "jira": "IO-246763",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
-      "pr": {
-        "key": "celigo/resource-management#6561",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6561,
-        "title": "IO-246763: Retry missed create-register existence read on primary and roll back orphans",
-        "url": "https://github.com/celigo/resource-management/pull/6561",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T08:59:31Z",
+        "updatedAt": "2026-12-10T09:12:56Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED",
           "celigo-atul": "COMMENTED"
         },
         "live": true
@@ -813,9 +782,9 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089"
+      "note": "REVIEWING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
     },
     {
       "jira": "IO-240384 (Bug, no parent Story)",
@@ -997,7 +966,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T04:41:21Z",
+        "updatedAt": "2026-12-10T09:12:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -1011,6 +980,37 @@
       "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-246763",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
+      "pr": {
+        "key": "celigo/resource-management#6561",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6561,
+        "title": "IO-246763: Retry missed create-register existence read on primary and roll back orphans",
+        "url": "https://github.com/celigo/resource-management/pull/6561",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-10T09:12:28Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089"
     },
     {
       "jira": "IO-234073",
