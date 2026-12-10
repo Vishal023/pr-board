@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:12:51.097Z",
-  "generatedIst": "10/12/2026, 09:42:51 IST",
+  "generatedAt": "2026-12-10T04:24:43.164Z",
+  "generatedIst": "10/12/2026, 09:54:43 IST",
   "source": {
     "patchUpdated": "2026-12-10 09:23 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 6,
-    "inbound": 14,
+    "inbound": 13,
     "authoredUnwatched": 3,
     "waitingOnMe": 7,
-    "waitingOnOthers": 10,
+    "waitingOnOthers": 9,
     "drafts": 6
   },
   "outbound": [
@@ -69,7 +69,7 @@
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-09T09:52:20Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "Vishal023": "APPROVED"
           },
@@ -305,45 +305,6 @@
         "nit: topics lack test; stub helper description says once-or-every but only every-time"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6398",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6398,
-        "title": "IO-246716: Ora auto-run saves flow, API and Tool updates",
-        "url": "https://github.com/celigo/resource-management/pull/6398",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-09T13:26:49Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "APPROVED",
-          "Vishal023": "APPROVED",
-          "vineetbro": "APPROVED",
-          "celigo-atul": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-246716",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246716",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "cursor[bot] / CORE_BUG_RESOLVER (Slack ask by Abin Madathil U08QZDKKSS1 / AbinMadathil07; Abin also APPROVED)",
-      "vishalReview": "APPROVED 6237692212 at f30cfbb (3 minor inlines + description note in body)",
-      "openComments": [
-        "minor: owner _userId filter untested (line 24)",
-        "minor judgment: stored vs body _integrationId on move (line 169)",
-        "minor pre-existing: orphan export/import + empty auto-run integration still dry-run (line 8)",
-        "minor: PR description PATCH 204 + rollback line (review body)"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796719430376089",
       "isDraft": false,
       "hold": null
     },
@@ -627,7 +588,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -658,7 +619,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -916,7 +877,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -945,7 +906,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1013,7 +974,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-09T09:52:20Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED"
         },
@@ -1070,38 +1031,6 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-246716",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246716",
-      "pr": {
-        "key": "celigo/resource-management#6398",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6398,
-        "title": "IO-246716: Ora auto-run saves flow, API and Tool updates",
-        "url": "https://github.com/celigo/resource-management/pull/6398",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-09T13:26:49Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "APPROVED",
-          "Vishal023": "APPROVED",
-          "vineetbro": "APPROVED",
-          "celigo-atul": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796719430376089",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796719430376089"
     },
     {
       "jira": "IO-234073",
