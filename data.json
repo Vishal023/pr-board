@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T08:42:47.500Z",
-  "generatedIst": "10/12/2026, 14:12:47 IST",
+  "generatedAt": "2026-12-10T08:43:40.873Z",
+  "generatedIst": "10/12/2026, 14:13:40 IST",
   "source": {
     "patchUpdated": "2026-12-10 14:12 IST",
     "channel": "#pr-reviews",
@@ -321,8 +321,8 @@
       },
       "story": "IO-246763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
-      "status": "NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4_r3",
       "author": "Atul Goel / celigo-atul",
       "vishalReview": "COMMENTED 6275223082 at a80d648 (r2: reply 4868637156 on alias 4854144544 + reply 4868637360 on Kanwer 4855774551)",
       "openComments": [
@@ -813,7 +813,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "NEEDS_ATTENTION",
+      "note": "REVIEW_RUNNING",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089"
     },
