@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:43:05.782Z",
-  "generatedIst": "10/12/2026, 15:13:05 IST",
+  "generatedAt": "2026-12-10T09:44:20.567Z",
+  "generatedIst": "10/12/2026, 15:14:20 IST",
   "source": {
     "patchUpdated": "2026-12-10 14:31 IST",
     "channel": "#pr-reviews",
@@ -272,7 +272,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T09:42:40Z",
+        "updatedAt": "2026-12-10T09:43:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -282,17 +282,19 @@
       },
       "story": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
-      "status": "REVIEWING",
-      "awaiting": "re-review",
+      "status": "NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "Atul Goel / celigo-atul",
-      "vishalReview": "COMMENTED 6274165382 at 5f2fccf3 (+5 replies on pr-agent threads)",
+      "vishalReview": "COMMENTED 6277310184 at 950f5bd (+thread replies; resolve GraphQL FORBIDDEN)",
       "openComments": [
-        "M1 R1 stop for pairs without live share / notice date (line 79, product)",
-        "M2 open decisions need owner+ticket (line 233/235)",
-        "M3 #835 vs #806 TD of record (line 13)",
-        "M4 R0 deploy/canary/rollback (line 189)",
-        "Product: UI/Help Center ownership",
-        "minors: Stack 2.0 principal, transfer error, validateStackId, error table, flag cold-start, S4 persist gate"
+        "N1 Important: drop/limit IO-243440 R0 gate (wrong #802 premise)",
+        "N2 Minor: how S1 loads enforceStackOwnership (EP/AE start)",
+        "N3 Minor+product: AC3 all-at-cutoff vs all-but-disabled at release",
+        "N4 Minor: #806 §9 enforce-early security note",
+        "N5 Minor: IO-247185 Closed unassigned",
+        "N6 Minor: MODELS_INVALID_STACK_OWNERSHIP + ROUTES_TEMPLATE_INVALID_STACK",
+        "N7 Minor inferred: IA publisher non-connector stacks",
+        "N8: sibling links still point at #806 filename"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "isDraft": false,
@@ -763,7 +765,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T09:42:40Z",
+        "updatedAt": "2026-12-10T09:43:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -775,7 +777,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEWING",
+      "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
     },
