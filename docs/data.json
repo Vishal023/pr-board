@@ -1,0 +1,732 @@
+{
+  "generatedAt": "2026-12-10T03:43:35.833Z",
+  "generatedIst": "10/12/2026, 09:13:35 IST",
+  "source": {
+    "patchUpdated": "2026-12-10 09:07 IST",
+    "channel": "#pr-reviews",
+    "channelId": "C0ABWSRC317"
+  },
+  "summary": {
+    "outboundPosts": 4,
+    "outboundOpenPrs": 6,
+    "inbound": 14,
+    "authoredUnwatched": 3
+  },
+  "outbound": [
+    {
+      "kind": "outbound",
+      "jira": "IO-246835",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246835",
+      "threadTs": "1796808915.528099",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099",
+      "postedIst": "2026-12-09 15:05",
+      "reviewers": {
+        "U0A66AGMJS0": "Atul Goel",
+        "U093DGB4L9M": "Kanwer Singh"
+      },
+      "trackers": {
+        "U0A66AGMJS0": "IO-247466",
+        "U093DGB4L9M": "IO-247467"
+      },
+      "prs": [
+        {
+          "key": "celigo/integrator-models#5054",
+          "owner": "celigo",
+          "repo": "integrator-models",
+          "number": 5054,
+          "title": "IO-246835: remove former owner env administrator copies on account ownership transfer",
+          "url": "https://github.com/celigo/integrator-models/pull/5054",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "app/cursor",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "updatedAt": "2026-12-09T11:59:22Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {
+            "Vishal023": "APPROVED",
+            "kanwersingh": "APPROVED"
+          },
+          "live": true,
+          "jira": "IO-246835",
+          "branch": "fix/IO-246835-transfer-env-shares",
+          "followUpOnly": true,
+          "notVishalAuthored": true,
+          "fixRounds": 0,
+          "pendingNote": "2026-12-09 15:26 IST. Agent Fix PR (cursor) posted by Vishal in #pr-reviews; Patch owns outbound follow-up only (not author). head on celigo — no fork push. Sibling PRs im#5054 + rm#6424. Reviewers Atul IO-247466, Kanwer"
+        },
+        {
+          "key": "celigo/resource-management#6424",
+          "owner": "celigo",
+          "repo": "resource-management",
+          "number": 6424,
+          "title": "IO-246835: propagate Production share delete and disable to env administrator copies",
+          "url": "https://github.com/celigo/resource-management/pull/6424",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "app/cursor",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "updatedAt": "2026-12-09T09:52:20Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {
+            "Vishal023": "APPROVED"
+          },
+          "live": true,
+          "jira": "IO-246835",
+          "branch": "fix/IO-246835-transfer-env-shares",
+          "followUpOnly": true,
+          "notVishalAuthored": true,
+          "fixRounds": 0,
+          "pendingNote": "2026-12-09 15:26 IST. Agent Fix PR (cursor) posted by Vishal in #pr-reviews; Patch owns outbound follow-up only (not author). head on celigo — no fork push. Sibling PRs im#5054 + rm#6424. Reviewers Atul IO-247466, Kanwer"
+        }
+      ],
+      "openCount": 2,
+      "waitingReview": true
+    },
+    {
+      "kind": "outbound",
+      "jira": "IO-241678",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-241678",
+      "threadTs": "1795405240.925999",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795405240925999",
+      "postedIst": "2026-11-23 09:10",
+      "reviewers": {
+        "U093DGB4L9M": "Kanwer Singh",
+        "U03N76BPH0R": "Vineet Panwar"
+      },
+      "trackers": {
+        "U093DGB4L9M": "IO-243492",
+        "U03N76BPH0R": "IO-243494"
+      },
+      "prs": [
+        {
+          "key": "celigo/integrator-api-specs#844",
+          "owner": "celigo",
+          "repo": "integrator-api-specs",
+          "number": 844,
+          "title": "IO-234798: document 404 for flows list filtered by an unknown integration",
+          "url": "https://github.com/celigo/integrator-api-specs/pull/844",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "Vishal023",
+          "reviewDecision": null,
+          "updatedAt": "2026-11-27T04:39:32Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {
+            "kanwersingh": "APPROVED",
+            "Vishal023": "COMMENTED"
+          },
+          "live": true,
+          "jira": "IO-234798",
+          "branch": "IO-234798-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
+          "fixRounds": 2,
+          "pendingNote": "2026-11-26 14:04 IST: unchanged."
+        },
+        {
+          "key": "celigo/integrator-api-specs#845",
+          "owner": "celigo",
+          "repo": "integrator-api-specs",
+          "number": 845,
+          "title": "IO-234799: document 404 for dependencies of an unknown resource id",
+          "url": "https://github.com/celigo/integrator-api-specs/pull/845",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "Vishal023",
+          "reviewDecision": null,
+          "updatedAt": "2026-11-27T04:39:32Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {
+            "kanwersingh": "APPROVED"
+          },
+          "live": true,
+          "jira": "IO-234799",
+          "branch": "IO-234799-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
+          "fixRounds": 2,
+          "pendingNote": "2026-11-26 14:04 IST: unchanged."
+        }
+      ],
+      "openCount": 2,
+      "waitingReview": true
+    },
+    {
+      "kind": "outbound",
+      "jira": "IO-247364",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247364",
+      "threadTs": "1796799618.390619",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796799618390619",
+      "postedIst": "2026-12-09 12:30",
+      "reviewers": {
+        "U0A66AGMJS0": "Atul Goel",
+        "U093DGB4L9M": "Kanwer Singh",
+        "U03N76BPH0R": "Vineet Panwar"
+      },
+      "trackers": {
+        "U0A66AGMJS0": "IO-247409",
+        "U093DGB4L9M": "IO-247410",
+        "U03N76BPH0R": "IO-247411"
+      },
+      "prs": [
+        {
+          "key": "celigo/authentication-service#1520",
+          "owner": "celigo",
+          "repo": "authentication-service",
+          "number": 1520,
+          "title": "IO-247364: SEC-054, SEC-041: enforce the disabled-account gate on agent and session paths",
+          "url": "https://github.com/celigo/authentication-service/pull/1520",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "Vishal023",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "updatedAt": "2026-12-10T03:40:58Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {
+            "kanwersingh": "COMMENTED"
+          },
+          "live": true,
+          "jira": "IO-247364",
+          "branch": "cursor/sec-disabled-gate-2027.1.1-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
+          "fixRounds": 0,
+          "pendingNote": "2026-12-10 09:07 IST: overnight behind 33 -> update-branch 634a9d5f (clean). nudge #3 Atul+Vineet ts 1796873858.532219. Next nudge #4 (cc Anusha) from 11:07 IST. Jenkins on new head pending."
+        }
+      ],
+      "openCount": 1,
+      "waitingReview": true
+    },
+    {
+      "kind": "outbound",
+      "jira": "IO-191119",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-191119",
+      "threadTs": null,
+      "slackUrl": null,
+      "postedIst": null,
+      "reviewers": {},
+      "trackers": {},
+      "prs": [
+        {
+          "key": "celigo/design-docs#750",
+          "owner": "celigo",
+          "repo": "design-docs",
+          "number": 750,
+          "title": "IO-191119: Test Case Framework technical design",
+          "url": "https://github.com/celigo/design-docs/pull/750",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "Vishal023",
+          "reviewDecision": null,
+          "updatedAt": "2026-12-09T04:18:45Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {
+            "kanwersingh": "COMMENTED",
+            "Vishal023": "COMMENTED",
+            "celigo-atul": "COMMENTED"
+          },
+          "live": true,
+          "jira": "IO-191119",
+          "branch": "cursor/io-191119-test-case-framework-cd0b",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
+          "fixRounds": 0,
+          "pendingNote": "2026-11-26 13:03 IST: unchanged."
+        }
+      ],
+      "openCount": 1,
+      "waitingReview": true
+    }
+  ],
+  "inbound": [
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/design-docs#835",
+        "owner": "celigo",
+        "repo": "design-docs",
+        "number": 835,
+        "title": "IO-243444: Document cross-account stack sharing retirement",
+        "url": "https://github.com/celigo/design-docs/pull/835",
+        "state": "OPEN",
+        "isDraft": true,
+        "author": "celigo-atul",
+        "reviewDecision": null,
+        "updatedAt": "2026-12-09T05:13:27Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-243444",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
+      "status": "HELD_DRAFT",
+      "awaiting": "ready_for_review",
+      "author": "Atul Goel / celigo-atul",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
+      "isDraft": true,
+      "hold": "draft"
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6561",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6561,
+        "title": "IO-246763: Retry missed create-register existence read on primary and roll back orphans",
+        "url": "https://github.com/celigo/resource-management/pull/6561",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-09T11:30:37Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-246763",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
+      "status": "NEEDS_ATTENTION",
+      "awaiting": "author",
+      "author": "Atul Goel / celigo-atul",
+      "vishalReview": "COMMENTED 6257277481 at 36dc43b (2 inline + reply 4854144934 on CodeRabbit 4853368108 + general nit 7546177484)",
+      "openComments": [
+        "minor: stub SQS deleteQueueOnConnectionCleanup + assert 500 in rollback error test (registeredConnections.test.js:2271)",
+        "minor: primary-read reject returns 500 not original 404 — align description (reply on CodeRabbit :290)",
+        "minor: lookup-cache alias re-read can miss on retry path (:289)",
+        "nit: topics lack test; stub helper description says once-or-every but only every-time"
+      ],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796803266069089",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6398",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6398,
+        "title": "IO-246716: Ora auto-run saves flow, API and Tool updates",
+        "url": "https://github.com/celigo/resource-management/pull/6398",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-09T13:26:49Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "AbinMadathil07": "APPROVED",
+          "Vishal023": "APPROVED",
+          "vineetbro": "APPROVED",
+          "celigo-atul": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-246716",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246716",
+      "status": "APPROVED",
+      "awaiting": "merge",
+      "author": "cursor[bot] / CORE_BUG_RESOLVER (Slack ask by Abin Madathil U08QZDKKSS1 / AbinMadathil07; Abin also APPROVED)",
+      "vishalReview": "APPROVED 6237692212 at f30cfbb (3 minor inlines + description note in body)",
+      "openComments": [
+        "minor: owner _userId filter untested (line 24)",
+        "minor judgment: stored vs body _integrationId on move (line 169)",
+        "minor pre-existing: orphan export/import + empty auto-run integration still dry-run (line 8)",
+        "minor: PR description PATCH 204 + rollback line (review body)"
+      ],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796719430376089",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/audit-service#198",
+        "owner": "celigo",
+        "repo": "audit-service",
+        "number": 198,
+        "title": "IO-233984: name the maximum in the invalid limit error",
+        "url": "https://github.com/celigo/audit-service/pull/198",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-10-22T08:37:24Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-234073",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-234073",
+      "status": "APPROVED",
+      "awaiting": "merge",
+      "author": "cursor[bot] (raised for Atul Goel U0A66AGMJS0 / celigo-atul; Slack ask by Atul)",
+      "vishalReview": "APPROVED 2026-10-21 IST at 83c8c94b (review 5594801562)",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792553405065359",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-models#4000",
+        "owner": "celigo",
+        "repo": "integrator-models",
+        "number": 4000,
+        "title": "IO-233951: exclude the tag itself from the tag-name uniqueness check",
+        "url": "https://github.com/celigo/integrator-models/pull/4000",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-10-22T03:55:21Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Muralidhar-Celigo": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-233951",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-233951",
+      "status": "APPROVED",
+      "awaiting": null,
+      "author": "Muralidhar Reddy Kanikireddy (Slack U08RVV8QTT8, GitHub Muralidhar-Celigo) — PR opened by cursor[bot] from the IO-233951 core-development-agents pipeline",
+      "vishalReview": "APPROVED 5609050474 at 3fef7ab8",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792580242667679",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#5340",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 5340,
+        "title": "IO-234835: align @celigo/emailer with integrator-models so ACCESSTOKEN_* templates load",
+        "url": "https://github.com/celigo/resource-management/pull/5340",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-10-27T11:40:20Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "AbinMadathil07": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-234835",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-234835",
+      "status": "APPROVED",
+      "awaiting": null,
+      "author": "Abin Madathil (Slack U08QZDKKSS1, GitHub AbinMadathil07) — PR opened by cursor[bot]",
+      "vishalReview": "APPROVED",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792747790592839",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-api-specs#627",
+        "owner": "celigo",
+        "repo": "integrator-api-specs",
+        "number": 627,
+        "title": "IO-234798: document 404 for flows list filtered by an unknown integration",
+        "url": "https://github.com/celigo/integrator-api-specs/pull/627",
+        "state": "OPEN",
+        "isDraft": true,
+        "author": "celigo-atul",
+        "reviewDecision": null,
+        "updatedAt": "2026-11-18T08:46:18Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "APPROVED",
+          "celigo-atul": "COMMENTED",
+          "vineetbro": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-234798",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-234798",
+      "status": "APPROVED",
+      "awaiting": null,
+      "author": "Atul Goel (Slack U0A66AGMJS0, GitHub celigo-atul)",
+      "vishalReview": "APPROVED",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1793184008945599",
+      "isDraft": true,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-models#4598",
+        "owner": "celigo",
+        "repo": "integrator-models",
+        "number": 4598,
+        "title": "IO-240952: list MCP OAuth provider dependencies and name a binned blocker in the delete 422",
+        "url": "https://github.com/celigo/integrator-models/pull/4598",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-11-17T12:02:04Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-240952",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-240952",
+      "status": "pending Stage 4",
+      "awaiting": null,
+      "author": "cursor[bot] (Slack ask by Saurabh Jain U04DFKLS09H, sent using Cursor U092WH12VL5)",
+      "vishalReview": "COMMENTED (5914794767)",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-models#4572",
+        "owner": "celigo",
+        "repo": "integrator-models",
+        "number": 4572,
+        "title": "IO-240383: map MongoDB nesting-depth overflow (code 15) to 422 in processMongooseError",
+        "url": "https://github.com/celigo/integrator-models/pull/4572",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-11-26T11:31:56Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED",
+          "vineetbro": "DISMISSED"
+        },
+        "live": true
+      },
+      "story": "IO-240383 (Bug, no parent Story)",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-240383 (Bug, no parent Story)",
+      "status": "APPROVED",
+      "awaiting": null,
+      "author": "cursor[bot] (Core bug-fix cloud agent bc-c41052e5 for IO-240383; bug assignee + Slack ask by Kanwer Singh U093DGB4L9M, GitHub kanwersingh)",
+      "vishalReview": "APPROVED",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794819766070089",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-common-util#2831",
+        "owner": "celigo",
+        "repo": "integrator-common-util",
+        "number": 2831,
+        "title": "IO-240610: return 404 for an unknown resource type in jsrt-hmac-auth (7.1.10)",
+        "url": "https://github.com/celigo/integrator-common-util/pull/2831",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-11-17T04:13:32Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {
+          "Vishal023": "APPROVED",
+          "kanwersingh": "APPROVED",
+          "vineetbro": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-240610",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-240610",
+      "status": "APPROVED at 10d7a329 (review 5919795001, posted 17:45 IST after r2 CLEAN by bc-96366e0e); awaiting merge",
+      "awaiting": "merge (handed to Patch for Kanwer/Vineet review)",
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira analysis posted under Saurabh Jain)",
+      "vishalReview": "APPROVED",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794823116328519",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-models#4574",
+        "owner": "celigo",
+        "repo": "integrator-models",
+        "number": 4574,
+        "title": "IO-240384: strip control, bidi-override and zero-width characters from resource names",
+        "url": "https://github.com/celigo/integrator-models/pull/4574",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-11-24T10:56:23Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {
+          "AbinMadathil07": "COMMENTED",
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-240384 (Bug, no parent Story)",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-240384 (Bug, no parent Story)",
+      "status": "COMMENTED",
+      "awaiting": null,
+      "author": "cursor[bot] (Core bug-fix cloud agent for IO-240384; bug assignee + Slack ask by Abin Madathil U08QZDKKSS1, GitHub AbinMadathil07)",
+      "vishalReview": "COMMENTED",
+      "openComments": [
+        "domPurifier.js:169 Important F1: self.set(doc)/per-path set clears duplicate-name error; PR own test fails",
+        "environment.js:226 + domPurifier.js:103 Important: strict keys vs non-strict name paths",
+        "mcpServer lockout Important: blocks PUT resends on servers with stored look-alike pair",
+        "N2 Important: strip cap leaves live reference at depth 65",
+        "mcpServer.js:791 Nit N4 merge binding",
+        "domPurifier.js:39 Nit: Sonar S5843 score 22",
+        "Product decision needed: legacy stored names"
+      ],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794826474185449",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#5933",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 5933,
+        "title": "IO-241530: follow file-storage paging in the all-types recycle bin listing",
+        "url": "https://github.com/celigo/resource-management/pull/5933",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-11-18T09:04:49Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {
+          "YouCanDoIt12": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-241530",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-241530",
+      "status": null,
+      "awaiting": null,
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira analysis under Saurabh Jain)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": "Vishal 2026-11-17 13:47 IST: stop review; Stage 4 bc-4921f00a cancelled, tracker IO-241737 moved to Done; Vishal is reassigning IO-241530. Do not review, comment or relaunch."
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#5841",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 5841,
+        "title": "IO-240383: return 422 naming the field when a request body is nested past the MongoDB depth limit",
+        "url": "https://github.com/celigo/resource-management/pull/5841",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-11-25T09:47:23Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-240383 (Bug, no parent Story)",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-240383 (Bug, no parent Story)",
+      "status": "COMMENTED (r1 at d34e5332); r2 review of f96748f0 done but not posted (superseded). Next run: re-review 1ded3c5c (bot round-2 summary 15:36 IST = author signal); new agent needed (reply refused).",
+      "awaiting": null,
+      "author": "cursor[bot] (Core bug-fix cloud agent for IO-240383; bug assignee + Slack ask by Kanwer Singh U093DGB4L9M, GitHub kanwersingh)",
+      "vishalReview": "COMMENTED",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/integrator-models#4747",
+        "owner": "celigo",
+        "repo": "integrator-models",
+        "number": 4747,
+        "title": "IO-243809: return invalid_wallet_zip for non-zip NSAW wallets",
+        "url": "https://github.com/celigo/integrator-models/pull/4747",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "kanwersingh",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-02T13:54:20Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {
+          "Vishal023": "APPROVED",
+          "SushmaPydichetti": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-243809 (Bug)",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-243809 (Bug)",
+      "status": null,
+      "awaiting": null,
+      "author": "kanwersingh (U093DGB4L9M)",
+      "vishalReview": "APPROVED",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719",
+      "isDraft": false,
+      "hold": null
+    }
+  ],
+  "authoredUnwatched": [
+    {
+      "key": "celigo/design-docs#841",
+      "title": "IO-243097: tech design to block personal email domains on Google sign-up",
+      "url": "https://github.com/celigo/design-docs/pull/841",
+      "isDraft": false,
+      "updatedAt": "2026-12-09T05:12:34Z"
+    },
+    {
+      "key": "celigo/resource-management#6434",
+      "title": "IO-246482: surface 404 when the integration is deleted during register",
+      "url": "https://github.com/celigo/resource-management/pull/6434",
+      "isDraft": true,
+      "updatedAt": "2026-12-07T04:50:06Z"
+    },
+    {
+      "key": "celigo/design-docs#698",
+      "title": "IO-204894: add Phase 2 open decisions for the dependency graph",
+      "url": "https://github.com/celigo/design-docs/pull/698",
+      "isDraft": true,
+      "updatedAt": "2026-11-23T05:29:07Z"
+    }
+  ]
+}
