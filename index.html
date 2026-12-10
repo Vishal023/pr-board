@@ -3,293 +3,95 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>PR board · bots</title>
+  <title>PR board</title>
   <meta name="robots" content="noindex,nofollow" />
   <style>
-    :root {
-      --bg: #0f1419;
-      --panel: #171d25;
-      --line: #2a3441;
-      --text: #e7ecf3;
-      --muted: #9aa8b8;
-      --accent: #3d9cf0;
-      --ok: #3ecf8e;
-      --warn: #e6b84d;
-      --bad: #f07178;
-      --chip: #243041;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font: 14px/1.45 ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-    }
-    header {
-      padding: 20px 24px 12px;
-      border-bottom: 1px solid var(--line);
-      position: sticky;
-      top: 0;
-      background: rgba(15, 20, 25, 0.92);
-      backdrop-filter: blur(8px);
-      z-index: 2;
-    }
-    h1 { margin: 0 0 4px; font-size: 18px; font-weight: 650; letter-spacing: -0.02em; }
-    .meta { color: var(--muted); font-size: 12px; }
-    .meta a { color: var(--accent); text-decoration: none; }
-    .stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .stat {
-      background: var(--chip);
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-    .stat b { color: var(--text); font-weight: 650; }
-    nav {
-      display: flex;
-      gap: 6px;
-      padding: 12px 24px 0;
-      flex-wrap: wrap;
-    }
-    nav button {
-      background: transparent;
-      border: 1px solid var(--line);
-      color: var(--muted);
-      border-radius: 8px;
-      padding: 6px 12px;
-      cursor: pointer;
-      font: inherit;
-    }
-    nav button.active {
-      color: var(--text);
-      border-color: var(--accent);
-      background: #1a2740;
-    }
-    main { padding: 16px 24px 48px; max-width: 1100px; }
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-bottom: 12px;
-    }
-    .card-head {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-      align-items: baseline;
-      justify-content: space-between;
-      margin-bottom: 10px;
-    }
-    .card-head h2 {
-      margin: 0;
-      font-size: 14px;
-      font-weight: 650;
-    }
-    .card-head a { color: var(--accent); text-decoration: none; }
-    .card-head a:hover { text-decoration: underline; }
-    .pr {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 6px 12px;
-      padding: 10px 0;
-      border-top: 1px solid var(--line);
-    }
-    .pr:first-of-type { border-top: 0; padding-top: 0; }
-    .pr a.title { color: var(--text); text-decoration: none; font-weight: 550; }
-    .pr a.title:hover { color: var(--accent); }
-    .pr .key { color: var(--muted); font-size: 12px; margin-top: 2px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; align-content: start; }
-    .badge {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      border-radius: 6px;
-      padding: 3px 7px;
-      border: 1px solid var(--line);
-      background: var(--chip);
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .badge.open { color: var(--ok); border-color: #2a5a42; }
-    .badge.merged, .badge.closed { color: var(--muted); }
-    .badge.draft { color: var(--warn); }
-    .badge.review { color: var(--warn); border-color: #5a4a22; }
-    .badge.approved { color: var(--ok); border-color: #2a5a42; }
-    .badge.changes { color: var(--bad); border-color: #5a2a30; }
-    .people { color: var(--muted); font-size: 12px; margin-top: 6px; }
-    .people b { color: var(--text); font-weight: 550; }
-    .comments { margin: 6px 0 0; padding-left: 16px; color: var(--muted); font-size: 12px; }
-    .empty { color: var(--muted); padding: 24px 0; }
-    .err { color: var(--bad); padding: 24px; }
-    .reviews { font-size: 12px; color: var(--muted); margin-top: 4px; }
-    @media (max-width: 700px) {
-      .pr { grid-template-columns: 1fr; }
-      .badges { justify-content: flex-start; }
-    }
+    body { font: 15px/1.5 system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; color: #111; }
+    h1 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+    h2 { font-size: 14px; font-weight: 600; margin: 28px 0 8px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+    .meta, .muted { color: #666; font-size: 13px; }
+    a { color: #06c; }
+    ul { margin: 0 0 8px; padding-left: 18px; }
+    li { margin: 6px 0; }
+    .state { color: #666; font-size: 13px; }
+    .err { color: #a00; }
   </style>
 </head>
 <body>
-  <header>
-    <h1>PR board</h1>
-    <div class="meta" id="meta">Loading…</div>
-    <div class="stats" id="stats"></div>
-  </header>
-  <nav>
-    <button type="button" class="active" data-tab="outbound">My #pr-reviews</button>
-    <button type="button" data-tab="inbound">Sage inbound</button>
-    <button type="button" data-tab="unwatched">Open authored (unwatched)</button>
-  </nav>
-  <main id="main"></main>
+  <h1>PR board</h1>
+  <p class="meta" id="meta">Loading…</p>
+
+  <h2>My #pr-reviews <span class="muted" id="out-n"></span></h2>
+  <div id="outbound"></div>
+
+  <h2>Sage inbound <span class="muted" id="in-n"></span></h2>
+  <div id="inbound"></div>
+
+  <h2>Open authored (unwatched) <span class="muted" id="uw-n"></span></h2>
+  <div id="unwatched"></div>
+
   <script>
-    const $ = (id) => document.getElementById(id)
-    let data = null
-    let tab = 'outbound'
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 
-    function badge(cls, text) {
-      return `<span class="badge ${cls}">${escapeHtml(text)}</span>`
+    function prLine (pr, extra) {
+      const state = pr.state || (pr.isDraft ? 'DRAFT' : 'OPEN')
+      const decision = pr.reviewDecision && pr.reviewDecision !== 'REVIEW_REQUIRED'
+        ? ` · ${pr.reviewDecision}`
+        : (pr.reviewDecision === 'REVIEW_REQUIRED' ? ' · needs review' : '')
+      const humans = pr.humanReviews
+        ? ' · ' + Object.entries(pr.humanReviews).map(([k, v]) => `${k}: ${v}`).join(', ')
+        : ''
+      return `<li>
+        <a href="${esc(pr.url)}" target="_blank" rel="noopener">${esc(pr.title || pr.key)}</a>
+        <span class="state"> — ${esc(pr.key)} · ${esc(state)}${esc(decision)}${esc(humans)}${extra || ''}</span>
+      </li>`
     }
 
-    function escapeHtml(s) {
-      return String(s ?? '').replace(/[&<>"']/g, (c) => ({
-        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-      }[c]))
-    }
-
-    function stateBadges(pr) {
-      const out = []
-      if (!pr.live) out.push(badge('', 'state unknown'))
-      else {
-        out.push(badge((pr.state || '').toLowerCase(), pr.state || '?'))
-        if (pr.isDraft) out.push(badge('draft', 'draft'))
-        const d = pr.reviewDecision
-        if (d === 'APPROVED') out.push(badge('approved', 'APPROVED'))
-        else if (d === 'CHANGES_REQUESTED') out.push(badge('changes', 'CHANGES'))
-        else if (d === 'REVIEW_REQUIRED') out.push(badge('review', 'REVIEW NEEDED'))
-      }
-      if (pr.followUpOnly) out.push(badge('', 'follow-up'))
-      return out.join('')
-    }
-
-    function humanReviewLine(pr) {
-      const h = pr.humanReviews || {}
-      const keys = Object.keys(h)
-      if (!keys.length) return ''
-      return `<div class="reviews">${keys.map(k => `<b>${escapeHtml(k)}</b> ${escapeHtml(h[k])}`).join(' · ')}</div>`
-    }
-
-    function renderOutbound() {
-      const rows = data.outbound || []
-      if (!rows.length) return `<div class="empty">No active outbound watches with open PRs.</div>`
-      return rows.map((row) => {
-        const reviewers = Object.values(row.reviewers || {}).join(', ') || '—'
-        const prHtml = (row.prs || []).map((pr) => `
-          <div class="pr">
-            <div>
-              <a class="title" href="${escapeHtml(pr.url)}" target="_blank" rel="noopener">${escapeHtml(pr.title || pr.key)}</a>
-              <div class="key">${escapeHtml(pr.key)}${pr.jira ? ' · ' + escapeHtml(pr.jira) : ''}</div>
-              ${humanReviewLine(pr)}
-            </div>
-            <div class="badges">${stateBadges(pr)}</div>
-          </div>
-        `).join('')
-        return `
-          <article class="card">
-            <div class="card-head">
-              <h2>${row.jiraUrl ? `<a href="${escapeHtml(row.jiraUrl)}" target="_blank" rel="noopener">${escapeHtml(row.jira)}</a>` : 'No Jira'}</h2>
-              <div class="meta">
-                ${row.slackUrl ? `<a href="${escapeHtml(row.slackUrl)}" target="_blank" rel="noopener">#pr-reviews thread</a>` : ''}
-                ${row.postedIst ? ' · posted ' + escapeHtml(row.postedIst) : ''}
-              </div>
-            </div>
-            ${prHtml}
-            <div class="people">Reviewers: <b>${escapeHtml(reviewers)}</b></div>
-          </article>
-        `
-      }).join('')
-    }
-
-    function renderInbound() {
-      const rows = data.inbound || []
-      if (!rows.length) return `<div class="empty">No open Sage inbound entries.</div>`
-      return rows.map((row) => {
-        const pr = row.pr || {}
-        const comments = (row.openComments || []).map((c) => `<li>${escapeHtml(c)}</li>`).join('')
-        return `
-          <article class="card">
-            <div class="card-head">
-              <h2>${row.jiraUrl ? `<a href="${escapeHtml(row.jiraUrl)}" target="_blank" rel="noopener">${escapeHtml(row.story || 'Jira')}</a>` : escapeHtml(pr.key || '')}</h2>
-              <div class="meta">
-                ${row.slackUrl ? `<a href="${escapeHtml(row.slackUrl)}" target="_blank" rel="noopener">Slack</a>` : ''}
-              </div>
-            </div>
-            <div class="pr">
-              <div>
-                <a class="title" href="${escapeHtml(pr.url)}" target="_blank" rel="noopener">${escapeHtml(pr.title || pr.key)}</a>
-                <div class="key">${escapeHtml(pr.key)} · ${escapeHtml(row.author || '')}</div>
-                <div class="people">Status: <b>${escapeHtml(row.status || '—')}</b>${row.awaiting ? ' · awaiting <b>' + escapeHtml(row.awaiting) + '</b>' : ''}${row.vishalReview ? ' · Vishal: <b>' + escapeHtml(row.vishalReview) + '</b>' : ''}</div>
-                ${comments ? `<ul class="comments">${comments}</ul>` : ''}
-              </div>
-              <div class="badges">${stateBadges(pr)}</div>
-            </div>
-          </article>
-        `
-      }).join('')
-    }
-
-    function renderUnwatched() {
-      const rows = data.authoredUnwatched || []
-      if (!rows.length) return `<div class="empty">All open authored PRs are on a Patch watch (or none open).</div>`
-      return rows.map((pr) => `
-        <article class="card">
-          <div class="pr">
-            <div>
-              <a class="title" href="${escapeHtml(pr.url)}" target="_blank" rel="noopener">${escapeHtml(pr.title)}</a>
-              <div class="key">${escapeHtml(pr.key)}</div>
-            </div>
-            <div class="badges">${pr.isDraft ? badge('draft', 'draft') : badge('open', 'OPEN')}</div>
-          </div>
-        </article>
-      `).join('')
-    }
-
-    function render() {
-      const s = data.summary || {}
-      $('stats').innerHTML = [
-        ['Outbound posts', s.outboundPosts],
-        ['Open outbound PRs', s.outboundOpenPrs],
-        ['Sage inbound', s.inbound],
-        ['Authored unwatched', s.authoredUnwatched]
-      ].map(([k, v]) => `<span class="stat">${k}: <b>${v ?? 0}</b></span>`).join('')
-
-      $('meta').innerHTML = `Updated <b>${escapeHtml(data.generatedIst || data.generatedAt)}</b>
-        · state ${escapeHtml(data.source?.patchUpdated || '—')}
-        · <a href="data.json">data.json</a>
-        · refresh this page anytime`
-
-      const map = { outbound: renderOutbound, inbound: renderInbound, unwatched: renderUnwatched }
-      $('main').innerHTML = map[tab]()
-    }
-
-    document.querySelectorAll('nav button').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        tab = btn.dataset.tab
-        document.querySelectorAll('nav button').forEach((b) => b.classList.toggle('active', b === btn))
-        render()
-      })
-    })
+    function empty (msg) { return `<p class="muted">${esc(msg)}</p>` }
 
     fetch('data.json?ts=' + Date.now())
-      .then((r) => {
-        if (!r.ok) throw new Error('HTTP ' + r.status)
-        return r.json()
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() })
+      .then((d) => {
+        document.getElementById('meta').innerHTML =
+          `Updated ${esc(d.generatedIst || d.generatedAt)} · <a href="data.json">data.json</a>`
+
+        const out = d.outbound || []
+        document.getElementById('out-n').textContent = `(${out.length})`
+        document.getElementById('outbound').innerHTML = out.length
+          ? out.map((row) => {
+              const head = [
+                row.jiraUrl ? `<a href="${esc(row.jiraUrl)}">${esc(row.jira)}</a>` : esc(row.jira || ''),
+                row.slackUrl ? `<a href="${esc(row.slackUrl)}">thread</a>` : null,
+                Object.values(row.reviewers || {}).join(', ') || null
+              ].filter(Boolean).join(' · ')
+              const items = (row.prs || []).map((p) => prLine(p)).join('')
+              return `<p class="muted">${head}</p><ul>${items}</ul>`
+            }).join('')
+          : empty('None')
+
+        const inn = d.inbound || []
+        document.getElementById('in-n').textContent = `(${inn.length})`
+        document.getElementById('inbound').innerHTML = inn.length
+          ? `<ul>${inn.map((row) => {
+              const pr = row.pr || {}
+              const extra = [
+                row.status ? ` · ${row.status}` : '',
+                row.awaiting ? ` · awaiting ${row.awaiting}` : '',
+                row.vishalReview ? ` · Vishal: ${row.vishalReview}` : ''
+              ].join('')
+              return prLine(pr, extra)
+            }).join('')}</ul>`
+          : empty('None')
+
+        const uw = d.authoredUnwatched || []
+        document.getElementById('uw-n').textContent = `(${uw.length})`
+        document.getElementById('unwatched').innerHTML = uw.length
+          ? `<ul>${uw.map((p) => prLine({ ...p, state: p.isDraft ? 'DRAFT' : 'OPEN' })).join('')}</ul>`
+          : empty('None')
       })
-      .then((d) => { data = d; render() })
       .catch((e) => {
-        $('meta').textContent = 'Failed to load data.json'
-        $('main').innerHTML = `<div class="err">${escapeHtml(e.message)}. Run <code>node scripts/build-pr-dashboard.mjs</code> and enable Pages on /docs.</div>`
+        document.getElementById('meta').innerHTML = `<span class="err">${esc(e.message)}</span>`
       })
   </script>
 </body>
