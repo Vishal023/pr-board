@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T10:29:00.205Z",
-  "generatedIst": "10/12/2026, 15:59:00 IST",
+  "generatedAt": "2026-12-10T10:43:45.451Z",
+  "generatedIst": "10/12/2026, 16:13:45 IST",
   "source": {
-    "patchUpdated": "2026-12-10 15:40 IST",
+    "patchUpdated": "2026-12-10 16:12 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 13,
     "authoredUnwatched": 2,
-    "waitingOnMe": 5,
-    "waitingOnOthers": 9,
+    "waitingOnMe": 4,
+    "waitingOnOthers": 10,
     "drafts": 4
   },
   "outbound": [
@@ -89,7 +89,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T10:28:17Z",
+          "updatedAt": "2026-12-10T10:37:02Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -163,11 +163,12 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T05:58:24Z",
+          "updatedAt": "2026-12-10T10:41:14Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
-            "celigo-atul": "APPROVED"
+            "celigo-atul": "APPROVED",
+            "vineetbro": "APPROVED"
           },
           "live": true,
           "jira": "IO-247364",
@@ -680,42 +681,6 @@
   ],
   "waitingOnMe": [
     {
-      "jira": "IO-247364",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247364",
-      "pr": {
-        "key": "celigo/authentication-service#1520",
-        "owner": "celigo",
-        "repo": "authentication-service",
-        "number": 1520,
-        "title": "IO-247364: SEC-054, SEC-041: enforce the disabled-account gate on agent and session paths",
-        "url": "https://github.com/celigo/authentication-service/pull/1520",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T05:58:24Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "APPROVED"
-        },
-        "live": true,
-        "jira": "IO-247364",
-        "branch": "cursor/sec-disabled-gate-2027.1.1-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-10 09:07 IST: overnight behind 33 -> update-branch 634a9d5f (clean). nudge #3 Atul+Vineet ts 1796873858.532219. Next nudge #4 (cc Anusha) from 11:07 IST. Jenkins on new head pending."
-      },
-      "waitingOn": [
-        "Vineet Panwar"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796799618390619",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796799618390619"
-    },
-    {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
       "pr": {
@@ -873,6 +838,43 @@
       "note": null,
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796702263459759",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796702263459759"
+    },
+    {
+      "jira": "IO-247364",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247364",
+      "pr": {
+        "key": "celigo/authentication-service#1520",
+        "owner": "celigo",
+        "repo": "authentication-service",
+        "number": 1520,
+        "title": "IO-247364: SEC-054, SEC-041: enforce the disabled-account gate on agent and session paths",
+        "url": "https://github.com/celigo/authentication-service/pull/1520",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-10T10:41:14Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "APPROVED",
+          "vineetbro": "APPROVED"
+        },
+        "live": true,
+        "jira": "IO-247364",
+        "branch": "cursor/sec-disabled-gate-2027.1.1-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 0,
+        "pendingNote": "2026-12-10 09:07 IST: overnight behind 33 -> update-branch 634a9d5f (clean). nudge #3 Atul+Vineet ts 1796873858.532219. Next nudge #4 (cc Anusha) from 11:07 IST. Jenkins on new head pending."
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796799618390619",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796799618390619"
     },
     {
       "jira": "IO-191119",
