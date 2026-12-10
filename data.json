@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T06:00:21.586Z",
-  "generatedIst": "10/12/2026, 11:30:21 IST",
+  "generatedAt": "2026-12-10T06:09:22.632Z",
+  "generatedIst": "10/12/2026, 11:39:22 IST",
   "source": {
-    "patchUpdated": "2026-12-10 11:29 IST",
+    "patchUpdated": "2026-12-10 11:38 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": null,
-          "updatedAt": "2026-12-10T05:58:50Z",
+          "updatedAt": "2026-12-10T06:06:40Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
@@ -56,7 +56,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-10 11:29 IST. Pushed c631f43 for bot P-1/IR-1/U-2. Waiting Cursor PR Review then Kanwer nudge till APPROVED. Atul already APPROVED on e497e86."
+          "pendingNote": "2026-12-10 11:38 IST: pr-agent Approve 0 findings; Kanwer Resolved nudge posted"
         }
       ],
       "openCount": 1,
@@ -307,7 +307,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T05:58:55Z",
+        "updatedAt": "2026-12-10T06:00:49Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -790,7 +790,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T05:58:55Z",
+        "updatedAt": "2026-12-10T06:00:49Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -913,7 +913,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T05:58:50Z",
+        "updatedAt": "2026-12-10T06:06:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -926,7 +926,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-10 11:29 IST. Pushed c631f43 for bot P-1/IR-1/U-2. Waiting Cursor PR Review then Kanwer nudge till APPROVED. Atul already APPROVED on e497e86."
+        "pendingNote": "2026-12-10 11:38 IST: pr-agent Approve 0 findings; Kanwer Resolved nudge posted"
       },
       "waitingOn": [
         "merge"
