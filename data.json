@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:57:22.590Z",
-  "generatedIst": "10/12/2026, 10:27:22 IST",
+  "generatedAt": "2026-12-10T05:13:15.858Z",
+  "generatedIst": "10/12/2026, 10:43:15 IST",
   "source": {
     "patchUpdated": "2026-12-10 09:23 IST",
     "channel": "#pr-reviews",
@@ -114,7 +114,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T04:47:00Z",
+          "updatedAt": "2026-12-10T05:12:37Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED"
@@ -222,18 +222,27 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T04:43:39Z",
+        "updatedAt": "2026-12-10T05:12:20Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "Atul Goel / celigo-atul",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED 6274165382 at 5f2fccf3 (+5 replies on pr-agent threads)",
+      "openComments": [
+        "M1 R1 stop for pairs without live share / notice date (line 79, product)",
+        "M2 open decisions need owner+ticket (line 233/235)",
+        "M3 #835 vs #806 TD of record (line 13)",
+        "M4 R0 deploy/canary/rollback (line 189)",
+        "Product: UI/Help Center ownership",
+        "minors: Stack 2.0 principal, transfer error, validateStackId, error table, flag cold-start, S4 persist gate"
+      ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "isDraft": false,
       "hold": null
@@ -676,7 +685,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T04:47:00Z",
+        "updatedAt": "2026-12-10T05:12:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED"
@@ -712,16 +721,18 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T04:43:39Z",
+        "updatedAt": "2026-12-10T05:12:20Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "waitingOn": [
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEW_RUNNING",
+      "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
     },
