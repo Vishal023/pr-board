@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T10:13:00.933Z",
-  "generatedIst": "10/12/2026, 15:43:00 IST",
+  "generatedAt": "2026-12-10T10:29:00.205Z",
+  "generatedIst": "10/12/2026, 15:59:00 IST",
   "source": {
     "patchUpdated": "2026-12-10 15:40 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 14,
+    "inbound": 13,
     "authoredUnwatched": 2,
     "waitingOnMe": 5,
-    "waitingOnOthers": 10,
+    "waitingOnOthers": 9,
     "drafts": 4
   },
   "outbound": [
@@ -89,7 +89,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T10:10:04Z",
+          "updatedAt": "2026-12-10T10:28:17Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -226,42 +226,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6420",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6420,
-        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-        "url": "https://github.com/celigo/resource-management/pull/6420",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T09:54:12Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "status": "REVIEWING",
-      "awaiting": "stage4",
-      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira analysis 944512 under Saurabh Jain)",
-      "vishalReview": "APPROVED 6255629581 at 72c75d33471c8e4f3cee8ef9c65f1465e2fad7c2 (3 minor/nit inlines)",
-      "openComments": [
-        "minor: partial-copy flag write-back test (util.js:1896)",
-        "minor judgment: copies stay disabled after 422 (util.js:1929)",
-        "nit: spy restore try/finally (disableAndReinvite:1257)",
-        "minor: PR description still attempt-1 + #6424 overlap (review body)"
-      ],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/design-docs#835",
         "owner": "celigo",
         "repo": "design-docs",
@@ -313,11 +277,11 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T09:12:28Z",
+        "updatedAt": "2026-12-10T10:28:33Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED",
+          "kanwersingh": "APPROVED",
           "celigo-atul": "COMMENTED"
         },
         "live": true
@@ -948,35 +912,6 @@
       "slackPermalink": null
     },
     {
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "pr": {
-        "key": "celigo/resource-management#6420",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6420,
-        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-        "url": "https://github.com/celigo/resource-management/pull/6420",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T09:54:12Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "author"
-      ],
-      "mine": false,
-      "note": "4 open comment(s)",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-246763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246763",
       "pr": {
@@ -990,11 +925,11 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T09:12:28Z",
+        "updatedAt": "2026-12-10T10:28:33Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED",
+          "kanwersingh": "APPROVED",
           "celigo-atul": "COMMENTED"
         },
         "live": true
