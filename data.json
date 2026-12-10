@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:57:21.571Z",
-  "generatedIst": "10/12/2026, 13:27:21 IST",
+  "generatedAt": "2026-12-10T08:12:48.884Z",
+  "generatedIst": "10/12/2026, 13:42:48 IST",
   "source": {
     "patchUpdated": "2026-12-10 13:21 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
     "inbound": 14,
-    "authoredUnwatched": 2,
+    "authoredUnwatched": 3,
     "waitingOnMe": 6,
     "waitingOnOthers": 11,
-    "drafts": 4
+    "drafts": 5
   },
   "outbound": [
     {
@@ -697,6 +697,13 @@
   ],
   "authoredUnwatched": [
     {
+      "key": "celigo/resource-management#6627",
+      "title": "chore: trigger CI to verify EDI globalId catalog fix",
+      "url": "https://github.com/celigo/resource-management/pull/6627",
+      "isDraft": false,
+      "updatedAt": "2026-12-10T08:01:16Z"
+    },
+    {
       "key": "celigo/resource-management#6434",
       "title": "IO-246482: surface 404 when the integration is deleted during register",
       "url": "https://github.com/celigo/resource-management/pull/6434",
@@ -1317,6 +1324,24 @@
       "note": "held as draft",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819"
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#6627",
+        "title": "chore: trigger CI to verify EDI globalId catalog fix",
+        "url": "https://github.com/celigo/resource-management/pull/6627",
+        "isDraft": false,
+        "updatedAt": "2026-12-10T08:01:16Z"
+      },
+      "waitingOn": [
+        "unknown"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": null,
