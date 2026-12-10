@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:27:32.905Z",
-  "generatedIst": "10/12/2026, 12:57:32 IST",
+  "generatedAt": "2026-12-10T07:42:50.769Z",
+  "generatedIst": "10/12/2026, 13:12:50 IST",
   "source": {
     "patchUpdated": "2026-12-10 11:38 IST",
     "channel": "#pr-reviews",
@@ -90,7 +90,7 @@
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-09T11:59:22Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "APPROVED",
             "kanwersingh": "APPROVED"
@@ -475,7 +475,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T12:02:04Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -506,7 +506,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-26T11:31:56Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED",
@@ -572,7 +572,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-24T10:56:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -823,7 +823,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-24T10:56:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -952,7 +952,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-09T11:59:22Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED"
@@ -1179,7 +1179,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-26T11:31:56Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED",
@@ -1304,7 +1304,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T12:02:04Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
