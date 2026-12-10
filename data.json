@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T06:58:15.572Z",
-  "generatedIst": "10/12/2026, 12:28:15 IST",
+  "generatedAt": "2026-12-10T07:12:29.938Z",
+  "generatedIst": "10/12/2026, 12:42:29 IST",
   "source": {
     "patchUpdated": "2026-12-10 11:38 IST",
     "channel": "#pr-reviews",
@@ -44,7 +44,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-10T06:06:40Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "celigo-atul": "APPROVED",
@@ -201,7 +201,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-09T04:18:45Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -271,7 +271,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T05:12:20Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -763,7 +763,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T05:12:20Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -915,7 +915,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T06:06:40Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "celigo-atul": "APPROVED",
@@ -1024,7 +1024,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-09T04:18:45Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
