@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T06:09:22.632Z",
-  "generatedIst": "10/12/2026, 11:39:22 IST",
+  "generatedAt": "2026-12-10T06:11:04.799Z",
+  "generatedIst": "10/12/2026, 11:41:04 IST",
   "source": {
     "patchUpdated": "2026-12-10 11:38 IST",
     "channel": "#pr-reviews",
@@ -114,10 +114,11 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-09T09:52:20Z",
+          "updatedAt": "2026-12-10T06:09:26Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "Vishal023": "APPROVED"
+            "Vishal023": "APPROVED",
+            "kanwersingh": "APPROVED"
           },
           "live": true,
           "jira": "IO-246835",
@@ -986,10 +987,11 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-09T09:52:20Z",
+        "updatedAt": "2026-12-10T06:09:26Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "kanwersingh": "APPROVED"
         },
         "live": true,
         "jira": "IO-246835",
@@ -1000,8 +1002,7 @@
         "pendingNote": "2026-12-09 15:26 IST. Agent Fix PR (cursor) posted by Vishal in #pr-reviews; Patch owns outbound follow-up only (not author). head on celigo — no fork push. Sibling PRs im#5054 + rm#6424. Reviewers Atul IO-247466, Kanwer"
       },
       "waitingOn": [
-        "Atul Goel",
-        "Kanwer Singh"
+        "Atul Goel"
       ],
       "mine": false,
       "note": null,
