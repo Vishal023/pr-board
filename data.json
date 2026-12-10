@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-10T04:42:54.843Z",
-  "generatedIst": "10/12/2026, 10:12:54 IST",
+  "generatedAt": "2026-12-10T04:57:22.590Z",
+  "generatedIst": "10/12/2026, 10:27:22 IST",
   "source": {
     "patchUpdated": "2026-12-10 09:23 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
-    "outboundPosts": 4,
-    "outboundOpenPrs": 6,
+    "outboundPosts": 3,
+    "outboundOpenPrs": 4,
     "inbound": 14,
     "authoredUnwatched": 3,
-    "waitingOnMe": 8,
+    "waitingOnMe": 6,
     "waitingOnOthers": 10,
     "drafts": 5
   },
@@ -87,75 +87,6 @@
     },
     {
       "kind": "outbound",
-      "jira": "IO-241678",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-241678",
-      "threadTs": "1795405240.925999",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795405240925999",
-      "postedIst": "2026-11-23 09:10",
-      "reviewers": {
-        "U093DGB4L9M": "Kanwer Singh",
-        "U03N76BPH0R": "Vineet Panwar"
-      },
-      "trackers": {
-        "U093DGB4L9M": "IO-243492",
-        "U03N76BPH0R": "IO-243494"
-      },
-      "prs": [
-        {
-          "key": "celigo/integrator-api-specs#844",
-          "owner": "celigo",
-          "repo": "integrator-api-specs",
-          "number": 844,
-          "title": "IO-234798: document 404 for flows list filtered by an unknown integration",
-          "url": "https://github.com/celigo/integrator-api-specs/pull/844",
-          "state": "OPEN",
-          "isDraft": false,
-          "author": "Vishal023",
-          "reviewDecision": null,
-          "updatedAt": "2026-11-27T04:39:32Z",
-          "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "kanwersingh": "APPROVED",
-            "Vishal023": "COMMENTED"
-          },
-          "live": true,
-          "jira": "IO-234798",
-          "branch": "IO-234798-fb",
-          "followUpOnly": false,
-          "notVishalAuthored": false,
-          "fixRounds": 2,
-          "pendingNote": "2026-11-26 14:04 IST: unchanged."
-        },
-        {
-          "key": "celigo/integrator-api-specs#845",
-          "owner": "celigo",
-          "repo": "integrator-api-specs",
-          "number": 845,
-          "title": "IO-234799: document 404 for dependencies of an unknown resource id",
-          "url": "https://github.com/celigo/integrator-api-specs/pull/845",
-          "state": "OPEN",
-          "isDraft": false,
-          "author": "Vishal023",
-          "reviewDecision": null,
-          "updatedAt": "2026-11-27T04:39:32Z",
-          "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "kanwersingh": "APPROVED"
-          },
-          "live": true,
-          "jira": "IO-234799",
-          "branch": "IO-234799-fb",
-          "followUpOnly": false,
-          "notVishalAuthored": false,
-          "fixRounds": 2,
-          "pendingNote": "2026-11-26 14:04 IST: unchanged."
-        }
-      ],
-      "openCount": 2,
-      "waitingReview": true
-    },
-    {
-      "kind": "outbound",
       "jira": "IO-247364",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247364",
       "threadTs": "1796799618.390619",
@@ -183,7 +114,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T03:40:58Z",
+          "updatedAt": "2026-12-10T04:47:00Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED"
@@ -291,7 +222,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T04:31:46Z",
+        "updatedAt": "2026-12-10T04:43:39Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -732,77 +663,6 @@
   ],
   "waitingOnMe": [
     {
-      "jira": "IO-234798",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-241678",
-      "pr": {
-        "key": "celigo/integrator-api-specs#844",
-        "owner": "celigo",
-        "repo": "integrator-api-specs",
-        "number": 844,
-        "title": "IO-234798: document 404 for flows list filtered by an unknown integration",
-        "url": "https://github.com/celigo/integrator-api-specs/pull/844",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": null,
-        "updatedAt": "2026-11-27T04:39:32Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true,
-        "jira": "IO-234798",
-        "branch": "IO-234798-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 2,
-        "pendingNote": "2026-11-26 14:04 IST: unchanged."
-      },
-      "waitingOn": [
-        "Vineet Panwar"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795405240925999",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795405240925999"
-    },
-    {
-      "jira": "IO-234799",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-241678",
-      "pr": {
-        "key": "celigo/integrator-api-specs#845",
-        "owner": "celigo",
-        "repo": "integrator-api-specs",
-        "number": 845,
-        "title": "IO-234799: document 404 for dependencies of an unknown resource id",
-        "url": "https://github.com/celigo/integrator-api-specs/pull/845",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": null,
-        "updatedAt": "2026-11-27T04:39:32Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED"
-        },
-        "live": true,
-        "jira": "IO-234799",
-        "branch": "IO-234799-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 2,
-        "pendingNote": "2026-11-26 14:04 IST: unchanged."
-      },
-      "waitingOn": [
-        "Vineet Panwar"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795405240925999",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795405240925999"
-    },
-    {
       "jira": "IO-247364",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247364",
       "pr": {
@@ -816,7 +676,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T03:40:58Z",
+        "updatedAt": "2026-12-10T04:47:00Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED"
@@ -852,7 +712,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": null,
-        "updatedAt": "2026-12-10T04:31:46Z",
+        "updatedAt": "2026-12-10T04:43:39Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
