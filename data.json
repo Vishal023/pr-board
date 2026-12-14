@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T05:47:36.586Z",
-  "generatedIst": "14/12/2026, 11:17:36 IST",
+  "generatedAt": "2026-12-14T05:53:33.434Z",
+  "generatedIst": "14/12/2026, 11:23:33 IST",
   "source": {
     "patchUpdated": "2026-12-14 11:17 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 13,
+    "inbound": 14,
     "authoredUnwatched": 2,
-    "waitingOnMe": 4,
+    "waitingOnMe": 5,
     "waitingOnOthers": 11,
     "drafts": 4
   },
@@ -705,6 +705,37 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719",
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6717",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6717,
+        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
+        "url": "https://github.com/celigo/resource-management/pull/6717",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T12:06:21Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-247763",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
+      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -843,6 +874,35 @@
       "note": "COMMENTED (r1 at d34e5332); r2 review of f96748f0 done but not posted (superseded). Next run: re-review 1ded3c5c (bot round-2 summary 15:36 IST = author signal); new agent needed (reply refused).",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
+    },
+    {
+      "jira": "IO-247763",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
+      "pr": {
+        "key": "celigo/resource-management#6717",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6717,
+        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
+        "url": "https://github.com/celigo/resource-management/pull/6717",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T12:06:21Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 running",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079"
     }
   ],
   "waitingOnOthers": [
