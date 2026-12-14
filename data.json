@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:34:21.575Z",
-  "generatedIst": "14/12/2026, 12:04:21 IST",
+  "generatedAt": "2026-12-14T06:39:22.723Z",
+  "generatedIst": "14/12/2026, 12:09:22 IST",
   "source": {
     "patchUpdated": "2026-12-14 11:42 IST",
     "channel": "#pr-reviews",
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T06:31:40Z",
+          "updatedAt": "2026-12-14T06:38:09Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -782,7 +782,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:29:59Z",
+        "updatedAt": "2026-12-14T06:35:06Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -792,8 +792,8 @@
       },
       "story": "IO-247763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
-      "status": "COMMENTED — waiting on author",
-      "awaiting": "author",
+      "status": "Stage 4 re-review running",
+      "awaiting": "stage4",
       "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
       "vishalReview": "COMMENTED",
       "openComments": [
@@ -857,7 +857,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:31:22Z",
+        "updatedAt": "2026-12-14T06:38:00Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1086,7 +1086,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:29:59Z",
+        "updatedAt": "2026-12-14T06:35:06Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1098,7 +1098,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "COMMENTED — waiting on author",
+      "note": "Stage 4 re-review running",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079"
     },
@@ -1147,7 +1147,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:31:40Z",
+        "updatedAt": "2026-12-14T06:38:09Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1506,7 +1506,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:31:22Z",
+        "updatedAt": "2026-12-14T06:38:00Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
