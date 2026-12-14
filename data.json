@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:02:30.014Z",
-  "generatedIst": "14/12/2026, 12:32:30 IST",
+  "generatedAt": "2026-12-14T07:05:10.944Z",
+  "generatedIst": "14/12/2026, 12:35:10 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:23 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 19,
+    "inbound": 20,
     "authoredUnwatched": 2,
-    "waitingOnMe": 7,
+    "waitingOnMe": 8,
     "waitingOnOthers": 14,
     "drafts": 4
   },
@@ -43,8 +43,8 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T06:59:19Z",
-          "mergeable": "CONFLICTING",
+          "updatedAt": "2026-12-14T07:04:02Z",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
             "kanwersingh": "COMMENTED"
@@ -914,6 +914,35 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6688",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6688,
+        "title": "IO-247989: stop lodash array-like iteration on request bodies with a numeric length (CWE-606)",
+        "url": "https://github.com/celigo/resource-management/pull/6688",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T06:50:13Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-247989",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -1138,6 +1167,33 @@
       "note": "Stage 4 running",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-247989",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
+      "pr": {
+        "key": "celigo/resource-management#6688",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6688,
+        "title": "IO-247989: stop lodash array-like iteration on request bodies with a numeric length (CWE-606)",
+        "url": "https://github.com/celigo/resource-management/pull/6688",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T06:50:13Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 running",
+      "slackUrl": null,
+      "slackPermalink": null
     }
   ],
   "waitingOnOthers": [
@@ -1155,8 +1211,8 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:59:19Z",
-        "mergeable": "CONFLICTING",
+        "updatedAt": "2026-12-14T07:04:02Z",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED"
