@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:29:37.659Z",
-  "generatedIst": "14/12/2026, 11:59:37 IST",
+  "generatedAt": "2026-12-14T06:34:21.575Z",
+  "generatedIst": "14/12/2026, 12:04:21 IST",
   "source": {
     "patchUpdated": "2026-12-14 11:42 IST",
     "channel": "#pr-reviews",
@@ -43,10 +43,11 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T10:44:15Z",
+          "updatedAt": "2026-12-14T06:31:40Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {
-            "Vishal023": "COMMENTED"
+            "Vishal023": "COMMENTED",
+            "kanwersingh": "COMMENTED"
           },
           "live": true,
           "jira": "IO-246804",
@@ -516,7 +517,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -781,7 +782,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:23:43Z",
+        "updatedAt": "2026-12-14T06:29:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -818,18 +819,27 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T13:24:27Z",
+        "updatedAt": "2026-12-14T06:32:57Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "Stage 4 running",
-      "awaiting": "stage4",
+      "status": "NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED 6325698909 at 7ff2e186 (r1 NEEDS_ATTENTION) + file comment 4909134241 (UMS)",
+      "openComments": [
+        "major: accessLevel object {_id:'manage'} bypass — add typeof string check (util.js:2816)",
+        "major: UMS twin missing (file comment 4909134241)",
+        "minor: array-like exploit body not tested (invite.test.js:1600)",
+        "minor: support-share owner case untested (supportShare.test.js:1464)",
+        "minor: accept 400 not in requestashares.yml (util.js:6320)",
+        "nit: accept test checks only .code (requestASharesAcceptDecline.test.js:378)"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -847,7 +857,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:25:15Z",
+        "updatedAt": "2026-12-14T06:31:22Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1076,7 +1086,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:23:43Z",
+        "updatedAt": "2026-12-14T06:29:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1106,16 +1116,18 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T13:24:27Z",
+        "updatedAt": "2026-12-14T06:32:57Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "waitingOn": [
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 running",
+      "note": "NEEDS_ATTENTION",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1135,10 +1147,11 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-10T10:44:15Z",
+        "updatedAt": "2026-12-14T06:31:40Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true,
         "jira": "IO-246804",
@@ -1149,8 +1162,7 @@
         "pendingNote": "2026-12-14 11:42 IST: nudge #2 Atul+Kanwer ts 1797228715.876579"
       },
       "waitingOn": [
-        "Atul Goel",
-        "Kanwer Singh"
+        "Atul Goel"
       ],
       "mine": false,
       "note": null,
@@ -1494,7 +1506,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:25:15Z",
+        "updatedAt": "2026-12-14T06:31:22Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1527,7 +1539,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
