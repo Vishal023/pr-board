@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:43:09.782Z",
-  "generatedIst": "14/12/2026, 14:13:09 IST",
+  "generatedAt": "2026-12-14T08:47:56.366Z",
+  "generatedIst": "14/12/2026, 14:17:56 IST",
   "source": {
     "patchUpdated": "2026-12-14 14:12 IST",
     "channel": "#pr-reviews",
@@ -291,8 +291,8 @@
       },
       "story": "IO-247990",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "COMMENTED NEEDS_ATTENTION r2",
-      "awaiting": "author",
+      "status": "Stage 4 r3 running",
+      "awaiting": "stage4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
       "vishalReview": "COMMENTED 6326966635 at 08365b96 (r2 NEEDS_ATTENTION) + thread replies",
       "openComments": [
@@ -888,7 +888,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "COMMENTED NEEDS_ATTENTION r2",
+      "note": "Stage 4 r3 running",
       "slackUrl": null,
       "slackPermalink": null
     },
