@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:17:45.128Z",
-  "generatedIst": "14/12/2026, 13:47:45 IST",
+  "generatedAt": "2026-12-14T08:33:56.794Z",
+  "generatedIst": "14/12/2026, 14:03:56 IST",
   "source": {
     "patchUpdated": "2026-12-14 13:42 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 16,
+    "inbound": 17,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
+    "waitingOnMe": 7,
     "waitingOnOthers": 12,
     "drafts": 4
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T08:12:13Z",
+          "updatedAt": "2026-12-14T08:33:22Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -282,7 +282,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:10:16Z",
+        "updatedAt": "2026-12-14T08:32:31Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -291,17 +291,16 @@
       },
       "story": "IO-247990",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "Stage 4 r2 running",
-      "awaiting": "stage4",
+      "status": "COMMENTED NEEDS_ATTENTION r2",
+      "awaiting": "author",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
-      "vishalReview": "COMMENTED 6326294507 at 6cbc1c09 (r1 NEEDS_ATTENTION)",
+      "vishalReview": "COMMENTED 6326966635 at 08365b96 (r2 NEEDS_ATTENTION) + thread replies",
       "openComments": [
-        "blocker: rebase — conflicts with current 2027.1.1-fb (general)",
-        "blocker: sink owner/admin-only regresses IO-243258 integration-scope installs (integrationApp.js:844)",
-        "major: test locks integration refusal (customPermissionValidations.test.js:4174)",
-        "minor: validators-off connection-type fixture; use form+sourceConnection + monitor-toggle (integrationApps.test.js:329)",
-        "minor: pin roles.js gate before sink (roles.js:109)",
-        "minor/question: refuse all connection binds on uninstall; models sourceConnection follow-up"
+        "blocker: suite red — form fixture needs function/_scriptId; IO-243258 helpers need permissionContext (Jenkins FAILURE)",
+        "important: changeEditionSteps integration 403 — sink install-only (integrationApp.js:828)",
+        "major: manage/admin scope-less storage Connection on uninstall (customPermissionValidations.js:1838)",
+        "important: roles.js gate still unpinned (spy on export)",
+        "product: backport / models strip / AccessScope audit (non-blocking)"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -758,7 +757,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:38:19Z",
+        "updatedAt": "2026-12-14T08:32:35Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -768,7 +767,7 @@
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
       "status": "APPROVED",
-      "awaiting": "ums-twin-pr",
+      "awaiting": "ums-132-review",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
       "vishalReview": "APPROVED 6326277228 at a106ddfc (r2 RMS-only CLEAN; UMS twin still required)",
       "openComments": [
@@ -816,6 +815,35 @@
       "slackUrl": null,
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/user-management#132",
+        "owner": "celigo",
+        "repo": "user-management",
+        "number": 132,
+        "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
+        "url": "https://github.com/celigo/user-management/pull/132",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T08:30:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-248194",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
+      "status": "STAGE4_RUNNING",
+      "awaiting": "stage4",
+      "author": "app/cursor (CORE_BUG_RESOLVER, Core_Agent_REPROCESS)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -849,7 +877,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:10:16Z",
+        "updatedAt": "2026-12-14T08:32:31Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -860,7 +888,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 r2 running",
+      "note": "COMMENTED NEEDS_ATTENTION r2",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1012,6 +1040,33 @@
       "note": "Stage 4 r2 running",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-248194",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
+      "pr": {
+        "key": "celigo/user-management#132",
+        "owner": "celigo",
+        "repo": "user-management",
+        "number": 132,
+        "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
+        "url": "https://github.com/celigo/user-management/pull/132",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T08:30:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "STAGE4_RUNNING",
+      "slackUrl": null,
+      "slackPermalink": null
     }
   ],
   "waitingOnOthers": [
@@ -1029,7 +1084,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:12:13Z",
+        "updatedAt": "2026-12-14T08:33:22Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1388,7 +1443,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:38:19Z",
+        "updatedAt": "2026-12-14T08:32:35Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
