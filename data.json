@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:48:40.615Z",
-  "generatedIst": "14/12/2026, 13:18:40 IST",
+  "generatedAt": "2026-12-14T08:02:31.429Z",
+  "generatedIst": "14/12/2026, 13:32:31 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:42 IST",
     "channel": "#pr-reviews",
@@ -320,7 +320,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:01:28Z",
+        "updatedAt": "2026-12-14T07:57:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -355,7 +355,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:52:54Z",
+        "updatedAt": "2026-12-14T07:57:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -830,7 +830,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:25:14Z",
+        "updatedAt": "2026-12-14T07:57:42Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -901,7 +901,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:38:00Z",
+        "updatedAt": "2026-12-14T07:57:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -933,7 +933,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:46:30Z",
+        "updatedAt": "2026-12-14T07:57:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -942,8 +942,8 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Waiting on author (Core agent) after r1 NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "Stage 4 r2 running",
+      "awaiting": "stage4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
       "vishalReview": "COMMENTED 6326446622 at bd4ba8ec (r1 NEEDS_ATTENTION; 6 inline + netsuite licenseCheck in body)",
       "openComments": [
@@ -1140,7 +1140,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:25:14Z",
+        "updatedAt": "2026-12-14T07:57:42Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1170,7 +1170,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:46:30Z",
+        "updatedAt": "2026-12-14T07:57:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1181,7 +1181,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Waiting on author (Core agent) after r1 NEEDS_ATTENTION",
+      "note": "Stage 4 r2 running",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1348,7 +1348,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:01:28Z",
+        "updatedAt": "2026-12-14T07:57:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1378,7 +1378,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:52:54Z",
+        "updatedAt": "2026-12-14T07:57:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1649,7 +1649,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:38:00Z",
+        "updatedAt": "2026-12-14T07:57:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
