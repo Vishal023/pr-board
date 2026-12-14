@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:28:02.978Z",
-  "generatedIst": "14/12/2026, 17:58:02 IST",
+  "generatedAt": "2026-12-14T12:32:50.931Z",
+  "generatedIst": "14/12/2026, 18:02:50 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -775,7 +775,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:26:24Z",
+        "updatedAt": "2026-12-14T12:32:11Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -787,10 +787,11 @@
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
       "status": "Vishal023 APPROVED bd428454; Kanwer COMMENTED with OpenAPI Major; re-review on new commit",
-      "awaiting": "stage4 r4",
+      "awaiting": "stage4 r5",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
-      "vishalReview": "APPROVED 6328553716 at bd428454",
+      "vishalReview": "APPROVED 6328553716 at bd428454 (dismissed by push); r4 CLEAN at f3f37a7b not posted (superseded)",
       "openComments": [
+        "Atul review 6330343914 thread 4912810724: pre-existing clone privileged-field Major; author fix fac60b57 (r5 verifying)",
         "Kanwer review 6329522797 (COMMENTED 11:17 UTC): MAJOR OpenAPI maxItems + 400/422 shapes for transfers.yml _integrationIds and netsuite.yml connectors (threads 4912144070, 4912144087)",
         "Kanwer minors (consider/follow-up): silent allowlist drops 4912144096; dbUtil Object.values filter 4912144114; _registeredConnectionIds cap 4912144142; netsuite source nit 4912144150",
         "Vishal nit ObjectId filter: author deferred",
@@ -813,10 +814,11 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:26:33Z",
+        "updatedAt": "2026-12-14T12:29:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "celigo-atul": "APPROVED"
         },
         "live": true
       },
@@ -1459,7 +1461,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:26:24Z",
+        "updatedAt": "2026-12-14T12:32:11Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1472,7 +1474,7 @@
         "author"
       ],
       "mine": false,
-      "note": "4 open comment(s)",
+      "note": "5 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1490,10 +1492,11 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:26:33Z",
+        "updatedAt": "2026-12-14T12:29:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "celigo-atul": "APPROVED"
         },
         "live": true
       },
