@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T08:09:48.683Z",
-  "generatedIst": "14/12/2026, 13:39:48 IST",
+  "generatedAt": "2026-12-14T08:13:19.140Z",
+  "generatedIst": "14/12/2026, 13:43:19 IST",
   "source": {
-    "patchUpdated": "2026-12-14 12:42 IST",
+    "patchUpdated": "2026-12-14 13:42 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T07:18:50Z",
+          "updatedAt": "2026-12-14T08:12:13Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -55,7 +55,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 12:42 IST: conflicts cleared f98a167; Jenkins #14698 pending; awaiting green for Kanwer Resolved line"
+          "pendingNote": "2026-12-14 13:42 IST: Atul nudge #3; Jenkins #14700 FAIL on f98a167; CI ask 7691956530"
         }
       ],
       "openCount": 1,
@@ -282,7 +282,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:45:41Z",
+        "updatedAt": "2026-12-14T08:10:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -849,7 +849,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:45:41Z",
+        "updatedAt": "2026-12-14T08:10:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1029,7 +1029,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:18:50Z",
+        "updatedAt": "2026-12-14T08:12:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1041,7 +1041,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 12:42 IST: conflicts cleared f98a167; Jenkins #14698 pending; awaiting green for Kanwer Resolved line"
+        "pendingNote": "2026-12-14 13:42 IST: Atul nudge #3; Jenkins #14700 FAIL on f98a167; CI ask 7691956530"
       },
       "waitingOn": [
         "Atul Goel"
