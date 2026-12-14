@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:32:19.946Z",
-  "generatedIst": "14/12/2026, 13:02:19 IST",
+  "generatedAt": "2026-12-14T07:33:33.216Z",
+  "generatedIst": "14/12/2026, 13:03:33 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:42 IST",
     "channel": "#pr-reviews",
@@ -282,7 +282,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T06:12:04Z",
+        "updatedAt": "2026-12-14T07:32:05Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -291,11 +291,18 @@
       },
       "story": "IO-247990",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "Stage 4 running",
-      "awaiting": "stage4",
+      "status": "COMMENTED NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED 6326294507 at 6cbc1c09 (r1 NEEDS_ATTENTION)",
+      "openComments": [
+        "blocker: rebase — conflicts with current 2027.1.1-fb (general)",
+        "blocker: sink owner/admin-only regresses IO-243258 integration-scope installs (integrationApp.js:844)",
+        "major: test locks integration refusal (customPermissionValidations.test.js:4174)",
+        "minor: validators-off connection-type fixture; use form+sourceConnection + monitor-toggle (integrationApps.test.js:329)",
+        "minor: pin roles.js gate before sink (roles.js:109)",
+        "minor/question: refuse all connection binds on uninstall; models sourceConnection follow-up"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -655,7 +662,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -974,7 +981,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T06:12:04Z",
+        "updatedAt": "2026-12-14T07:32:05Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -985,7 +992,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 running",
+      "note": "COMMENTED NEEDS_ATTENTION",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1541,7 +1548,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
