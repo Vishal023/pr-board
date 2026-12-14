@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T11:11:06.793Z",
-  "generatedIst": "14/12/2026, 16:41:06 IST",
+  "generatedAt": "2026-12-14T11:12:26.236Z",
+  "generatedIst": "14/12/2026, 16:42:26 IST",
   "source": {
-    "patchUpdated": "2026-12-14 16:11 IST",
+    "patchUpdated": "2026-12-14 16:41 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -886,7 +886,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T10:02:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
       },
@@ -1083,7 +1083,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T10:02:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
       },
