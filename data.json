@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:47:56.366Z",
-  "generatedIst": "14/12/2026, 14:17:56 IST",
+  "generatedAt": "2026-12-14T09:03:17.063Z",
+  "generatedIst": "14/12/2026, 14:33:17 IST",
   "source": {
     "patchUpdated": "2026-12-14 14:12 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 17,
+    "inbound": 15,
     "authoredUnwatched": 2,
-    "waitingOnMe": 7,
-    "waitingOnOthers": 12,
+    "waitingOnMe": 6,
+    "waitingOnOthers": 11,
     "drafts": 4
   },
   "outbound": [
@@ -43,11 +43,12 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T08:33:22Z",
+          "updatedAt": "2026-12-14T09:01:38Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
-            "kanwersingh": "COMMENTED"
+            "kanwersingh": "COMMENTED",
+            "celigo-atul": "CHANGES_REQUESTED"
           },
           "live": true,
           "jira": "IO-246804",
@@ -282,7 +283,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:42:11Z",
+        "updatedAt": "2026-12-14T09:02:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -747,39 +748,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6763",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6763,
-        "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
-        "url": "https://github.com/celigo/resource-management/pull/6763",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:32:35Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "APPROVED",
-      "awaiting": "ums-132-review",
-      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
-      "vishalReview": "APPROVED 6326277228 at a106ddfc (r2 RMS-only CLEAN; UMS twin still required)",
-      "openComments": [
-        "UMS twin (thread 4909134241, unresolved) — waiting on Core agent PR in celigo/user-management"
-      ],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#6688",
         "owner": "celigo",
         "repo": "resource-management",
@@ -790,7 +758,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:06:39Z",
+        "updatedAt": "2026-12-14T09:01:42Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -799,48 +767,18 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Stage 4 r2 running",
-      "awaiting": "stage4",
+      "status": "Waiting on author (Core agent) after r2 NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
-      "vishalReview": "COMMENTED 6326446622 at bd4ba8ec (r1 NEEDS_ATTENTION; 6 inline + netsuite licenseCheck in body)",
+      "vishalReview": "COMMENTED 6327356154 at 541611fb (r2 NEEDS_ATTENTION; 2 inline + 8 thread replies); r1 COMMENTED 6326446622 at bd4ba8ec",
       "openComments": [
-        "major: tag missing from install allowlist (commonUtil.js:42)",
-        "major: zip integration.install loop still array-like (commonUtil.js:557 / :645)",
-        "major: ROUTES_INTEGRATION_IDS_LIST_MUST_BE_ARRAY no source (errorStore.js:201)",
-        "minor: guard route wiring untested (transferIntegrationIdsGuard test:9)",
-        "minor: netsuite licenseCheck connectors loop (review body)",
-        "nit: nested test is top-level (distributed/index.test.js:282)",
-        "nit: connectionMap values not type-checked (commonUtil.js:57)"
+        "major: connectionMap test expects per-entry filtering, fails at head (bot thread 4909890470)",
+        "major: transfer invite route test 404s before guard (bot thread 4909890478); transfer wiring still untested",
+        "minor: zip-guard test vacuous (mockRestore before reading calls) + no getImportDetails wiring test (test:532)",
+        "minor: netsuite inline 422s no source (netsuitUtil.js:24)",
+        "CI: Jenkins #14710 FAILURE incl. 18 failures outside PR tests — author to check vs 2027.1.1-fb",
+        "Fix Version 2027.1.1 unset on IO-247989 (human)"
       ],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/user-management#132",
-        "owner": "celigo",
-        "repo": "user-management",
-        "number": 132,
-        "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
-        "url": "https://github.com/celigo/user-management/pull/132",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:38:07Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "story": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "STAGE4_RUNNING",
-      "awaiting": "stage4",
-      "author": "app/cursor (CORE_BUG_RESOLVER, Core_Agent_REPROCESS)",
-      "vishalReview": null,
-      "openComments": [],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -877,7 +815,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:42:11Z",
+        "updatedAt": "2026-12-14T09:02:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1026,7 +964,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:06:39Z",
+        "updatedAt": "2026-12-14T09:01:42Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1037,34 +975,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 r2 running",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "pr": {
-        "key": "celigo/user-management#132",
-        "owner": "celigo",
-        "repo": "user-management",
-        "number": 132,
-        "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
-        "url": "https://github.com/celigo/user-management/pull/132",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:38:07Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "STAGE4_RUNNING",
+      "note": "Waiting on author (Core agent) after r2 NEEDS_ATTENTION",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1084,11 +995,12 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:33:22Z",
+        "updatedAt": "2026-12-14T09:01:38Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "CHANGES_REQUESTED"
         },
         "live": true,
         "jira": "IO-246804",
@@ -1428,35 +1340,6 @@
       "note": "approved earlier, waiting on author",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719"
-    },
-    {
-      "jira": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "pr": {
-        "key": "celigo/resource-management#6763",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6763,
-        "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
-        "url": "https://github.com/celigo/resource-management/pull/6763",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:32:35Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "author"
-      ],
-      "mine": false,
-      "note": "1 open comment(s)",
-      "slackUrl": null,
-      "slackPermalink": null
     }
   ],
   "drafts": [
