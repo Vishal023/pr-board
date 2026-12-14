@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:14:54.170Z",
-  "generatedIst": "14/12/2026, 16:44:54 IST",
+  "generatedAt": "2026-12-14T11:18:04.073Z",
+  "generatedIst": "14/12/2026, 16:48:04 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 19,
+    "inbound": 20,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
+    "waitingOnMe": 7,
     "waitingOnOthers": 15,
     "drafts": 4
   },
@@ -752,7 +752,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:09:56Z",
+        "updatedAt": "2026-12-14T11:15:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -851,10 +851,11 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:26:00Z",
+        "updatedAt": "2026-12-14T11:17:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true
       },
@@ -900,6 +901,37 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6913",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6913,
+        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
+        "url": "https://github.com/celigo/resource-management/pull/6913",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T09:30:51Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "celigo-atul": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-247763",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
+      "status": "hold ci_failing — waiting on build",
+      "awaiting": "author",
+      "author": "sj-celigo (Core agent; Slack ask by Kanwer Singh U093DGB4L9M)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199",
+      "isDraft": false,
+      "hold": "ci_failing"
     }
   ],
   "authoredUnwatched": [
@@ -1094,6 +1126,35 @@
       "note": "Stage 4 r1 running",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519"
+    },
+    {
+      "jira": "IO-247763",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
+      "pr": {
+        "key": "celigo/resource-management#6913",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6913,
+        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
+        "url": "https://github.com/celigo/resource-management/pull/6913",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T09:30:51Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "celigo-atul": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "hold ci_failing — waiting on build",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199"
     }
   ],
   "waitingOnOthers": [
@@ -1471,7 +1532,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:09:56Z",
+        "updatedAt": "2026-12-14T11:15:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -1558,10 +1619,11 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:26:00Z",
+        "updatedAt": "2026-12-14T11:17:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true
       },
