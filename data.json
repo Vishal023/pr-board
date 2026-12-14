@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:06:35.276Z",
-  "generatedIst": "14/12/2026, 16:36:35 IST",
+  "generatedAt": "2026-12-14T11:11:06.793Z",
+  "generatedIst": "14/12/2026, 16:41:06 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:11 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 18,
+    "inbound": 19,
     "authoredUnwatched": 2,
-    "waitingOnMe": 5,
+    "waitingOnMe": 6,
     "waitingOnOthers": 15,
     "drafts": 4
   },
@@ -270,6 +270,37 @@
     }
   ],
   "inbound": [
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/agent-management-service#240",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 240,
+        "title": "IO-248014: reject malformed agent log batches before batching",
+        "url": "https://github.com/celigo/agent-management-service/pull/240",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-14T11:02:19Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "git-bharti-celigo": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-248014",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
+      "status": "Stage 4 r1 running (alarm unavailable)",
+      "awaiting": "stage4",
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira analysis under Saurabh Jain / Cursor Cloud Agent)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
+    },
     {
       "kind": "inbound",
       "pr": {
@@ -721,7 +752,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:00:08Z",
+        "updatedAt": "2026-12-14T11:09:56Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -787,7 +818,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:00:27Z",
+        "updatedAt": "2026-12-14T11:07:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -855,7 +886,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T10:02:18Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {},
         "live": true
       },
@@ -888,6 +919,35 @@
     }
   ],
   "waitingOnMe": [
+    {
+      "jira": "IO-248014",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
+      "pr": {
+        "key": "celigo/agent-management-service#240",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 240,
+        "title": "IO-248014: reject malformed agent log batches before batching",
+        "url": "https://github.com/celigo/agent-management-service/pull/240",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-14T11:02:19Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "git-bharti-celigo": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 r1 running (alarm unavailable)",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
     {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
@@ -1023,7 +1083,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T10:02:18Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {},
         "live": true
       },
@@ -1411,7 +1471,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:00:08Z",
+        "updatedAt": "2026-12-14T11:09:56Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -1469,7 +1529,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:00:27Z",
+        "updatedAt": "2026-12-14T11:07:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
