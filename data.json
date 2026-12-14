@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:45:18.146Z",
-  "generatedIst": "14/12/2026, 12:15:18 IST",
+  "generatedAt": "2026-12-14T06:47:42.726Z",
+  "generatedIst": "14/12/2026, 12:17:42 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:14 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 6,
     "inbound": 18,
     "authoredUnwatched": 2,
-    "waitingOnMe": 7,
-    "waitingOnOthers": 13,
+    "waitingOnMe": 6,
+    "waitingOnOthers": 14,
     "drafts": 4
   },
   "outbound": [
@@ -221,7 +221,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-10 09:07 IST: overnight behind 33 -> update-branch 634a9d5f (clean). nudge #3 Atul+Vineet ts 1796873858.532219. Next nudge #4 (cc Anusha) from 11:07 IST. Jenkins on new head pending."
+          "pendingNote": "2026-12-14 12:15 IST: Sandeep merge ask DM sent (same pattern as #1502)."
         }
       ],
       "openCount": 1,
@@ -282,7 +282,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:44:39Z",
+        "updatedAt": "2026-12-14T06:44:55Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -292,11 +292,14 @@
       },
       "story": "IO-247761",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
-      "status": "Stage 4 running",
-      "awaiting": "stage4",
+      "status": "APPROVED at b7d6293 (review 6325815427, posted after r1 CLEAN)",
+      "awaiting": "merge",
       "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "APPROVED 6325815427 at b7d6293 (r1 CLEAN; 2 optional nits)",
+      "openComments": [
+        "N1 deny-list vs AC1 allow-list (optional follow-up)",
+        "N2 optional non-owner clone test"
+      ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
       "isDraft": false,
       "hold": null
@@ -835,8 +838,8 @@
       },
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
       "vishalReview": "COMMENTED 6325698909 at 7ff2e186 (r1 NEEDS_ATTENTION) + file comment 4909134241 (UMS)",
       "openComments": [
@@ -901,36 +904,6 @@
     }
   ],
   "waitingOnMe": [
-    {
-      "jira": "IO-247761",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
-      "pr": {
-        "key": "celigo/resource-management#6714",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6714,
-        "title": "IO-247761: drop privileged fields from clone/install request bodies",
-        "url": "https://github.com/celigo/resource-management/pull/6714",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:44:39Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 running",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479"
-    },
     {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
@@ -1106,7 +1079,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "NEEDS_ATTENTION",
+      "note": "Stage 4 running",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1212,7 +1185,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-10 09:07 IST: overnight behind 33 -> update-branch 634a9d5f (clean). nudge #3 Atul+Vineet ts 1796873858.532219. Next nudge #4 (cc Anusha) from 11:07 IST. Jenkins on new head pending."
+        "pendingNote": "2026-12-14 12:15 IST: Sandeep merge ask DM sent (same pattern as #1502)."
       },
       "waitingOn": [
         "merge"
@@ -1258,6 +1231,36 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-247761",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
+      "pr": {
+        "key": "celigo/resource-management#6714",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6714,
+        "title": "IO-247761: drop privileged fields from clone/install request bodies",
+        "url": "https://github.com/celigo/resource-management/pull/6714",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T06:44:55Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479"
     },
     {
       "jira": "IO-247987",
