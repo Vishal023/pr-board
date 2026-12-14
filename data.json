@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:13:31.555Z",
-  "generatedIst": "14/12/2026, 14:43:31 IST",
+  "generatedAt": "2026-12-14T09:16:15.853Z",
+  "generatedIst": "14/12/2026, 14:46:15 IST",
   "source": {
     "patchUpdated": "2026-12-14 14:42 IST",
     "channel": "#pr-reviews",
@@ -292,15 +292,14 @@
       },
       "story": "IO-247990",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "Stage 4 r3 running",
-      "awaiting": "stage4",
+      "status": "COMMENTED NEEDS_ATTENTION r3",
+      "awaiting": "author",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
-      "vishalReview": "COMMENTED 6326966635 at 08365b96 (r2 NEEDS_ATTENTION) + thread replies",
+      "vishalReview": "COMMENTED 6327369043 at 68a7fbc (r3 NEEDS_ATTENTION) + thread replies + inlines 316/449",
       "openComments": [
-        "blocker: suite red — form fixture needs function/_scriptId; IO-243258 helpers need permissionContext (Jenkins FAILURE)",
-        "important: changeEditionSteps integration 403 — sink install-only (integrationApp.js:828)",
-        "major: manage/admin scope-less storage Connection on uninstall (customPermissionValidations.js:1838)",
-        "important: roles.js gate still unpinned (spy on export)",
+        "blocker: connection uninstall fixture invalid type — need form+function+_scriptId (13 route tests red)",
+        "blocker: toggle-monitor uses monitor-only tile share — need account monitor+toggle+manage",
+        "blocker: third IO-243258 sink test (4543) still missing permissionContext",
         "product: backport / models strip / AccessScope audit (non-blocking)"
       ],
       "slackUrl": null,
@@ -826,7 +825,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 r3 running",
+      "note": "COMMENTED NEEDS_ATTENTION r3",
       "slackUrl": null,
       "slackPermalink": null
     },
