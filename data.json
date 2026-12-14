@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T08:02:31.429Z",
-  "generatedIst": "14/12/2026, 13:32:31 IST",
+  "generatedAt": "2026-12-14T08:09:48.683Z",
+  "generatedIst": "14/12/2026, 13:39:48 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:42 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 20,
+    "inbound": 16,
     "authoredUnwatched": 2,
-    "waitingOnMe": 7,
-    "waitingOnOthers": 15,
+    "waitingOnMe": 6,
+    "waitingOnOthers": 12,
     "drafts": 4
   },
   "outbound": [
@@ -304,78 +304,6 @@
         "minor/question: refuse all connection binds on uninstall; models sourceConnection follow-up"
       ],
       "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6714",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6714,
-        "title": "IO-247761: drop privileged fields from clone/install request bodies",
-        "url": "https://github.com/celigo/resource-management/pull/6714",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:40Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-247761",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
-      "status": "APPROVED at b7d6293 (review 6325815427, posted after r1 CLEAN)",
-      "awaiting": "merge",
-      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": "APPROVED 6325815427 at b7d6293 (r1 CLEAN; 2 optional nits)",
-      "openComments": [
-        "N1 deny-list vs AC1 allow-list (optional follow-up)",
-        "N2 optional non-owner clone test"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6715",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6715,
-        "title": "IO-247987: run generic PUT body checks on distributed import route",
-        "url": "https://github.com/celigo/resource-management/pull/6715",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:40Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-247987",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "sj-celigo (Core bug-fix agent; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": "APPROVED 6325796721 at 2e532fa (r1 CLEAN; approve body with 2 minors + nits note)",
-      "openComments": [
-        "minor: PR description prod PUT counts / HMAC cmd / 130→133",
-        "minor: follow-up ticket for export parity + async-helper; link/close IO-247650",
-        "nits: injectRoutingInfo order; in-share assert body; fixture leaks",
-        "pre-existing FYI: validateModels _connectorId shortcut (separate ticket)"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
       "isDraft": false,
       "hold": null
     },
@@ -820,44 +748,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6717",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6717,
-        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
-        "url": "https://github.com/celigo/resource-management/pull/6717",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:42Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-247763",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
-      "status": "Stage 4 re-review running (r3)",
-      "awaiting": "stage4",
-      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": "COMMENTED",
-      "openComments": [
-        "N1 Important: pushAndFetch stubs wrong winston (line 1074) — Jenkins red",
-        "N2 Minor: utilityProvider copies server.js handler (line 183)",
-        "N3/desc: stop citing copy as server.js coverage",
-        "F4 Q: token rotation / Splunk purge tracking",
-        "+1 setTimeout mock on 4909194057"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#6763",
         "owner": "celigo",
         "repo": "resource-management",
@@ -891,38 +781,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6716",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6716,
-        "title": "IO-247762: enforce the template zip size cap before and while reading from S3",
-        "url": "https://github.com/celigo/resource-management/pull/6716",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:41Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-247762",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M; successor noted by Atul Goel)",
-      "vishalReview": "APPROVED 6325623390 at 849e81c (r1 CLEAN; concurrent post ~11:55 IST)",
-      "openComments": [],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#6688",
         "owner": "celigo",
         "repo": "resource-management",
@@ -933,7 +791,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:25Z",
+        "updatedAt": "2026-12-14T08:06:39Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1127,36 +985,6 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
     },
     {
-      "jira": "IO-247763",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
-      "pr": {
-        "key": "celigo/resource-management#6717",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6717,
-        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
-        "url": "https://github.com/celigo/resource-management/pull/6717",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:42Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 re-review running (r3)",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079"
-    },
-    {
       "jira": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
       "pr": {
@@ -1170,7 +998,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:25Z",
+        "updatedAt": "2026-12-14T08:06:39Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1333,66 +1161,6 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-247761",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
-      "pr": {
-        "key": "celigo/resource-management#6714",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6714,
-        "title": "IO-247761: drop privileged fields from clone/install request bodies",
-        "url": "https://github.com/celigo/resource-management/pull/6714",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:40Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479"
-    },
-    {
-      "jira": "IO-247987",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "pr": {
-        "key": "celigo/resource-management#6715",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6715,
-        "title": "IO-247987: run generic PUT body checks on distributed import route",
-        "url": "https://github.com/celigo/resource-management/pull/6715",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:40Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779"
     },
     {
       "jira": "IO-246763",
@@ -1634,36 +1402,6 @@
       "note": "1 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-247762",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
-      "pr": {
-        "key": "celigo/resource-management#6716",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6716,
-        "title": "IO-247762: enforce the template zip size cap before and while reading from S3",
-        "url": "https://github.com/celigo/resource-management/pull/6716",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:57:41Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229"
     }
   ],
   "drafts": [
