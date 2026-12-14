@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:01:13.410Z",
-  "generatedIst": "14/12/2026, 16:31:13 IST",
+  "generatedAt": "2026-12-14T11:01:58.697Z",
+  "generatedIst": "14/12/2026, 16:31:58 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:11 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 6,
     "inbound": 18,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 5,
+    "waitingOnOthers": 15,
     "drafts": 4
   },
   "outbound": [
@@ -730,12 +730,14 @@
       },
       "story": "IO-248661",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
-      "status": "Stage 4 r1 running",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge (needs write-access approver: Vishal023 is read-only on rm)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 954348)",
-      "vishalReview": null,
-      "openComments": [],
-      "slackUrl": null,
+      "vishalReview": "APPROVED 6329246202 at 7ffdf4ec (r1 CLEAN; 1 minor inline: description test gap)",
+      "openComments": [
+        "minor (non-blocking): route test seeding poisoned description"
+      ],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246026170949",
       "isDraft": false,
       "hold": null
     },
@@ -1005,35 +1007,6 @@
       "note": "COMMENTED (r1 at d34e5332); r2 review of f96748f0 done but not posted (superseded). Next run: re-review 1ded3c5c (bot round-2 summary 15:36 IST = author signal); new agent needed (reply refused).",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
-    },
-    {
-      "jira": "IO-248661",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
-      "pr": {
-        "key": "celigo/resource-management#6927",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6927,
-        "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
-        "url": "https://github.com/celigo/resource-management/pull/6927",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:00:08Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 r1 running",
-      "slackUrl": null,
-      "slackPermalink": null
     },
     {
       "jira": "IO-248627",
@@ -1423,6 +1396,35 @@
       "note": "approved earlier, waiting on author",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719"
+    },
+    {
+      "jira": "IO-248661",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
+      "pr": {
+        "key": "celigo/resource-management#6927",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6927,
+        "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
+        "url": "https://github.com/celigo/resource-management/pull/6927",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T11:00:08Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246026170949",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246026170949"
     },
     {
       "jira": "IO-248194",
