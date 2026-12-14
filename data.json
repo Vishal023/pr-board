@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T09:42:49.541Z",
-  "generatedIst": "14/12/2026, 15:12:49 IST",
+  "generatedAt": "2026-12-14T09:46:54.701Z",
+  "generatedIst": "14/12/2026, 15:16:54 IST",
   "source": {
     "patchUpdated": "2026-12-14 15:12 IST",
     "channel": "#pr-reviews",
@@ -284,7 +284,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T09:27:47Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -292,8 +292,8 @@
       },
       "story": "IO-247990",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "COMMENTED NEEDS_ATTENTION r3",
-      "awaiting": "author",
+      "status": "Stage 4 r4 running",
+      "awaiting": "stage4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
       "vishalReview": "COMMENTED 6327369043 at 68a7fbc (r3 NEEDS_ATTENTION) + thread replies + inlines 316/449",
       "openComments": [
@@ -766,8 +766,8 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Waiting on author (Core agent) after r2 NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "r3 Stage 4 in flight at bd428454 (CI green)",
+      "awaiting": "stage4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
       "vishalReview": "COMMENTED 6327356154 at 541611fb (r2 NEEDS_ATTENTION; 2 inline + 8 thread replies); r1 COMMENTED 6326446622 at bd4ba8ec",
       "openComments": [
@@ -815,7 +815,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T09:27:47Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -825,7 +825,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "COMMENTED NEEDS_ATTENTION r3",
+      "note": "Stage 4 r4 running",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -974,7 +974,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Waiting on author (Core agent) after r2 NEEDS_ATTENTION",
+      "note": "r3 Stage 4 in flight at bd428454 (CI green)",
       "slackUrl": null,
       "slackPermalink": null
     }
