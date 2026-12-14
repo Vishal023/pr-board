@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T07:09:33.522Z",
-  "generatedIst": "14/12/2026, 12:39:33 IST",
+  "generatedAt": "2026-12-14T07:12:59.588Z",
+  "generatedIst": "14/12/2026, 12:42:59 IST",
   "source": {
-    "patchUpdated": "2026-12-14 12:23 IST",
+    "patchUpdated": "2026-12-14 12:42 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T07:04:02Z",
+          "updatedAt": "2026-12-14T07:12:28Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -55,7 +55,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 12:23 IST: conflict ask comment 7690282868; waiting address bot"
+          "pendingNote": "2026-12-14 12:42 IST: conflicts cleared f98a167; Jenkins #14698 pending; awaiting green for Kanwer Resolved line"
         }
       ],
       "openCount": 1,
@@ -1212,7 +1212,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:04:02Z",
+        "updatedAt": "2026-12-14T07:12:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1224,7 +1224,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 12:23 IST: conflict ask comment 7690282868; waiting address bot"
+        "pendingNote": "2026-12-14 12:42 IST: conflicts cleared f98a167; Jenkins #14698 pending; awaiting green for Kanwer Resolved line"
       },
       "waitingOn": [
         "Atul Goel"
