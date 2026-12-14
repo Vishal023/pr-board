@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T06:50:32.956Z",
-  "generatedIst": "14/12/2026, 12:20:32 IST",
+  "generatedAt": "2026-12-14T06:52:19.845Z",
+  "generatedIst": "14/12/2026, 12:22:19 IST",
   "source": {
-    "patchUpdated": "2026-12-14 12:14 IST",
+    "patchUpdated": "2026-12-14 12:21 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T06:42:47Z",
+          "updatedAt": "2026-12-14T06:50:59Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -55,7 +55,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 12:12 IST: Kanwer COMMENTED 6325683603 (2 Majors); held; need Vishal — cannot push celigo/*"
+          "pendingNote": "2026-12-14 12:21 IST: head 89bb55a addresses Kanwer Majors; threads resolved; CI still red; CONFLICTING"
         }
       ],
       "openCount": 1,
@@ -282,7 +282,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:44:55Z",
+        "updatedAt": "2026-12-14T06:51:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -317,7 +317,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:43:02Z",
+        "updatedAt": "2026-12-14T06:51:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1099,7 +1099,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:42:47Z",
+        "updatedAt": "2026-12-14T06:50:59Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1111,7 +1111,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 12:12 IST: Kanwer COMMENTED 6325683603 (2 Majors); held; need Vishal — cannot push celigo/*"
+        "pendingNote": "2026-12-14 12:21 IST: head 89bb55a addresses Kanwer Majors; threads resolved; CI still red; CONFLICTING"
       },
       "waitingOn": [
         "Atul Goel"
@@ -1246,7 +1246,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:44:55Z",
+        "updatedAt": "2026-12-14T06:51:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1276,7 +1276,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:43:02Z",
+        "updatedAt": "2026-12-14T06:51:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
