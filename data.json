@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:58:12.426Z",
-  "generatedIst": "14/12/2026, 17:28:12 IST",
+  "generatedAt": "2026-12-14T12:08:39.864Z",
+  "generatedIst": "14/12/2026, 17:38:39 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -706,10 +706,11 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:32:35Z",
+        "updatedAt": "2026-12-14T12:06:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true
       },
@@ -742,7 +743,8 @@
         "updatedAt": "2026-12-14T11:07:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true
       },
@@ -783,7 +785,7 @@
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
       "status": "Vishal023 APPROVED bd428454; Kanwer COMMENTED with OpenAPI Major; re-review on new commit",
-      "awaiting": "ci then r4 delta re-review",
+      "awaiting": "stage4 r4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
       "vishalReview": "APPROVED 6328553716 at bd428454",
       "openComments": [
@@ -809,7 +811,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:54:59Z",
+        "updatedAt": "2026-12-14T12:04:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1015,7 +1017,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:54:59Z",
+        "updatedAt": "2026-12-14T12:04:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1398,10 +1400,11 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:32:35Z",
+        "updatedAt": "2026-12-14T12:06:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true
       },
@@ -1430,7 +1433,8 @@
         "updatedAt": "2026-12-14T11:07:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true
       },
