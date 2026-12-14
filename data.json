@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:24:50.305Z",
-  "generatedIst": "14/12/2026, 11:54:50 IST",
+  "generatedAt": "2026-12-14T06:26:02.899Z",
+  "generatedIst": "14/12/2026, 11:56:02 IST",
   "source": {
     "patchUpdated": "2026-12-14 11:42 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 6,
     "inbound": 18,
     "authoredUnwatched": 2,
-    "waitingOnMe": 9,
-    "waitingOnOthers": 11,
+    "waitingOnMe": 8,
+    "waitingOnOthers": 12,
     "drafts": 4
   },
   "outbound": [
@@ -516,7 +516,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -847,19 +847,20 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T11:37:35Z",
+        "updatedAt": "2026-12-14T06:25:15Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "APPROVED"
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
       "story": "IO-247762",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
-      "status": "Stage 4 running",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M; successor noted by Atul Goel)",
-      "vishalReview": null,
+      "vishalReview": "APPROVED 6325623390 at 849e81c (r1 CLEAN)",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
       "isDraft": false,
@@ -1117,35 +1118,6 @@
       "note": "Stage 4 running",
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-247762",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
-      "pr": {
-        "key": "celigo/resource-management#6716",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6716,
-        "title": "IO-247762: enforce the template zip size cap before and while reading from S3",
-        "url": "https://github.com/celigo/resource-management/pull/6716",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T11:37:35Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 running",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229"
     }
   ],
   "waitingOnOthers": [
@@ -1507,6 +1479,36 @@
       "note": "approved earlier, waiting on author",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719"
+    },
+    {
+      "jira": "IO-247762",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
+      "pr": {
+        "key": "celigo/resource-management#6716",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6716,
+        "title": "IO-247762: enforce the template zip size cap before and while reading from S3",
+        "url": "https://github.com/celigo/resource-management/pull/6716",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T06:25:15Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229"
     }
   ],
   "drafts": [
@@ -1525,7 +1527,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
