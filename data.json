@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:27:34.654Z",
-  "generatedIst": "14/12/2026, 09:57:34 IST",
+  "generatedAt": "2026-12-14T04:30:41.791Z",
+  "generatedIst": "14/12/2026, 10:00:41 IST",
   "source": {
     "patchUpdated": "2026-12-14 09:41 IST",
     "channel": "#pr-reviews",
@@ -261,7 +261,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-14 09:56 IST: Jenkins #2743 SUCCESS on 580257de; drafted Sandeep merge ask in Patch chat (awaiting Vishal send OK)"
+          "pendingNote": "2026-12-14 09:59 IST: sent Sandeep DM merge ask https://celigo.enterprise.slack.com/archives/D08JMLNH1LK/p1797222604600269"
         }
       ],
       "openCount": 1,
@@ -323,7 +323,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -780,7 +780,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1025,7 +1025,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-14 09:56 IST: Jenkins #2743 SUCCESS on 580257de; drafted Sandeep merge ask in Patch chat (awaiting Vishal send OK)"
+        "pendingNote": "2026-12-14 09:59 IST: sent Sandeep DM merge ask https://celigo.enterprise.slack.com/archives/D08JMLNH1LK/p1797222604600269"
       },
       "waitingOn": [
         "merge"
