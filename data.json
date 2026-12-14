@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:33:33.216Z",
-  "generatedIst": "14/12/2026, 13:03:33 IST",
+  "generatedAt": "2026-12-14T07:48:40.615Z",
+  "generatedIst": "14/12/2026, 13:18:40 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:42 IST",
     "channel": "#pr-reviews",
@@ -282,8 +282,8 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:32:05Z",
-        "mergeable": "CONFLICTING",
+        "updatedAt": "2026-12-14T07:45:41Z",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -291,8 +291,8 @@
       },
       "story": "IO-247990",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "COMMENTED NEEDS_ATTENTION",
-      "awaiting": "author",
+      "status": "Stage 4 r2 running",
+      "awaiting": "stage4",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
       "vishalReview": "COMMENTED 6326294507 at 6cbc1c09 (r1 NEEDS_ATTENTION)",
       "openComments": [
@@ -868,7 +868,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:30:44Z",
+        "updatedAt": "2026-12-14T07:38:19Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -933,18 +933,28 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T06:50:13Z",
+        "updatedAt": "2026-12-14T07:46:30Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Stage 4 running",
-      "awaiting": "stage4",
+      "status": "Waiting on author (Core agent) after r1 NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED 6326446622 at bd4ba8ec (r1 NEEDS_ATTENTION; 6 inline + netsuite licenseCheck in body)",
+      "openComments": [
+        "major: tag missing from install allowlist (commonUtil.js:42)",
+        "major: zip integration.install loop still array-like (commonUtil.js:557 / :645)",
+        "major: ROUTES_INTEGRATION_IDS_LIST_MUST_BE_ARRAY no source (errorStore.js:201)",
+        "minor: guard route wiring untested (transferIntegrationIdsGuard test:9)",
+        "minor: netsuite licenseCheck connectors loop (review body)",
+        "nit: nested test is top-level (distributed/index.test.js:282)",
+        "nit: connectionMap values not type-checked (commonUtil.js:57)"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -981,8 +991,8 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:32:05Z",
-        "mergeable": "CONFLICTING",
+        "updatedAt": "2026-12-14T07:45:41Z",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -992,7 +1002,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "COMMENTED NEEDS_ATTENTION",
+      "note": "Stage 4 r2 running",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1160,16 +1170,18 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T06:50:13Z",
+        "updatedAt": "2026-12-14T07:46:30Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "waitingOn": [
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 running",
+      "note": "Waiting on author (Core agent) after r1 NEEDS_ATTENTION",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1608,7 +1620,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T07:30:44Z",
+        "updatedAt": "2026-12-14T07:38:19Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
