@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T05:56:54.256Z",
-  "generatedIst": "14/12/2026, 11:26:54 IST",
+  "generatedAt": "2026-12-14T06:09:32.049Z",
+  "generatedIst": "14/12/2026, 11:39:32 IST",
   "source": {
     "patchUpdated": "2026-12-14 11:17 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 15,
+    "inbound": 16,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
+    "waitingOnMe": 7,
     "waitingOnOthers": 11,
     "drafts": 4
   },
@@ -765,6 +765,37 @@
       "slackUrl": null,
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6716",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6716,
+        "title": "IO-247762: enforce the template zip size cap before and while reading from S3",
+        "url": "https://github.com/celigo/resource-management/pull/6716",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T11:37:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-247762",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
+      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M; successor noted by Atul Goel)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -959,6 +990,35 @@
       "note": "Stage 4 running",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-247762",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247762",
+      "pr": {
+        "key": "celigo/resource-management#6716",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6716,
+        "title": "IO-247762: enforce the template zip size cap before and while reading from S3",
+        "url": "https://github.com/celigo/resource-management/pull/6716",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T11:37:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 running",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227361274229"
     }
   ],
   "waitingOnOthers": [
