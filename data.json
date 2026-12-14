@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T10:42:33.139Z",
-  "generatedIst": "14/12/2026, 16:12:33 IST",
+  "generatedAt": "2026-12-14T10:50:36.829Z",
+  "generatedIst": "14/12/2026, 16:20:36 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:11 IST",
     "channel": "#pr-reviews",
@@ -270,41 +270,6 @@
     }
   ],
   "inbound": [
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6683",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6683,
-        "title": "IO-247990: gate storage-provider connections on uninstall and step routes",
-        "url": "https://github.com/celigo/resource-management/pull/6683",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:10:04Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-247990",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "status": "Stage 4 r5 running",
-      "awaiting": "stage4",
-      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
-      "vishalReview": "COMMENTED 6328068394 at 7229f559 (r4 NEEDS_ATTENTION) + thread replies + inline :320",
-      "openComments": [
-        "blocker: form uninstall fixture missing form definition (13 route tests invalid form)",
-        "blocker: third IO-243258 sink test (4543) still missing permissionContext",
-        "product: backport / models strip / AccessScope audit (non-blocking)"
-      ],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
     {
       "kind": "inbound",
       "pr": {
@@ -818,7 +783,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:39:50Z",
+        "updatedAt": "2026-12-14T10:45:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -870,6 +835,35 @@
       "slackUrl": null,
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6920",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6920,
+        "title": "IO-248627: gate /diagnostics/memory behind flag, support-user JWT, storage check and one-run guard",
+        "url": "https://github.com/celigo/resource-management/pull/6920",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T10:02:18Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-248627",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
+      "status": "Stage 4 r1 running",
+      "awaiting": "stage4",
+      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -889,35 +883,6 @@
     }
   ],
   "waitingOnMe": [
-    {
-      "jira": "IO-247990",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
-      "pr": {
-        "key": "celigo/resource-management#6683",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6683,
-        "title": "IO-247990: gate storage-provider connections on uninstall and step routes",
-        "url": "https://github.com/celigo/resource-management/pull/6683",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:10:04Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 r5 running",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
     {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
@@ -1079,7 +1044,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:39:50Z",
+        "updatedAt": "2026-12-14T10:45:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -1091,6 +1056,33 @@
       "note": "LIGHT_CHECK_CLEAN_AWAITING_CI",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-248627",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
+      "pr": {
+        "key": "celigo/resource-management#6920",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6920,
+        "title": "IO-248627: gate /diagnostics/memory behind flag, support-user JWT, storage check and one-run guard",
+        "url": "https://github.com/celigo/resource-management/pull/6920",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T10:02:18Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 r1 running",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519"
     }
   ],
   "waitingOnOthers": [
