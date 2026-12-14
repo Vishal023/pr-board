@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T08:33:56.794Z",
-  "generatedIst": "14/12/2026, 14:03:56 IST",
+  "generatedAt": "2026-12-14T08:43:09.782Z",
+  "generatedIst": "14/12/2026, 14:13:09 IST",
   "source": {
-    "patchUpdated": "2026-12-14 13:42 IST",
+    "patchUpdated": "2026-12-14 14:12 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -55,7 +55,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 13:42 IST: Atul nudge #3; Jenkins #14700 FAIL on f98a167; CI ask 7691956530"
+          "pendingNote": "2026-12-14 14:12 IST: head 67bb849 after CI fix round 8; Jenkins #14722 pending"
         }
       ],
       "openCount": 1,
@@ -282,7 +282,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:32:31Z",
+        "updatedAt": "2026-12-14T08:42:11Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -829,7 +829,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:30:35Z",
+        "updatedAt": "2026-12-14T08:38:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -877,7 +877,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:32:31Z",
+        "updatedAt": "2026-12-14T08:42:11Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1055,7 +1055,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T08:30:35Z",
+        "updatedAt": "2026-12-14T08:38:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -1096,7 +1096,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 13:42 IST: Atul nudge #3; Jenkins #14700 FAIL on f98a167; CI ask 7691956530"
+        "pendingNote": "2026-12-14 14:12 IST: head 67bb849 after CI fix round 8; Jenkins #14722 pending"
       },
       "waitingOn": [
         "Atul Goel"
