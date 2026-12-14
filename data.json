@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T05:53:33.434Z",
-  "generatedIst": "14/12/2026, 11:23:33 IST",
+  "generatedAt": "2026-12-14T05:56:54.256Z",
+  "generatedIst": "14/12/2026, 11:26:54 IST",
   "source": {
     "patchUpdated": "2026-12-14 11:17 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 14,
+    "inbound": 15,
     "authoredUnwatched": 2,
-    "waitingOnMe": 5,
+    "waitingOnMe": 6,
     "waitingOnOthers": 11,
     "drafts": 4
   },
@@ -736,6 +736,35 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
       "isDraft": false,
       "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6763",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6763,
+        "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
+        "url": "https://github.com/celigo/resource-management/pull/6763",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T13:24:27Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-248194",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -903,6 +932,33 @@
       "note": "Stage 4 running",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227337436079"
+    },
+    {
+      "jira": "IO-248194",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
+      "pr": {
+        "key": "celigo/resource-management#6763",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6763,
+        "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
+        "url": "https://github.com/celigo/resource-management/pull/6763",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T13:24:27Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 running",
+      "slackUrl": null,
+      "slackPermalink": null
     }
   ],
   "waitingOnOthers": [
