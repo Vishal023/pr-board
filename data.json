@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:56:30.433Z",
-  "generatedIst": "14/12/2026, 12:26:30 IST",
+  "generatedAt": "2026-12-14T07:02:30.014Z",
+  "generatedIst": "14/12/2026, 12:32:30 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:23 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 18,
+    "inbound": 19,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
+    "waitingOnMe": 7,
     "waitingOnOthers": 14,
     "drafts": 4
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T06:53:01Z",
+          "updatedAt": "2026-12-14T06:59:19Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -272,6 +272,35 @@
     {
       "kind": "inbound",
       "pr": {
+        "key": "celigo/resource-management#6683",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6683,
+        "title": "IO-247990: gate storage-provider connections on uninstall and step routes",
+        "url": "https://github.com/celigo/resource-management/pull/6683",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T06:12:04Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-247990",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
+      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951386)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
         "key": "celigo/resource-management#6714",
         "owner": "celigo",
         "repo": "resource-management",
@@ -282,7 +311,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:55:03Z",
+        "updatedAt": "2026-12-14T07:01:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -905,6 +934,33 @@
   ],
   "waitingOnMe": [
     {
+      "jira": "IO-247990",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247990",
+      "pr": {
+        "key": "celigo/resource-management#6683",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6683,
+        "title": "IO-247990: gate storage-provider connections on uninstall and step routes",
+        "url": "https://github.com/celigo/resource-management/pull/6683",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T06:12:04Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 running",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
       "pr": {
@@ -1099,7 +1155,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:53:01Z",
+        "updatedAt": "2026-12-14T06:59:19Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1246,7 +1302,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:55:03Z",
+        "updatedAt": "2026-12-14T07:01:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
