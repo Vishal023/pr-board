@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T10:36:00.182Z",
-  "generatedIst": "14/12/2026, 16:06:00 IST",
+  "generatedAt": "2026-12-14T10:42:33.139Z",
+  "generatedIst": "14/12/2026, 16:12:33 IST",
   "source": {
-    "patchUpdated": "2026-12-14 15:41 IST",
+    "patchUpdated": "2026-12-14 16:11 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 6,
     "inbound": 18,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 7,
+    "waitingOnOthers": 13,
     "drafts": 4
   },
   "outbound": [
@@ -808,34 +808,30 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/user-management#132",
+        "key": "celigo/user-management#133",
         "owner": "celigo",
         "repo": "user-management",
-        "number": 132,
+        "number": 133,
         "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
-        "url": "https://github.com/celigo/user-management/pull/132",
+        "url": "https://github.com/celigo/user-management/pull/133",
         "state": "OPEN",
         "isDraft": false,
-        "author": "app/cursor",
+        "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:35:56Z",
+        "updatedAt": "2026-12-14T10:39:50Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED"
-        },
+        "humanReviews": {},
         "live": true
       },
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "APPROVED",
-      "awaiting": "follow-ups (30m owner note)",
+      "status": "LIGHT_CHECK_CLEAN_AWAITING_CI",
+      "awaiting": "ci/jenkins green then APPROVE",
       "author": "app/cursor (CORE_BUG_RESOLVER, Core_Agent_REPROCESS)",
-      "vishalReview": "APPROVED 6327354349 at 5e980b96 (r1 CLEAN, 2 test nits inline)",
+      "vishalReview": null,
       "openComments": [
-        "nit: supportShare lock not asserted (test L167)",
-        "nit: no extra-key/non-object validator test (L46)",
         "Vishal023 read-only on UMS: approval doesn't satisfy required review",
-        "UMS main/2027.1.1-fb still unguarded (UMS not live)"
+        "#pr-reviews post still links closed #132"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -1066,6 +1062,33 @@
       ],
       "mine": true,
       "note": "Stage 4 r1 running",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": "IO-248194",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
+      "pr": {
+        "key": "celigo/user-management#133",
+        "owner": "celigo",
+        "repo": "user-management",
+        "number": 133,
+        "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
+        "url": "https://github.com/celigo/user-management/pull/133",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T10:39:50Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "LIGHT_CHECK_CLEAN_AWAITING_CI",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1457,35 +1480,6 @@
       ],
       "mine": false,
       "note": "1 open comment(s)",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "pr": {
-        "key": "celigo/user-management#132",
-        "owner": "celigo",
-        "repo": "user-management",
-        "number": 132,
-        "title": "IO-248194: reject malformed integrationAccessLevel on invite, accept and support-share create",
-        "url": "https://github.com/celigo/user-management/pull/132",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:35:56Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "author"
-      ],
-      "mine": false,
-      "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     },
