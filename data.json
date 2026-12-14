@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T11:18:04.073Z",
-  "generatedIst": "14/12/2026, 16:48:04 IST",
+  "generatedAt": "2026-12-14T11:22:05.252Z",
+  "generatedIst": "14/12/2026, 16:52:05 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -752,7 +752,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:15:30Z",
+        "updatedAt": "2026-12-14T11:20:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -861,12 +861,14 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Approved; 30m post-approval follow-up loop until merge/close (owner note 2026-12-14 16:02)",
-      "awaiting": "merge (human reviewers Atul/Kanwer)",
+      "status": "Vishal023 APPROVED bd428454; Kanwer COMMENTED with OpenAPI Major; re-review on new commit",
+      "awaiting": "author (Core address automation running since 11:17Z for Kanwer review)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
       "vishalReview": "APPROVED 6328553716 at bd428454",
       "openComments": [
-        "nit (non-blocking): commonUtil.js:294 ObjectId filter",
+        "Kanwer review 6329522797 (COMMENTED 11:17 UTC): MAJOR OpenAPI maxItems + 400/422 shapes for transfers.yml _integrationIds and netsuite.yml connectors (threads 4912144070, 4912144087)",
+        "Kanwer minors (consider/follow-up): silent allowlist drops 4912144096; dbUtil Object.values filter 4912144114; _registeredConnectionIds cap 4912144142; netsuite source nit 4912144150",
+        "Vishal nit ObjectId filter: author deferred",
         "Fix Version 2027.1.1 unset (human)"
       ],
       "slackUrl": null,
@@ -886,18 +888,25 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:02:18Z",
+        "updatedAt": "2026-12-14T11:20:46Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": "IO-248627",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
-      "status": "Stage 4 r1 running",
-      "awaiting": "stage4",
+      "status": "NEEDS_ATTENTION r1",
+      "awaiting": "author",
       "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED",
+      "openComments": [
+        "errorStore missing source on 3 new entries (Blocker)",
+        "tests miss in-flight upload guard; prefer #6915 tests",
+        "env.yaml devops_configured true vs safe default",
+        "duplicate of #6915 + Fix Version vs epic Target Version"
+      ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
       "isDraft": false,
       "hold": null
@@ -1114,16 +1123,18 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T10:02:18Z",
+        "updatedAt": "2026-12-14T11:20:46Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "waitingOn": [
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 r1 running",
+      "note": "NEEDS_ATTENTION r1",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519"
     },
@@ -1532,7 +1543,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:15:30Z",
+        "updatedAt": "2026-12-14T11:20:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED"
@@ -1628,10 +1639,10 @@
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     }
