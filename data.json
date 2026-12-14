@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T13:01:34.428Z",
-  "generatedIst": "14/12/2026, 18:31:34 IST",
+  "generatedAt": "2026-12-14T13:14:36.867Z",
+  "generatedIst": "14/12/2026, 18:44:36 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 19,
     "authoredUnwatched": 2,
-    "waitingOnMe": 5,
-    "waitingOnOthers": 15,
+    "waitingOnMe": 6,
+    "waitingOnOthers": 14,
     "drafts": 4
   },
   "outbound": [
@@ -44,7 +44,7 @@
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-14T09:01:38Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "Vishal023": "COMMENTED",
             "kanwersingh": "COMMENTED",
@@ -162,7 +162,7 @@
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-10T08:19:23Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "Vishal023": "APPROVED",
             "kanwersingh": "APPROVED",
@@ -277,7 +277,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -579,7 +579,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -610,7 +610,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -706,7 +706,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:00:57Z",
+        "updatedAt": "2026-12-14T13:10:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
@@ -778,7 +778,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:40:31Z",
+        "updatedAt": "2026-12-14T13:13:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -789,15 +789,16 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Vishal023 APPROVED bd428454; Kanwer COMMENTED with OpenAPI Major; re-review on new commit",
-      "awaiting": "stage4 r5",
+      "status": "r5 NEEDS_ATTENTION; waiting on author",
+      "awaiting": "author (drop clone.js:372 free copy)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
-      "vishalReview": "APPROVED 6328553716 at bd428454 (dismissed by push); r4 CLEAN at f3f37a7b not posted (superseded)",
+      "vishalReview": "COMMENTED 6331218087 at fac60b57 (r5); prior APPROVE 6328553716 at bd428454 dismissed",
       "openComments": [
-        "Atul review 6330343914 thread 4912810724: pre-existing clone privileged-field Major; author fix fac60b57 (r5 verifying)",
-        "Kanwer review 6329522797 (COMMENTED 11:17 UTC): MAJOR OpenAPI maxItems + 400/422 shapes for transfers.yml _integrationIds and netsuite.yml connectors (threads 4912144070, 4912144087)",
-        "Kanwer minors (consider/follow-up): silent allowlist drops 4912144096; dbUtil Object.values filter 4912144114; _registeredConnectionIds cap 4912144142; netsuite source nit 4912144150",
-        "Vishal nit ObjectId filter: author deferred",
+        "important: clone.js:372 free copy flips sandbox clones to production (thread 4913103039)",
+        "minor: fetchUtil.js:758 load-time read in require cycle",
+        "minor: cap test + clone test pin helpers not wiring",
+        "Atul CHANGES_REQUESTED 6330343914 still on PR (his thread resolved) — needs his re-review",
+        "Kanwer declined minors 4912144096/4912144150 — his call",
         "Fix Version 2027.1.1 unset (human)"
       ],
       "slackUrl": null,
@@ -817,7 +818,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:46:39Z",
+        "updatedAt": "2026-12-14T13:09:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
@@ -852,10 +853,10 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:00:58Z",
+        "updatedAt": "2026-12-14T13:09:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "COMMENTED"
+          "celigo-atul": "APPROVED"
         },
         "live": true
       },
@@ -964,7 +965,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -993,7 +994,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1009,6 +1010,37 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
     },
     {
+      "jira": "IO-247989",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
+      "pr": {
+        "key": "celigo/resource-management#6688",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6688,
+        "title": "IO-247989: stop lodash array-like iteration on request bodies with a numeric length (CWE-606)",
+        "url": "https://github.com/celigo/resource-management/pull/6688",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T13:13:07Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "CHANGES_REQUESTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "r5 NEEDS_ATTENTION; waiting on author",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
       "jira": "IO-247763",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
       "pr": {
@@ -1022,10 +1054,10 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:00:58Z",
+        "updatedAt": "2026-12-14T13:09:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "COMMENTED"
+          "celigo-atul": "APPROVED"
         },
         "live": true
       },
@@ -1054,7 +1086,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T09:01:38Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -1165,7 +1197,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -1405,7 +1437,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:00:57Z",
+        "updatedAt": "2026-12-14T13:10:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
@@ -1454,37 +1486,6 @@
       "slackPermalink": null
     },
     {
-      "jira": "IO-247989",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "pr": {
-        "key": "celigo/resource-management#6688",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6688,
-        "title": "IO-247989: stop lodash array-like iteration on request bodies with a numeric length (CWE-606)",
-        "url": "https://github.com/celigo/resource-management/pull/6688",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:40:31Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "CHANGES_REQUESTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "author"
-      ],
-      "mine": false,
-      "note": "5 open comment(s)",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-248627",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
       "pr": {
@@ -1498,7 +1499,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:46:39Z",
+        "updatedAt": "2026-12-14T13:09:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
