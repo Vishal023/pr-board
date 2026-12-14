@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T06:10:12.769Z",
-  "generatedIst": "14/12/2026, 11:40:12 IST",
+  "generatedAt": "2026-12-14T06:13:30.309Z",
+  "generatedIst": "14/12/2026, 11:43:30 IST",
   "source": {
-    "patchUpdated": "2026-12-14 11:17 IST",
+    "patchUpdated": "2026-12-14 11:42 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
     "outboundPosts": 5,
     "outboundOpenPrs": 6,
-    "inbound": 16,
+    "inbound": 18,
     "authoredUnwatched": 2,
-    "waitingOnMe": 7,
+    "waitingOnMe": 9,
     "waitingOnOthers": 11,
     "drafts": 4
   },
@@ -54,7 +54,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 09:40 IST."
+          "pendingNote": "2026-12-14 11:42 IST: nudge #2 Atul+Kanwer ts 1797228715.876579"
         }
       ],
       "openCount": 1,
@@ -268,6 +268,68 @@
     }
   ],
   "inbound": [
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6714",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6714,
+        "title": "IO-247761: drop privileged fields from clone/install request bodies",
+        "url": "https://github.com/celigo/resource-management/pull/6714",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T11:34:47Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-247761",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
+      "status": "Stage 4 running",
+      "awaiting": "stage4",
+      "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6715",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6715,
+        "title": "IO-247987: run generic PUT body checks on distributed import route",
+        "url": "https://github.com/celigo/resource-management/pull/6715",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T11:24:13Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-247987",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
+      "status": "REVIEWING",
+      "awaiting": "stage4",
+      "author": "sj-celigo (Core bug-fix agent; Slack ask by Kanwer Singh U093DGB4L9M)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
+      "isDraft": false,
+      "hold": null
+    },
     {
       "kind": "inbound",
       "pr": {
@@ -816,6 +878,64 @@
   ],
   "waitingOnMe": [
     {
+      "jira": "IO-247761",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247761",
+      "pr": {
+        "key": "celigo/resource-management#6714",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6714,
+        "title": "IO-247761: drop privileged fields from clone/install request bodies",
+        "url": "https://github.com/celigo/resource-management/pull/6714",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T11:34:47Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 running",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479"
+    },
+    {
+      "jira": "IO-247987",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
+      "pr": {
+        "key": "celigo/resource-management#6715",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6715,
+        "title": "IO-247987: run generic PUT body checks on distributed import route",
+        "url": "https://github.com/celigo/resource-management/pull/6715",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-11T11:24:13Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEWING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779"
+    },
+    {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
       "pr": {
@@ -1047,7 +1167,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 09:40 IST."
+        "pendingNote": "2026-12-14 11:42 IST: nudge #2 Atul+Kanwer ts 1797228715.876579"
       },
       "waitingOn": [
         "Atul Goel",
