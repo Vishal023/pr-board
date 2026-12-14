@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:08:39.864Z",
-  "generatedIst": "14/12/2026, 17:38:39 IST",
+  "generatedAt": "2026-12-14T12:12:53.251Z",
+  "generatedIst": "14/12/2026, 17:42:53 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -706,7 +706,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:06:10Z",
+        "updatedAt": "2026-12-14T12:12:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -721,7 +721,8 @@
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
       "vishalReview": "APPROVED 6326277228 at a106ddfc (r2 RMS-only CLEAN; UMS twin still required)",
       "openComments": [
-        "UMS twin (thread 4909134241, unresolved) — waiting on Core agent PR in celigo/user-management"
+        "Kanwer Minor (accept OpenAPI item schema) + Nit (accept tests) deferred to follow-up after merge (reply r4912755289)",
+        "awaiting write-access APPROVE (Kanwer COMMENTED 6330188696)"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -740,7 +741,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:07:41Z",
+        "updatedAt": "2026-12-14T12:08:34Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
@@ -755,7 +756,7 @@
       "author": "app/cursor (CORE_BUG_RESOLVER, Core_Agent_REPROCESS)",
       "vishalReview": "APPROVED 6329251538 at 87090f65 (light check; src identical to reviewed #132)",
       "openComments": [
-        "Vishal023 read-only on UMS: approval doesn't satisfy required review"
+        "awaiting write-access APPROVE (Kanwer COMMENTED 6330223131)"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -774,7 +775,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:45:40Z",
+        "updatedAt": "2026-12-14T12:10:24Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1400,7 +1401,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:06:10Z",
+        "updatedAt": "2026-12-14T12:12:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1412,7 +1413,7 @@
         "author"
       ],
       "mine": false,
-      "note": "1 open comment(s)",
+      "note": "2 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1430,7 +1431,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:07:41Z",
+        "updatedAt": "2026-12-14T12:08:34Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
@@ -1460,7 +1461,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T11:45:40Z",
+        "updatedAt": "2026-12-14T12:10:24Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
