@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T06:40:36.373Z",
-  "generatedIst": "14/12/2026, 12:10:36 IST",
+  "generatedAt": "2026-12-14T06:42:58.987Z",
+  "generatedIst": "14/12/2026, 12:12:58 IST",
   "source": {
-    "patchUpdated": "2026-12-14 11:42 IST",
+    "patchUpdated": "2026-12-14 12:12 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T06:38:09Z",
+          "updatedAt": "2026-12-14T06:42:16Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -55,7 +55,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 11:42 IST: nudge #2 Atul+Kanwer ts 1797228715.876579"
+          "pendingNote": "2026-12-14 12:12 IST: Kanwer COMMENTED 6325683603 (2 Majors); held; need Vishal — cannot push celigo/*"
         }
       ],
       "openCount": 1,
@@ -782,7 +782,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:40:31Z",
+        "updatedAt": "2026-12-14T06:41:21Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -819,7 +819,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:39:20Z",
+        "updatedAt": "2026-12-14T06:42:49Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1086,7 +1086,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:40:31Z",
+        "updatedAt": "2026-12-14T06:41:21Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1116,7 +1116,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:39:20Z",
+        "updatedAt": "2026-12-14T06:42:49Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1147,7 +1147,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:38:09Z",
+        "updatedAt": "2026-12-14T06:42:16Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1159,7 +1159,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 11:42 IST: nudge #2 Atul+Kanwer ts 1797228715.876579"
+        "pendingNote": "2026-12-14 12:12 IST: Kanwer COMMENTED 6325683603 (2 Majors); held; need Vishal — cannot push celigo/*"
       },
       "waitingOn": [
         "Atul Goel"
