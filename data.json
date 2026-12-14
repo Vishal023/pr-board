@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:18:17.109Z",
-  "generatedIst": "14/12/2026, 17:48:17 IST",
+  "generatedAt": "2026-12-14T12:22:17.817Z",
+  "generatedIst": "14/12/2026, 17:52:17 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 19,
     "authoredUnwatched": 2,
-    "waitingOnMe": 5,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 4,
+    "waitingOnOthers": 15,
     "drafts": 5
   },
   "outbound": [
@@ -441,7 +441,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T12:02:04Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -472,7 +472,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-26T11:31:56Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED",
@@ -538,7 +538,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-24T10:56:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -642,7 +642,7 @@
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-02T13:54:20Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "SushmaPydichetti": "APPROVED"
@@ -706,7 +706,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:17:54Z",
+        "updatedAt": "2026-12-14T12:18:29Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -716,13 +716,13 @@
       },
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "APPROVED",
-      "awaiting": "follow-ups (30m owner note)",
+      "status": "DELTA_CLEAN_AWAITING_CI",
+      "awaiting": "ci/jenkins #14804 green at 7aa7717d then re-APPROVE",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
       "vishalReview": "APPROVED 6326277228 at a106ddfc (r2 RMS-only CLEAN; UMS twin still required)",
       "openComments": [
-        "Kanwer Minor (accept OpenAPI item schema) + Nit (accept tests) deferred to follow-up after merge (reply r4912755289)",
-        "awaiting write-access APPROVE (Kanwer COMMENTED 6330188696)"
+        "Kanwer Nit (accept tests) follow-up after merge",
+        "awaiting write-access APPROVE"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -813,24 +813,21 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:04:28Z",
+        "updatedAt": "2026-12-14T12:20:27Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
       "story": "IO-248627",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
-      "status": "Stage 4 r2 running",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "sj-celigo (Core bug-fix; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": "COMMENTED",
+      "vishalReview": "APPROVED",
       "openComments": [
-        "errorStore missing source on 3 new entries (Blocker)",
-        "tests miss in-flight upload guard; prefer #6915 tests",
-        "env.yaml devops_configured true vs safe default",
-        "duplicate of #6915 + Fix Version vs epic Target Version"
+        "non-blocking: stale PR description / Target Version 2027.1.1 vs epic"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
       "isDraft": false,
@@ -930,7 +927,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-24T10:56:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -1004,35 +1001,6 @@
       "note": "COMMENTED (r1 at d34e5332); r2 review of f96748f0 done but not posted (superseded). Next run: re-review 1ded3c5c (bot round-2 summary 15:36 IST = author signal); new agent needed (reply refused).",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
-    },
-    {
-      "jira": "IO-248627",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
-      "pr": {
-        "key": "celigo/resource-management#6920",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6920,
-        "title": "IO-248627: gate /diagnostics/memory behind flag, support-user JWT, storage check and one-run guard",
-        "url": "https://github.com/celigo/resource-management/pull/6920",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:04:28Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 r2 running",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519"
     }
   ],
   "waitingOnOthers": [
@@ -1282,7 +1250,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-26T11:31:56Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED",
@@ -1344,7 +1312,7 @@
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-02T13:54:20Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "SushmaPydichetti": "APPROVED"
@@ -1402,7 +1370,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:17:54Z",
+        "updatedAt": "2026-12-14T12:18:29Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1478,6 +1446,35 @@
       "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-248627",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
+      "pr": {
+        "key": "celigo/resource-management#6920",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6920,
+        "title": "IO-248627: gate /diagnostics/memory behind flag, support-user JWT, storage check and one-run guard",
+        "url": "https://github.com/celigo/resource-management/pull/6920",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T12:20:27Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797245108060519"
     }
   ],
   "drafts": [
@@ -1527,7 +1524,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T12:02:04Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
