@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T09:16:15.853Z",
-  "generatedIst": "14/12/2026, 14:46:15 IST",
+  "generatedAt": "2026-12-14T09:42:49.541Z",
+  "generatedIst": "14/12/2026, 15:12:49 IST",
   "source": {
-    "patchUpdated": "2026-12-14 14:42 IST",
+    "patchUpdated": "2026-12-14 15:12 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -283,8 +283,8 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T09:12:52Z",
-        "mergeable": "MERGEABLE",
+        "updatedAt": "2026-12-14T09:27:47Z",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -757,7 +757,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T09:11:12Z",
+        "updatedAt": "2026-12-14T09:23:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -814,8 +814,8 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T09:12:52Z",
-        "mergeable": "MERGEABLE",
+        "updatedAt": "2026-12-14T09:27:47Z",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED"
         },
@@ -963,7 +963,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T09:11:12Z",
+        "updatedAt": "2026-12-14T09:23:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
