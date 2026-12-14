@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:42:58.987Z",
-  "generatedIst": "14/12/2026, 12:12:58 IST",
+  "generatedAt": "2026-12-14T06:44:01.062Z",
+  "generatedIst": "14/12/2026, 12:14:01 IST",
   "source": {
     "patchUpdated": "2026-12-14 12:12 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 6,
     "inbound": 18,
     "authoredUnwatched": 2,
-    "waitingOnMe": 8,
-    "waitingOnOthers": 12,
+    "waitingOnMe": 7,
+    "waitingOnOthers": 13,
     "drafts": 4
   },
   "outbound": [
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "app/cursor",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T06:42:16Z",
+          "updatedAt": "2026-12-14T06:42:47Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -313,20 +313,26 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T11:24:13Z",
+        "updatedAt": "2026-12-14T06:43:02Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "APPROVED"
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
       "story": "IO-247987",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "status": "REVIEWING",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "sj-celigo (Core bug-fix agent; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "APPROVED 6325796721 at 2e532fa (r1 CLEAN; approve body with 2 minors + nits note)",
+      "openComments": [
+        "minor: PR description prod PUT counts / HMAC cmd / 130→133",
+        "minor: follow-up ticket for export parity + async-helper; link/close IO-247650",
+        "nits: injectRoutingInfo order; in-share assert body; fixture leaks",
+        "pre-existing FYI: validateModels _connectorId shortcut (separate ticket)"
+      ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
       "isDraft": false,
       "hold": null
@@ -819,7 +825,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:42:49Z",
+        "updatedAt": "2026-12-14T06:43:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -922,35 +928,6 @@
       "note": "Stage 4 running",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227333220479"
-    },
-    {
-      "jira": "IO-247987",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "pr": {
-        "key": "celigo/resource-management#6715",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6715,
-        "title": "IO-247987: run generic PUT body checks on distributed import route",
-        "url": "https://github.com/celigo/resource-management/pull/6715",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-11T11:24:13Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEWING",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779"
     },
     {
       "jira": "IO-243444",
@@ -1116,7 +1093,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:42:49Z",
+        "updatedAt": "2026-12-14T06:43:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1147,7 +1124,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T06:42:16Z",
+        "updatedAt": "2026-12-14T06:42:47Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1279,6 +1256,36 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-247987",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
+      "pr": {
+        "key": "celigo/resource-management#6715",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6715,
+        "title": "IO-247987: run generic PUT body checks on distributed import route",
+        "url": "https://github.com/celigo/resource-management/pull/6715",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T06:43:02Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797227345322779"
     },
     {
       "jira": "IO-246763",
