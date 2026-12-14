@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:11:37.271Z",
-  "generatedIst": "14/12/2026, 09:41:37 IST",
+  "generatedAt": "2026-12-14T04:27:34.654Z",
+  "generatedIst": "14/12/2026, 09:57:34 IST",
   "source": {
     "patchUpdated": "2026-12-14 09:41 IST",
     "channel": "#pr-reviews",
@@ -247,7 +247,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T04:06:53Z",
+          "updatedAt": "2026-12-14T04:20:52Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "APPROVED",
@@ -261,7 +261,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-14 09:32 IST: branch-update done 580257de; conflicts signin.test.js + test-groups.json; waiting Jenkins/CI then draft Sandeep merge ask"
+          "pendingNote": "2026-12-14 09:56 IST: Jenkins #2743 SUCCESS on 580257de; drafted Sandeep merge ask in Patch chat (awaiting Vishal send OK)"
         }
       ],
       "openCount": 1,
@@ -323,7 +323,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -780,7 +780,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1011,7 +1011,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T04:06:53Z",
+        "updatedAt": "2026-12-14T04:20:52Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
@@ -1025,7 +1025,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-14 09:32 IST: branch-update done 580257de; conflicts signin.test.js + test-groups.json; waiting Jenkins/CI then draft Sandeep merge ask"
+        "pendingNote": "2026-12-14 09:56 IST: Jenkins #2743 SUCCESS on 580257de; drafted Sandeep merge ask in Patch chat (awaiting Vishal send OK)"
       },
       "waitingOn": [
         "merge"
