@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:51:00.794Z",
-  "generatedIst": "15/12/2026, 10:21:00 IST",
+  "generatedAt": "2026-12-15T04:52:20.557Z",
+  "generatedIst": "15/12/2026, 10:22:20 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -878,7 +878,7 @@
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:45:32Z"
+      "updatedAt": "2026-12-15T04:52:18Z"
     },
     {
       "key": "celigo/resource-management#6992",
@@ -1609,7 +1609,7 @@
         "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:45:32Z"
+        "updatedAt": "2026-12-15T04:52:18Z"
       },
       "waitingOn": [
         "unknown"
