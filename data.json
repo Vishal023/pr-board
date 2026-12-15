@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T09:43:27.961Z",
-  "generatedIst": "15/12/2026, 15:13:27 IST",
+  "generatedAt": "2026-12-15T09:48:49.242Z",
+  "generatedIst": "15/12/2026, 15:18:49 IST",
   "source": {
-    "patchUpdated": "2026-12-15 15:02 IST",
+    "patchUpdated": "2026-12-15 15:18 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -48,7 +48,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-15 14:56 IST: fix r1 landed 6802860 (merge f0905fc + String(_id) endpoint key); replied on threads 4926351649/1658/6966; awaiting Jenkins on new head"
+          "pendingNote": "2026-12-15 15:18 IST: tick — head 6802860 Jenkins #14974 building; behind base 2 (defer update until CI); bot ack/resolve comments marked handled"
         }
       ],
       "openCount": 1,
@@ -75,8 +75,8 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:25:59Z",
-          "mergeable": "CONFLICTING",
+          "updatedAt": "2026-12-15T09:48:17Z",
+          "mergeable": "MERGEABLE",
           "humanReviews": {},
           "live": true,
           "jira": "IO-247989",
@@ -111,7 +111,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:33:01Z",
+          "updatedAt": "2026-12-15T09:47:37Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED"
@@ -1455,7 +1455,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-15 14:56 IST: fix r1 landed 6802860 (merge f0905fc + String(_id) endpoint key); replied on threads 4926351649/1658/6966; awaiting Jenkins on new head"
+        "pendingNote": "2026-12-15 15:18 IST: tick — head 6802860 Jenkins #14974 building; behind base 2 (defer update until CI); bot ack/resolve comments marked handled"
       },
       "waitingOn": [
         "merge"
@@ -1479,8 +1479,8 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:25:59Z",
-        "mergeable": "CONFLICTING",
+        "updatedAt": "2026-12-15T09:48:17Z",
+        "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true,
         "jira": "IO-247989",
@@ -1512,7 +1512,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:33:01Z",
+        "updatedAt": "2026-12-15T09:47:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
