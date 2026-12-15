@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:22:36.721Z",
-  "generatedIst": "15/12/2026, 10:52:36 IST",
+  "generatedAt": "2026-12-15T05:32:24.723Z",
+  "generatedIst": "15/12/2026, 11:02:24 IST",
   "source": {
     "patchUpdated": "2026-12-15 10:50 IST",
     "channel": "#pr-reviews",
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:19:17Z",
+          "updatedAt": "2026-12-15T05:31:47Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {},
           "live": true,
@@ -131,9 +131,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:19:40Z",
+          "updatedAt": "2026-12-15T05:31:04Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {},
+          "humanReviews": {
+            "celigo-atul": "COMMENTED"
+          },
           "live": true,
           "jira": "IO-246835",
           "branch": "IO-246835-fb",
@@ -153,9 +155,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:19:35Z",
+          "updatedAt": "2026-12-15T05:31:40Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {},
+          "humanReviews": {
+            "celigo-atul": "CHANGES_REQUESTED"
+          },
           "live": true,
           "jira": "IO-246835",
           "branch": "IO-246835-fb",
@@ -190,7 +194,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -223,7 +227,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T05:21:24Z",
+        "updatedAt": "2026-12-15T05:27:17Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -250,16 +254,17 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 6948,
-        "title": "IO-247985: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
+        "title": "IO-249118: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
         "url": "https://github.com/celigo/resource-management/pull/6948",
         "state": "OPEN",
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:02:45Z",
+        "updatedAt": "2026-12-15T05:24:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -281,16 +286,17 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 6926,
-        "title": "IO-247985: enforce OTT and HMAC auth on connector license routes",
+        "title": "IO-249119: Enforce OTT and HMAC auth restrictions on connector license admin routes (MED-42)",
         "url": "https://github.com/celigo/resource-management/pull/6926",
         "state": "OPEN",
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:44:22Z",
+        "updatedAt": "2026-12-15T05:29:29Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -994,17 +1000,18 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 6924,
-        "title": "IO-247985: enforce connection, stack, and script access on template clone",
+        "title": "IO-249120: Enforce connection, stack, and script access on template clone (MED-10)",
         "url": "https://github.com/celigo/resource-management/pull/6924",
         "state": "OPEN",
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-14T17:26:04Z",
+        "updatedAt": "2026-12-15T05:30:01Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
-          "vineetbro": "CHANGES_REQUESTED"
+          "vineetbro": "CHANGES_REQUESTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -1026,7 +1033,7 @@
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:54:26Z"
+      "updatedAt": "2026-12-15T05:31:49Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -1058,7 +1065,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:19:17Z",
+        "updatedAt": "2026-12-15T05:31:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true,
@@ -1092,9 +1099,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:19:40Z",
+        "updatedAt": "2026-12-15T05:31:04Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "celigo-atul": "COMMENTED"
+        },
         "live": true,
         "jira": "IO-246835",
         "branch": "IO-246835-fb",
@@ -1104,7 +1113,6 @@
         "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot im#5054 to Vishal023 fork PR. Reviewers Atul IO-247466, Kanwer IO-247467. Product=manage-everywhere."
       },
       "waitingOn": [
-        "Atul Goel",
         "Kanwer Singh"
       ],
       "mine": true,
@@ -1126,9 +1134,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:19:35Z",
+        "updatedAt": "2026-12-15T05:31:40Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "celigo-atul": "CHANGES_REQUESTED"
+        },
         "live": true,
         "jira": "IO-246835",
         "branch": "IO-246835-fb",
@@ -1160,7 +1170,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T05:21:24Z",
+        "updatedAt": "2026-12-15T05:27:17Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1185,16 +1195,17 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 6948,
-        "title": "IO-247985: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
+        "title": "IO-249118: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
         "url": "https://github.com/celigo/resource-management/pull/6948",
         "state": "OPEN",
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:02:45Z",
+        "updatedAt": "2026-12-15T05:24:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -1214,16 +1225,17 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 6926,
-        "title": "IO-247985: enforce OTT and HMAC auth on connector license routes",
+        "title": "IO-249119: Enforce OTT and HMAC auth restrictions on connector license admin routes (MED-42)",
         "url": "https://github.com/celigo/resource-management/pull/6926",
         "state": "OPEN",
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T12:44:22Z",
+        "updatedAt": "2026-12-15T05:29:29Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -1424,17 +1436,18 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 6924,
-        "title": "IO-247985: enforce connection, stack, and script access on template clone",
+        "title": "IO-249120: Enforce connection, stack, and script access on template clone (MED-10)",
         "url": "https://github.com/celigo/resource-management/pull/6924",
         "state": "OPEN",
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-14T17:26:04Z",
+        "updatedAt": "2026-12-15T05:30:01Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
-          "vineetbro": "CHANGES_REQUESTED"
+          "vineetbro": "CHANGES_REQUESTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -1500,7 +1513,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -1958,7 +1971,7 @@
         "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:54:26Z"
+        "updatedAt": "2026-12-15T05:31:49Z"
       },
       "waitingOn": [
         "unknown"
