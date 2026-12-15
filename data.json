@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:36:04.961Z",
-  "generatedIst": "15/12/2026, 12:06:04 IST",
+  "generatedAt": "2026-12-15T06:47:15.261Z",
+  "generatedIst": "15/12/2026, 12:17:15 IST",
   "source": {
     "patchUpdated": "2026-12-15 11:56 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
     "inbound": 23,
-    "authoredUnwatched": 6,
+    "authoredUnwatched": 9,
     "waitingOnMe": 12,
     "waitingOnOthers": 14,
-    "drafts": 8
+    "drafts": 11
   },
   "outbound": [
     {
@@ -134,7 +134,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:34:56Z",
+          "updatedAt": "2026-12-15T06:44:38Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
@@ -159,7 +159,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:05:27Z",
+          "updatedAt": "2026-12-15T06:44:30Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
@@ -1013,11 +1013,32 @@
   ],
   "authoredUnwatched": [
     {
+      "key": "celigo/resource-management#7019",
+      "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
+      "url": "https://github.com/celigo/resource-management/pull/7019",
+      "isDraft": true,
+      "updatedAt": "2026-12-15T06:47:02Z"
+    },
+    {
+      "key": "celigo/resource-management#7018",
+      "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
+      "url": "https://github.com/celigo/resource-management/pull/7018",
+      "isDraft": false,
+      "updatedAt": "2026-12-15T06:46:46Z"
+    },
+    {
+      "key": "celigo/resource-management#7017",
+      "title": "IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields",
+      "url": "https://github.com/celigo/resource-management/pull/7017",
+      "isDraft": false,
+      "updatedAt": "2026-12-15T06:45:08Z"
+    },
+    {
       "key": "celigo/resource-management#7015",
       "title": "Revert \"IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)\"",
       "url": "https://github.com/celigo/resource-management/pull/7015",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:27:42Z"
+      "updatedAt": "2026-12-15T06:38:02Z"
     },
     {
       "key": "celigo/resource-management#7014",
@@ -1106,7 +1127,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:34:56Z",
+        "updatedAt": "2026-12-15T06:44:38Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1143,7 +1164,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:05:27Z",
+        "updatedAt": "2026-12-15T06:44:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1950,11 +1971,65 @@
       "jira": null,
       "jiraUrl": null,
       "pr": {
+        "key": "celigo/resource-management#7019",
+        "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
+        "url": "https://github.com/celigo/resource-management/pull/7019",
+        "isDraft": true,
+        "updatedAt": "2026-12-15T06:47:02Z"
+      },
+      "waitingOn": [
+        "draft"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#7018",
+        "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
+        "url": "https://github.com/celigo/resource-management/pull/7018",
+        "isDraft": false,
+        "updatedAt": "2026-12-15T06:46:46Z"
+      },
+      "waitingOn": [
+        "unknown"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#7017",
+        "title": "IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields",
+        "url": "https://github.com/celigo/resource-management/pull/7017",
+        "isDraft": false,
+        "updatedAt": "2026-12-15T06:45:08Z"
+      },
+      "waitingOn": [
+        "unknown"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
         "key": "celigo/resource-management#7015",
         "title": "Revert \"IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)\"",
         "url": "https://github.com/celigo/resource-management/pull/7015",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:27:42Z"
+        "updatedAt": "2026-12-15T06:38:02Z"
       },
       "waitingOn": [
         "unknown"
