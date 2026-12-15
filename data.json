@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:18:44.393Z",
-  "generatedIst": "15/12/2026, 20:48:44 IST",
+  "generatedAt": "2026-12-15T23:35:37.233Z",
+  "generatedIst": "16/12/2026, 05:05:37 IST",
   "source": {
     "patchUpdated": "2026-12-15 18:39 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 17,
+    "inbound": 16,
     "authoredUnwatched": 10,
     "waitingOnMe": 7,
-    "waitingOnOthers": 13,
+    "waitingOnOthers": 12,
     "drafts": 12
   },
   "outbound": [
@@ -219,38 +219,6 @@
     }
   ],
   "inbound": [
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#7128",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7128,
-        "title": "IO-247985: address PR #6922 account-transfer approval review findings",
-        "url": "https://github.com/celigo/resource-management/pull/7128",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T15:17:38Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Sai-Srikar": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
-      "status": "APPROVED watching merge at c4c8600a (local commit-only F1/F2)",
-      "awaiting": "merge",
-      "author": "Atul Goel / celigo-atul",
-      "vishalReview": "APPROVED",
-      "openComments": [],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
     {
       "kind": "inbound",
       "pr": {
@@ -1175,36 +1143,6 @@
         "merge"
       ],
       "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
-      "pr": {
-        "key": "celigo/resource-management#7128",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7128,
-        "title": "IO-247985: address PR #6922 account-transfer approval review findings",
-        "url": "https://github.com/celigo/resource-management/pull/7128",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T15:17:38Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Sai-Srikar": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
