@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:52:16.495Z",
-  "generatedIst": "15/12/2026, 16:22:16 IST",
+  "generatedAt": "2026-12-15T10:52:52.202Z",
+  "generatedIst": "15/12/2026, 16:22:52 IST",
   "source": {
     "patchUpdated": "2026-12-15 16:21 IST",
     "channel": "#pr-reviews",
@@ -896,7 +896,7 @@
         "isDraft": false,
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:52:07Z",
+        "updatedAt": "2026-12-15T10:52:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -974,7 +974,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:51:50Z",
+        "updatedAt": "2026-12-15T10:52:49Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -983,11 +983,15 @@
       },
       "story": "IO-248650",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "WAITING_AUTHOR",
+      "awaiting": "author",
       "author": "Kanwer Singh / kanwersingh",
-      "vishalReview": "review running",
-      "openComments": [],
+      "vishalReview": "COMMENTED",
+      "openComments": [
+        "F1 Major: always-exact ≤2500 never checks deadline (diff.js:26) — reply 4928147101",
+        "F2 Minor: pairHunk deadline untested (ignoredPathRestore.js:148)",
+        "F3 Minor question: Target Version 2027.1.1 vs epic 2026.11.4.7"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -1342,7 +1346,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:51:50Z",
+        "updatedAt": "2026-12-15T10:52:49Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1353,7 +1357,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEW_RUNNING",
+      "note": "WAITING_AUTHOR",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1860,7 +1864,7 @@
         "isDraft": false,
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:52:07Z",
+        "updatedAt": "2026-12-15T10:52:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
