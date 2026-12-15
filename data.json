@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:47:23.713Z",
-  "generatedIst": "15/12/2026, 11:17:23 IST",
+  "generatedAt": "2026-12-15T05:48:55.163Z",
+  "generatedIst": "15/12/2026, 11:18:55 IST",
   "source": {
     "patchUpdated": "2026-12-15 10:50 IST",
     "channel": "#pr-reviews",
@@ -86,7 +86,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-10T08:32:42Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "APPROVED",
             "celigo-atul": "APPROVED",
@@ -194,7 +194,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -332,7 +332,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1006,7 +1006,7 @@
       "title": "IO-248661: Gravitee endpoint key resourceName_id (JSON-encoded name)",
       "url": "https://github.com/celigo/resource-management/pull/7002",
       "isDraft": false,
-      "updatedAt": "2026-12-15T05:46:53Z"
+      "updatedAt": "2026-12-15T05:48:41Z"
     },
     {
       "key": "celigo/resource-management#6993",
@@ -1244,7 +1244,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1458,7 +1458,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T08:32:42Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -1495,7 +1495,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -1923,7 +1923,7 @@
         "title": "IO-248661: Gravitee endpoint key resourceName_id (JSON-encoded name)",
         "url": "https://github.com/celigo/resource-management/pull/7002",
         "isDraft": false,
-        "updatedAt": "2026-12-15T05:46:53Z"
+        "updatedAt": "2026-12-15T05:48:41Z"
       },
       "waitingOn": [
         "unknown"
