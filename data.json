@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:03:06.896Z",
-  "generatedIst": "15/12/2026, 13:33:06 IST",
+  "generatedAt": "2026-12-15T08:05:59.123Z",
+  "generatedIst": "15/12/2026, 13:35:59 IST",
   "source": {
     "patchUpdated": "2026-12-15 13:20 IST",
     "channel": "#pr-reviews",
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T07:30:06Z",
+          "updatedAt": "2026-12-15T08:04:31Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "COMMENTED",
@@ -972,8 +972,7 @@
       "vishalReview": "COMMENTED 6346620594 at c8b5d941 (r2; F1/F2 fixed)",
       "openComments": [
         "N1 Minor: pin Connection hasNonArrayWildcardRefPath with nested AI tools object test",
-        "General: confirm hotfix branch (main vs 2026.11.4.7) + rollback + PR description point 2",
-        "CI: Jenkins #7842 pending on c8b5d941"
+        "General: confirm hotfix branch (main vs 2026.11.4.7) + rollback + PR description point 2"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
       "isDraft": false,
@@ -1060,7 +1059,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:30:06Z",
+        "updatedAt": "2026-12-15T08:04:31Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "COMMENTED",
