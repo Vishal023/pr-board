@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T05:53:46.253Z",
-  "generatedIst": "15/12/2026, 11:23:46 IST",
+  "generatedAt": "2026-12-15T05:55:53.046Z",
+  "generatedIst": "15/12/2026, 11:25:53 IST",
   "source": {
-    "patchUpdated": "2026-12-15 11:22 IST",
+    "patchUpdated": "2026-12-15 11:25 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -131,10 +131,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:36:56Z",
+          "updatedAt": "2026-12-15T05:54:57Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "celigo-atul": "CHANGES_REQUESTED"
+            "celigo-atul": "CHANGES_REQUESTED",
+            "Vishal023": "COMMENTED"
           },
           "live": true,
           "jira": "IO-246835",
@@ -142,7 +143,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot im#5054 to Vishal023 fork PR. Reviewers Atul IO-247466, Kanwer IO-247467. Product=manage-everywhere."
+          "pendingNote": "2026-12-15 11:25 IST: Atul CR fixed (op6 settle/SSO); replies posted; Slack 1797314091.234609"
         },
         {
           "key": "celigo/resource-management#6997",
@@ -155,10 +156,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:33:32Z",
+          "updatedAt": "2026-12-15T05:54:59Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "celigo-atul": "CHANGES_REQUESTED"
+            "celigo-atul": "CHANGES_REQUESTED",
+            "Vishal023": "COMMENTED"
           },
           "live": true,
           "jira": "IO-246835",
@@ -166,7 +168,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot rm#6424 to Vishal023 fork PR (rebased on 2027.1.1-fb + open-transfer guard for every Production share). Reviewers Atul IO-247466, Kanwer IO-247467."
+          "pendingNote": "2026-12-15 11:25 IST: Atul CR fixed (#6417 fold + open-transfer manage tests); replies posted"
         }
       ],
       "openCount": 2,
@@ -267,7 +269,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:53:15Z",
+        "updatedAt": "2026-12-15T05:53:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -299,7 +301,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:39:00Z",
+        "updatedAt": "2026-12-15T05:55:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -979,7 +981,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T05:43:20Z",
+        "updatedAt": "2026-12-15T05:55:45Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1013,7 +1015,7 @@
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
       "isDraft": false,
-      "updatedAt": "2026-12-15T05:52:27Z"
+      "updatedAt": "2026-12-15T05:55:27Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -1079,10 +1081,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:36:56Z",
+        "updatedAt": "2026-12-15T05:54:57Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "CHANGES_REQUESTED"
+          "celigo-atul": "CHANGES_REQUESTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true,
         "jira": "IO-246835",
@@ -1090,7 +1093,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot im#5054 to Vishal023 fork PR. Reviewers Atul IO-247466, Kanwer IO-247467. Product=manage-everywhere."
+        "pendingNote": "2026-12-15 11:25 IST: Atul CR fixed (op6 settle/SSO); replies posted; Slack 1797314091.234609"
       },
       "waitingOn": [
         "Atul Goel",
@@ -1115,10 +1118,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:33:32Z",
+        "updatedAt": "2026-12-15T05:54:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "CHANGES_REQUESTED"
+          "celigo-atul": "CHANGES_REQUESTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true,
         "jira": "IO-246835",
@@ -1126,7 +1130,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot rm#6424 to Vishal023 fork PR (rebased on 2027.1.1-fb + open-transfer guard for every Production share). Reviewers Atul IO-247466, Kanwer IO-247467."
+        "pendingNote": "2026-12-15 11:25 IST: Atul CR fixed (#6417 fold + open-transfer manage tests); replies posted"
       },
       "waitingOn": [
         "Atul Goel",
@@ -1183,7 +1187,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:53:15Z",
+        "updatedAt": "2026-12-15T05:53:28Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1213,7 +1217,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:39:00Z",
+        "updatedAt": "2026-12-15T05:55:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1424,7 +1428,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T05:43:20Z",
+        "updatedAt": "2026-12-15T05:55:45Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1941,7 +1945,7 @@
         "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
-        "updatedAt": "2026-12-15T05:52:27Z"
+        "updatedAt": "2026-12-15T05:55:27Z"
       },
       "waitingOn": [
         "unknown"
