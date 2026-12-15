@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:10:09.158Z",
-  "generatedIst": "15/12/2026, 15:40:09 IST",
+  "generatedAt": "2026-12-15T10:12:28.141Z",
+  "generatedIst": "15/12/2026, 15:42:28 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:38 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 7,
     "outboundOpenPrs": 8,
     "inbound": 19,
-    "authoredUnwatched": 11,
+    "authoredUnwatched": 10,
     "waitingOnMe": 10,
     "waitingOnOthers": 15,
-    "drafts": 13
+    "drafts": 12
   },
   "outbound": [
     {
@@ -1008,13 +1008,6 @@
       "updatedAt": "2026-12-15T07:24:17Z"
     },
     {
-      "key": "celigo/resource-management#7018",
-      "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
-      "url": "https://github.com/celigo/resource-management/pull/7018",
-      "isDraft": false,
-      "updatedAt": "2026-12-15T07:24:19Z"
-    },
-    {
       "key": "celigo/resource-management#7017",
       "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields",
       "url": "https://github.com/celigo/resource-management/pull/7017",
@@ -1979,24 +1972,6 @@
         "url": "https://github.com/celigo/resource-management/pull/7019",
         "isDraft": false,
         "updatedAt": "2026-12-15T07:24:17Z"
-      },
-      "waitingOn": [
-        "unknown"
-      ],
-      "mine": true,
-      "note": "not on a Patch watch",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#7018",
-        "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
-        "url": "https://github.com/celigo/resource-management/pull/7018",
-        "isDraft": false,
-        "updatedAt": "2026-12-15T07:24:19Z"
       },
       "waitingOn": [
         "unknown"
