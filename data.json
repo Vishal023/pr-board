@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:27:13.965Z",
-  "generatedIst": "15/12/2026, 11:57:13 IST",
+  "generatedAt": "2026-12-15T06:31:29.512Z",
+  "generatedIst": "15/12/2026, 12:01:29 IST",
   "source": {
     "patchUpdated": "2026-12-15 11:56 IST",
     "channel": "#pr-reviews",
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:26:18Z",
+          "updatedAt": "2026-12-15T06:30:23Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "COMMENTED",
@@ -272,7 +272,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:26:47Z",
+        "updatedAt": "2026-12-15T06:26:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -857,8 +857,8 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Atul APPROVED c4eaddcb (2026-12-15 09:40 IST); merge blocked on pending review requests: kanwersingh + anushab01",
-      "awaiting": "merge (Kanwer / Anusha review requests)",
+      "status": "PAUSED by Vishal 2026-12-15 12:00 IST — no timers, no reviews, no Slack/Jira until he resumes",
+      "awaiting": "HOLD (Vishal paused Sage 2026-12-15 12:00 IST; he opened a revert PR himself)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
       "vishalReview": "APPROVED 6343940429 at c4eaddcb (2026-12-15 09:05 IST)",
       "openComments": [
@@ -984,7 +984,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T06:20:10Z",
+        "updatedAt": "2026-12-15T06:29:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1016,14 +1016,14 @@
       "title": "Revert \"IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)\"",
       "url": "https://github.com/celigo/resource-management/pull/7015",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:24:13Z"
+      "updatedAt": "2026-12-15T06:27:42Z"
     },
     {
       "key": "celigo/resource-management#7014",
       "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
       "url": "https://github.com/celigo/resource-management/pull/7014",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:27:11Z"
+      "updatedAt": "2026-12-15T06:30:27Z"
     },
     {
       "key": "celigo/resource-management#7002",
@@ -1069,7 +1069,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:26:18Z",
+        "updatedAt": "2026-12-15T06:30:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "COMMENTED",
@@ -1211,7 +1211,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:26:47Z",
+        "updatedAt": "2026-12-15T06:26:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1452,7 +1452,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T06:20:10Z",
+        "updatedAt": "2026-12-15T06:29:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1844,10 +1844,10 @@
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1952,7 +1952,7 @@
         "title": "Revert \"IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)\"",
         "url": "https://github.com/celigo/resource-management/pull/7015",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:24:13Z"
+        "updatedAt": "2026-12-15T06:27:42Z"
       },
       "waitingOn": [
         "unknown"
@@ -1970,7 +1970,7 @@
         "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
         "url": "https://github.com/celigo/resource-management/pull/7014",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:27:11Z"
+        "updatedAt": "2026-12-15T06:30:27Z"
       },
       "waitingOn": [
         "unknown"
