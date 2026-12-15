@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:50:14.791Z",
-  "generatedIst": "15/12/2026, 01:20:14 IST",
+  "generatedAt": "2026-12-15T03:33:06.667Z",
+  "generatedIst": "15/12/2026, 09:03:06 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 19,
     "authoredUnwatched": 2,
-    "waitingOnMe": 6,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 5,
+    "waitingOnOthers": 15,
     "drafts": 4
   },
   "outbound": [
@@ -408,7 +408,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -779,7 +779,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:57:58Z",
+        "updatedAt": "2026-12-15T03:31:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -790,17 +790,15 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "r5 NEEDS_ATTENTION; waiting on author",
-      "awaiting": "CI on c4eaddcb, then light re-check + APPROVE (09:00 IST)",
+      "status": "Re-approved at c4eaddcb; 30m merge-watch (09-19 IST)",
+      "awaiting": "merge (Atul re-approval; Atul CHANGES_REQUESTED 6330343914 still on PR)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
-      "vishalReview": "COMMENTED 6331218087 at fac60b57 (r5); prior APPROVE 6328553716 at bd428454 dismissed",
+      "vishalReview": "APPROVED 6343940429 at c4eaddcb (2026-12-15 09:05 IST)",
       "openComments": [
-        "important: clone.js:372 free copy flips sandbox clones to production (thread 4913103039)",
-        "minor: fetchUtil.js:758 load-time read in require cycle",
-        "minor: cap test + clone test pin helpers not wiring",
-        "Atul CHANGES_REQUESTED 6330343914 still on PR (his thread resolved) — needs his re-review",
-        "Kanwer declined minors 4912144096/4912144150 — his call",
-        "Fix Version 2027.1.1 unset (human)"
+        "non-blocking: fetchUtil.js:758 load-order; cap/clone tests pin helpers not wiring; tautological free test",
+        "Atul to re-approve (said he will once free line dropped)",
+        "Fix Version 2027.1.1 unset (human)",
+        "2026.11.x back-port (Vinay's call)"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -1010,37 +1008,6 @@
       "note": "COMMENTED (r1 at d34e5332); r2 review of f96748f0 done but not posted (superseded). Next run: re-review 1ded3c5c (bot round-2 summary 15:36 IST = author signal); new agent needed (reply refused).",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
-    },
-    {
-      "jira": "IO-247989",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "pr": {
-        "key": "celigo/resource-management#6688",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6688,
-        "title": "IO-247989: stop lodash array-like iteration on request bodies with a numeric length (CWE-606)",
-        "url": "https://github.com/celigo/resource-management/pull/6688",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:57:58Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "r5 NEEDS_ATTENTION; waiting on author",
-      "slackUrl": null,
-      "slackPermalink": null
     },
     {
       "jira": "IO-247763",
@@ -1490,6 +1457,37 @@
       "slackPermalink": null
     },
     {
+      "jira": "IO-247989",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
+      "pr": {
+        "key": "celigo/resource-management#6688",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6688,
+        "title": "IO-247989: stop lodash array-like iteration on request bodies with a numeric length (CWE-606)",
+        "url": "https://github.com/celigo/resource-management/pull/6688",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "app/cursor",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T03:31:59Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
       "jira": "IO-248627",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248627",
       "pr": {
@@ -1537,7 +1535,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
