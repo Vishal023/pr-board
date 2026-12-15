@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:33:53.104Z",
-  "generatedIst": "15/12/2026, 12:03:53 IST",
+  "generatedAt": "2026-12-15T06:36:04.961Z",
+  "generatedIst": "15/12/2026, 12:06:04 IST",
   "source": {
     "patchUpdated": "2026-12-15 11:56 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 23,
     "authoredUnwatched": 6,
-    "waitingOnMe": 13,
-    "waitingOnOthers": 13,
+    "waitingOnMe": 12,
+    "waitingOnOthers": 14,
     "drafts": 8
   },
   "outbound": [
@@ -134,7 +134,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:31:41Z",
+          "updatedAt": "2026-12-15T06:34:56Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
@@ -304,7 +304,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:33:23Z",
+        "updatedAt": "2026-12-15T06:33:34Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -315,10 +315,10 @@
       },
       "story": "IO-249119",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-249119",
-      "status": "CLEAN_CI_WAIT",
-      "awaiting": "ci",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Atul Goel",
-      "vishalReview": null,
+      "vishalReview": "APPROVED 6345791487 at 51e7244e6816707c433d397edf4ed0a4cb75c984",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219",
       "isDraft": false,
@@ -1024,7 +1024,7 @@
       "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
       "url": "https://github.com/celigo/resource-management/pull/7014",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:30:27Z"
+      "updatedAt": "2026-12-15T06:34:34Z"
     },
     {
       "key": "celigo/resource-management#7002",
@@ -1106,7 +1106,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:31:41Z",
+        "updatedAt": "2026-12-15T06:34:56Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1227,37 +1227,6 @@
       "note": "STAGE4_RUNNING",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459"
-    },
-    {
-      "jira": "IO-249119",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249119",
-      "pr": {
-        "key": "celigo/resource-management#6926",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6926,
-        "title": "IO-249119: Enforce OTT and HMAC auth restrictions on connector license admin routes (MED-42)",
-        "url": "https://github.com/celigo/resource-management/pull/6926",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:33:23Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "CLEAN_CI_WAIT",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219"
     },
     {
       "jira": "IO-243444",
@@ -1547,6 +1516,37 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-249119",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249119",
+      "pr": {
+        "key": "celigo/resource-management#6926",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6926,
+        "title": "IO-249119: Enforce OTT and HMAC auth restrictions on connector license admin routes (MED-42)",
+        "url": "https://github.com/celigo/resource-management/pull/6926",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T06:33:34Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "COMMENTED",
+          "Vishal023": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219"
     },
     {
       "jira": "IO-246763",
@@ -1972,7 +1972,7 @@
         "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
         "url": "https://github.com/celigo/resource-management/pull/7014",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:30:27Z"
+        "updatedAt": "2026-12-15T06:34:34Z"
       },
       "waitingOn": [
         "unknown"
