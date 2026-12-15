@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T11:43:55.443Z",
-  "generatedIst": "15/12/2026, 17:13:55 IST",
+  "generatedAt": "2026-12-15T11:51:21.186Z",
+  "generatedIst": "15/12/2026, 17:21:21 IST",
   "source": {
-    "patchUpdated": "2026-12-15 16:50 IST",
+    "patchUpdated": "2026-12-15 17:20 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
-    "outboundPosts": 7,
-    "outboundOpenPrs": 8,
-    "inbound": 19,
+    "outboundPosts": 6,
+    "outboundOpenPrs": 7,
+    "inbound": 18,
     "authoredUnwatched": 10,
     "waitingOnMe": 9,
-    "waitingOnOthers": 16,
+    "waitingOnOthers": 14,
     "drafts": 12
   },
   "outbound": [
@@ -36,13 +36,14 @@
           "state": "OPEN",
           "isDraft": false,
           "author": "Vishal023",
-          "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T11:19:49Z",
+          "reviewDecision": "APPROVED",
+          "updatedAt": "2026-12-15T11:50:11Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
-            "shankar2023celigo": "DISMISSED",
-            "kanwersingh": "COMMENTED"
+            "shankar2023celigo": "APPROVED",
+            "kanwersingh": "COMMENTED",
+            "celigo-atul": "APPROVED"
           },
           "live": true,
           "jira": "IO-248661",
@@ -54,7 +55,7 @@
         }
       ],
       "openCount": 1,
-      "waitingReview": true
+      "waitingReview": false
     },
     {
       "kind": "outbound",
@@ -77,11 +78,12 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T11:12:27Z",
-          "mergeable": "MERGEABLE",
+          "updatedAt": "2026-12-15T11:50:17Z",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "Vishal023": "COMMENTED",
-            "kanwersingh": "COMMENTED"
+            "kanwersingh": "COMMENTED",
+            "celigo-atul": "APPROVED"
           },
           "live": true,
           "jira": "IO-247989",
@@ -90,45 +92,6 @@
           "notVishalAuthored": false,
           "fixRounds": 3,
           "pendingNote": "2026-12-15 17:08 IST: /patch tick — NEW: kanwersingh COMMENT review (11:12Z). 7 open threads: 6 minor/nit (dbUtil forEach, netsuite $E, ROUTES_BATCH_SIZE source shape, OpenAPI connectors maxItems, pick privileged keys, p"
-        }
-      ],
-      "openCount": 1,
-      "waitingReview": true
-    },
-    {
-      "kind": "outbound",
-      "jira": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "threadTs": null,
-      "slackUrl": null,
-      "postedIst": null,
-      "reviewers": {},
-      "trackers": {},
-      "prs": [
-        {
-          "key": "celigo/resource-management#7056",
-          "owner": "celigo",
-          "repo": "resource-management",
-          "number": 7056,
-          "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share (EPIC-fb)",
-          "url": "https://github.com/celigo/resource-management/pull/7056",
-          "state": "OPEN",
-          "isDraft": false,
-          "author": "Vishal023",
-          "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T11:39:32Z",
-          "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "Vishal023": "COMMENTED",
-            "kanwersingh": "APPROVED"
-          },
-          "live": true,
-          "jira": "IO-248194",
-          "branch": "IO-248194-EPIC-fb",
-          "followUpOnly": false,
-          "notVishalAuthored": false,
-          "fixRounds": 2,
-          "pendingNote": "2026-12-15 17:09 IST: Kanwer APPROVED bb03eb1; asked (1) confirm security timing if #7018/#6763 close (2) doc 422→400 — added to PR desc; follow-up PUT /ashares + CR OpenAPI minors deferred"
         }
       ],
       "openCount": 1,
@@ -351,7 +314,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -887,43 +850,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6999",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6999,
-        "title": "IO-247994: validate archive document names and guard connection step loop | NoAutoMerge",
-        "url": "https://github.com/celigo/resource-management/pull/6999",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "saitejawork27",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:24:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "CHANGES_REQUESTED",
-          "Sai-Srikar": "APPROVED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-247994",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247994",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "Saiteja Mahankali",
-      "vishalReview": "APPROVED 6349331503 at 4ff773c7 (r1 CLEAN; read-only, does not count toward ruleset)",
-      "openComments": [
-        "F1 Minor template.js:127 4xx send unguarded",
-        "F2 Minor throws-after-delivery logged warn/silent",
-        "process: ports + close #6678 + rollback line; #7055 conflict"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797318139593989",
-      "isDraft": false,
-      "hold": "owner_paused"
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/design-docs#835",
         "owner": "celigo",
         "repo": "design-docs",
@@ -976,7 +902,7 @@
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T11:43:25Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "vineetbro": "CHANGES_REQUESTED",
@@ -1198,7 +1124,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1350,7 +1276,7 @@
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T11:43:25Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "vineetbro": "CHANGES_REQUESTED",
@@ -1381,13 +1307,14 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:19:49Z",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-15T11:50:11Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "shankar2023celigo": "DISMISSED",
-          "kanwersingh": "COMMENTED"
+          "shankar2023celigo": "APPROVED",
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "APPROVED"
         },
         "live": true,
         "jira": "IO-248661",
@@ -1419,11 +1346,12 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:12:27Z",
-        "mergeable": "MERGEABLE",
+        "updatedAt": "2026-12-15T11:50:17Z",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "celigo-atul": "APPROVED"
         },
         "live": true,
         "jira": "IO-247989",
@@ -1432,42 +1360,6 @@
         "notVishalAuthored": false,
         "fixRounds": 3,
         "pendingNote": "2026-12-15 17:08 IST: /patch tick — NEW: kanwersingh COMMENT review (11:12Z). 7 open threads: 6 minor/nit (dbUtil forEach, netsuite $E, ROUTES_BATCH_SIZE source shape, OpenAPI connectors maxItems, pick privileged keys, p"
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": "IO-248194",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "pr": {
-        "key": "celigo/resource-management#7056",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7056,
-        "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share (EPIC-fb)",
-        "url": "https://github.com/celigo/resource-management/pull/7056",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:39:32Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "kanwersingh": "APPROVED"
-        },
-        "live": true,
-        "jira": "IO-248194",
-        "branch": "IO-248194-EPIC-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 2,
-        "pendingNote": "2026-12-15 17:09 IST: Kanwer APPROVED bb03eb1; asked (1) confirm security timing if #7018/#6763 close (2) doc 422→400 — added to PR desc; follow-up PUT /ashares + CR OpenAPI minors deferred"
       },
       "waitingOn": [
         "merge"
@@ -1855,37 +1747,6 @@
       "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-247994",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247994",
-      "pr": {
-        "key": "celigo/resource-management#6999",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6999,
-        "title": "IO-247994: validate archive document names and guard connection step loop | NoAutoMerge",
-        "url": "https://github.com/celigo/resource-management/pull/6999",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "saitejawork27",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:24:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "CHANGES_REQUESTED",
-          "Sai-Srikar": "APPROVED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797318139593989",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797318139593989"
     }
   ],
   "drafts": [
