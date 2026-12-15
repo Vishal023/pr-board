@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T06:24:19.652Z",
-  "generatedIst": "15/12/2026, 11:54:19 IST",
+  "generatedAt": "2026-12-15T06:27:13.965Z",
+  "generatedIst": "15/12/2026, 11:57:13 IST",
   "source": {
-    "patchUpdated": "2026-12-15 11:53 IST",
+    "patchUpdated": "2026-12-15 11:56 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,10 +43,10 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:23:14Z",
+          "updatedAt": "2026-12-15T06:26:18Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "celigo-atul": "CHANGES_REQUESTED",
+            "celigo-atul": "COMMENTED",
             "Vishal023": "COMMENTED"
           },
           "live": true,
@@ -134,7 +134,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:08:00Z",
+          "updatedAt": "2026-12-15T06:26:45Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
@@ -146,7 +146,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 11:25 IST: Atul CR fixed (op6 settle/SSO); replies posted; Slack 1797314091.234609"
+          "pendingNote": "2026-12-15 11:56 IST: IM PRE-COMMIT #11492 failed 2 tests; fixed+pushed fd1dc780c"
         },
         {
           "key": "celigo/resource-management#6997",
@@ -272,7 +272,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:03:25Z",
+        "updatedAt": "2026-12-15T06:26:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -304,7 +304,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:03:49Z",
+        "updatedAt": "2026-12-15T06:26:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1023,7 +1023,7 @@
       "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
       "url": "https://github.com/celigo/resource-management/pull/7014",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:24:11Z"
+      "updatedAt": "2026-12-15T06:27:11Z"
     },
     {
       "key": "celigo/resource-management#7002",
@@ -1037,7 +1037,7 @@
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:00:24Z"
+      "updatedAt": "2026-12-15T06:27:00Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -1069,10 +1069,10 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:23:14Z",
+        "updatedAt": "2026-12-15T06:26:18Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "CHANGES_REQUESTED",
+          "celigo-atul": "COMMENTED",
           "Vishal023": "COMMENTED"
         },
         "live": true,
@@ -1084,7 +1084,6 @@
         "pendingNote": "2026-12-15 11:55 IST: Atul CR fixed (Gravitee setup mocks, post-disable reconcile re-read, audit isolate, validate fail-closed). Head 55cedb8c5. Waiting Jenkins green before Slack Resolved. Hold Atul nudges. Merge-order "
       },
       "waitingOn": [
-        "Atul Goel",
         "Kanwer Singh"
       ],
       "mine": true,
@@ -1106,7 +1105,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:08:00Z",
+        "updatedAt": "2026-12-15T06:26:45Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1118,7 +1117,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-15 11:25 IST: Atul CR fixed (op6 settle/SSO); replies posted; Slack 1797314091.234609"
+        "pendingNote": "2026-12-15 11:56 IST: IM PRE-COMMIT #11492 failed 2 tests; fixed+pushed fd1dc780c"
       },
       "waitingOn": [
         "Atul Goel",
@@ -1212,7 +1211,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:03:25Z",
+        "updatedAt": "2026-12-15T06:26:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1242,7 +1241,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:03:49Z",
+        "updatedAt": "2026-12-15T06:26:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1971,7 +1970,7 @@
         "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
         "url": "https://github.com/celigo/resource-management/pull/7014",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:24:11Z"
+        "updatedAt": "2026-12-15T06:27:11Z"
       },
       "waitingOn": [
         "unknown"
@@ -2007,7 +2006,7 @@
         "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:00:24Z"
+        "updatedAt": "2026-12-15T06:27:00Z"
       },
       "waitingOn": [
         "unknown"
