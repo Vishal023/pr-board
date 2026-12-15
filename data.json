@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T11:10:43.420Z",
-  "generatedIst": "15/12/2026, 16:40:43 IST",
+  "generatedAt": "2026-12-15T11:14:53.266Z",
+  "generatedIst": "15/12/2026, 16:44:53 IST",
   "source": {
-    "patchUpdated": "2026-12-15 16:29 IST",
+    "patchUpdated": "2026-12-15 16:42 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -37,7 +37,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T11:10:04Z",
+          "updatedAt": "2026-12-15T11:13:08Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -50,7 +50,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:39 IST: Vishal — wait for build only after sanitized name_id lands (not on 834bf4f)"
+          "pendingNote": "2026-12-15 16:42 IST: option2+KanwerMajor landed head 80b3b97 (sanitize name_id POST/PUT; Kanwer Major assert + Minor rename from 834bf4f); conflict-marker cleanup 80b3b97; replied 4927871861/1890; PR body examples updat"
         }
       ],
       "openCount": 1,
@@ -77,10 +77,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T10:49:35Z",
+          "updatedAt": "2026-12-15T11:12:27Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "Vishal023": "COMMENTED"
+            "Vishal023": "COMMENTED",
+            "kanwersingh": "COMMENTED"
           },
           "live": true,
           "jira": "IO-247989",
@@ -974,7 +975,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T11:09:47Z",
+        "updatedAt": "2026-12-15T11:14:01Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -985,10 +986,10 @@
       },
       "story": "IO-248650",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
-      "status": "WAITING_AUTHOR",
-      "awaiting": "author",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4",
       "author": "Kanwer Singh / kanwersingh",
-      "vishalReview": "COMMENTED",
+      "vishalReview": "review running",
       "openComments": [
         "F1 Major: always-exact ≤2500 never checks deadline (diff.js:26) — reply 4928147101",
         "F2 Minor: pairHunk deadline untested (ignoredPathRestore.js:148)",
@@ -1348,7 +1349,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T11:09:47Z",
+        "updatedAt": "2026-12-15T11:14:01Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1361,7 +1362,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "WAITING_AUTHOR",
+      "note": "REVIEW_RUNNING",
       "slackUrl": null,
       "slackPermalink": null
     }
@@ -1381,7 +1382,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:10:04Z",
+        "updatedAt": "2026-12-15T11:13:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1394,7 +1395,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:39 IST: Vishal — wait for build only after sanitized name_id lands (not on 834bf4f)"
+        "pendingNote": "2026-12-15 16:42 IST: option2+KanwerMajor landed head 80b3b97 (sanitize name_id POST/PUT; Kanwer Major assert + Minor rename from 834bf4f); conflict-marker cleanup 80b3b97; replied 4927871861/1890; PR body examples updat"
       },
       "waitingOn": [
         "merge"
@@ -1418,10 +1419,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:49:35Z",
+        "updatedAt": "2026-12-15T11:12:27Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true,
         "jira": "IO-247989",
