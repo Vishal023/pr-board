@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T05:19:08.323Z",
-  "generatedIst": "15/12/2026, 10:49:08 IST",
+  "generatedAt": "2026-12-15T05:21:41.490Z",
+  "generatedIst": "15/12/2026, 10:51:41 IST",
   "source": {
-    "patchUpdated": "2026-12-15 10:46 IST",
+    "patchUpdated": "2026-12-15 10:50 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -10,10 +10,10 @@
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
     "inbound": 24,
-    "authoredUnwatched": 4,
-    "waitingOnMe": 10,
-    "waitingOnOthers": 15,
-    "drafts": 6
+    "authoredUnwatched": 3,
+    "waitingOnMe": 13,
+    "waitingOnOthers": 14,
+    "drafts": 5
   },
   "outbound": [
     {
@@ -33,30 +33,26 @@
       },
       "prs": [
         {
-          "key": "celigo/resource-management#6420",
+          "key": "celigo/resource-management#6996",
           "owner": "celigo",
           "repo": "resource-management",
-          "number": 6420,
+          "number": 6996,
           "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-          "url": "https://github.com/celigo/resource-management/pull/6420",
+          "url": "https://github.com/celigo/resource-management/pull/6996",
           "state": "OPEN",
           "isDraft": false,
-          "author": "app/cursor",
+          "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-14T09:01:38Z",
+          "updatedAt": "2026-12-15T05:19:17Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "Vishal023": "COMMENTED",
-            "kanwersingh": "COMMENTED",
-            "celigo-atul": "CHANGES_REQUESTED"
-          },
+          "humanReviews": {},
           "live": true,
           "jira": "IO-246804",
-          "branch": "fix/IO-246804-share-downgrade-env-copy-error",
-          "followUpOnly": true,
-          "notVishalAuthored": true,
+          "branch": "IO-246804-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 10:45 IST: Vishal resumed — clear hold; raising Vishal023 fork PR and fixing Atul comments locally (address-bot round cap)"
+          "pendingNote": "2026-12-15 10:56 IST: Raised from Vishal023 fork; supersedes/continues #6420 after address-bot round cap. Atul comments fixed locally. Slack Resolved/re-ask ts 1797311962.318439 tagged Atul+Kanwer. No other human approve"
         }
       ],
       "openCount": 1,
@@ -125,56 +121,48 @@
       },
       "prs": [
         {
-          "key": "celigo/integrator-models#5054",
+          "key": "celigo/integrator-models#5448",
           "owner": "celigo",
           "repo": "integrator-models",
-          "number": 5054,
-          "title": "IO-246835: remove former owner env administrator copies on account ownership transfer",
-          "url": "https://github.com/celigo/integrator-models/pull/5054",
+          "number": 5448,
+          "title": "IO-246835: downgrade former-owner env administrator copies to manage on transfer",
+          "url": "https://github.com/celigo/integrator-models/pull/5448",
           "state": "OPEN",
           "isDraft": false,
-          "author": "app/cursor",
+          "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T10:37:02Z",
+          "updatedAt": "2026-12-15T05:19:40Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "Vishal023": "COMMENTED",
-            "kanwersingh": "APPROVED",
-            "celigo-atul": "COMMENTED"
-          },
+          "humanReviews": {},
           "live": true,
           "jira": "IO-246835",
-          "branch": "fix/IO-246835-transfer-env-shares",
-          "followUpOnly": true,
-          "notVishalAuthored": true,
+          "branch": "IO-246835-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-09 15:26 IST. Agent Fix PR (cursor) posted by Vishal in #pr-reviews; Patch owns outbound follow-up only (not author). head on celigo — no fork push. Sibling PRs im#5054 + rm#6424. Reviewers Atul IO-247466, Kanwer"
+          "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot im#5054 to Vishal023 fork PR. Reviewers Atul IO-247466, Kanwer IO-247467. Product=manage-everywhere."
         },
         {
-          "key": "celigo/resource-management#6424",
+          "key": "celigo/resource-management#6997",
           "owner": "celigo",
           "repo": "resource-management",
-          "number": 6424,
-          "title": "IO-246835: propagate Production share delete and disable to env administrator copies",
-          "url": "https://github.com/celigo/resource-management/pull/6424",
+          "number": 6997,
+          "title": "IO-246835: cascade Production delete/disable to post-transfer env admin copies",
+          "url": "https://github.com/celigo/resource-management/pull/6997",
           "state": "OPEN",
           "isDraft": false,
-          "author": "app/cursor",
+          "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-10T08:19:23Z",
-          "mergeable": "CONFLICTING",
-          "humanReviews": {
-            "Vishal023": "APPROVED",
-            "kanwersingh": "APPROVED",
-            "celigo-atul": "COMMENTED"
-          },
+          "updatedAt": "2026-12-15T05:19:35Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {},
           "live": true,
           "jira": "IO-246835",
-          "branch": "fix/IO-246835-transfer-env-shares",
-          "followUpOnly": true,
-          "notVishalAuthored": true,
+          "branch": "IO-246835-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-09 15:26 IST. Agent Fix PR (cursor) posted by Vishal in #pr-reviews; Patch owns outbound follow-up only (not author). head on celigo — no fork push. Sibling PRs im#5054 + rm#6424. Reviewers Atul IO-247466, Kanwer"
+          "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot rm#6424 to Vishal023 fork PR (rebased on 2027.1.1-fb + open-transfer guard for every Production share). Reviewers Atul IO-247466, Kanwer IO-247467."
         }
       ],
       "openCount": 2,
@@ -235,7 +223,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T05:17:55Z",
+        "updatedAt": "2026-12-15T05:21:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -356,7 +344,7 @@
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused"
     },
     {
       "kind": "inbound",
@@ -1034,13 +1022,6 @@
   ],
   "authoredUnwatched": [
     {
-      "key": "celigo/resource-management#6996",
-      "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-      "url": "https://github.com/celigo/resource-management/pull/6996",
-      "isDraft": false,
-      "updatedAt": "2026-12-15T05:18:55Z"
-    },
-    {
       "key": "celigo/resource-management#6993",
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
@@ -1064,6 +1045,108 @@
   ],
   "waitingOnMe": [
     {
+      "jira": "IO-246804",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
+      "pr": {
+        "key": "celigo/resource-management#6996",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6996,
+        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
+        "url": "https://github.com/celigo/resource-management/pull/6996",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T05:19:17Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true,
+        "jira": "IO-246804",
+        "branch": "IO-246804-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 0,
+        "pendingNote": "2026-12-15 10:56 IST: Raised from Vishal023 fork; supersedes/continues #6420 after address-bot round cap. Atul comments fixed locally. Slack Resolved/re-ask ts 1797311962.318439 tagged Atul+Kanwer. No other human approve"
+      },
+      "waitingOn": [
+        "Atul Goel",
+        "Kanwer Singh"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209"
+    },
+    {
+      "jira": "IO-246835",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246835",
+      "pr": {
+        "key": "celigo/integrator-models#5448",
+        "owner": "celigo",
+        "repo": "integrator-models",
+        "number": 5448,
+        "title": "IO-246835: downgrade former-owner env administrator copies to manage on transfer",
+        "url": "https://github.com/celigo/integrator-models/pull/5448",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T05:19:40Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true,
+        "jira": "IO-246835",
+        "branch": "IO-246835-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 0,
+        "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot im#5054 to Vishal023 fork PR. Reviewers Atul IO-247466, Kanwer IO-247467. Product=manage-everywhere."
+      },
+      "waitingOn": [
+        "Atul Goel",
+        "Kanwer Singh"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
+    },
+    {
+      "jira": "IO-246835",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246835",
+      "pr": {
+        "key": "celigo/resource-management#6997",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6997,
+        "title": "IO-246835: cascade Production delete/disable to post-transfer env admin copies",
+        "url": "https://github.com/celigo/resource-management/pull/6997",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T05:19:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true,
+        "jira": "IO-246835",
+        "branch": "IO-246835-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 0,
+        "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot rm#6424 to Vishal023 fork PR (rebased on 2027.1.1-fb + open-transfer guard for every Production share). Reviewers Atul IO-247466, Kanwer IO-247467."
+      },
+      "waitingOn": [
+        "Atul Goel",
+        "Kanwer Singh"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
+    },
+    {
       "jira": "IO-247999",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247999",
       "pr": {
@@ -1077,7 +1160,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T05:17:55Z",
+        "updatedAt": "2026-12-15T05:21:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1365,43 +1448,6 @@
     }
   ],
   "waitingOnOthers": [
-    {
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "pr": {
-        "key": "celigo/resource-management#6420",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6420,
-        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-        "url": "https://github.com/celigo/resource-management/pull/6420",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T09:01:38Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "CHANGES_REQUESTED"
-        },
-        "live": true,
-        "jira": "IO-246804",
-        "branch": "fix/IO-246804-share-downgrade-env-copy-error",
-        "followUpOnly": true,
-        "notVishalAuthored": true,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-15 10:45 IST: Vishal resumed — clear hold; raising Vishal023 fork PR and fixing Atul comments locally (address-bot round cap)"
-      },
-      "waitingOn": [
-        "Atul Goel"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209"
-    },
     {
       "jira": "IO-247149",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247149",
@@ -1903,24 +1949,6 @@
       "note": "held as draft",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819"
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#6996",
-        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-        "url": "https://github.com/celigo/resource-management/pull/6996",
-        "isDraft": false,
-        "updatedAt": "2026-12-15T05:18:55Z"
-      },
-      "waitingOn": [
-        "unknown"
-      ],
-      "mine": true,
-      "note": "not on a Patch watch",
-      "slackUrl": null,
-      "slackPermalink": null
     },
     {
       "jira": null,
