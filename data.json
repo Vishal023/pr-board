@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:48:55.163Z",
-  "generatedIst": "15/12/2026, 11:18:55 IST",
+  "generatedAt": "2026-12-15T05:50:25.592Z",
+  "generatedIst": "15/12/2026, 11:20:25 IST",
   "source": {
     "patchUpdated": "2026-12-15 10:50 IST",
     "channel": "#pr-reviews",
@@ -1006,7 +1006,7 @@
       "title": "IO-248661: Gravitee endpoint key resourceName_id (JSON-encoded name)",
       "url": "https://github.com/celigo/resource-management/pull/7002",
       "isDraft": false,
-      "updatedAt": "2026-12-15T05:48:41Z"
+      "updatedAt": "2026-12-15T05:48:54Z"
     },
     {
       "key": "celigo/resource-management#6993",
@@ -1923,7 +1923,7 @@
         "title": "IO-248661: Gravitee endpoint key resourceName_id (JSON-encoded name)",
         "url": "https://github.com/celigo/resource-management/pull/7002",
         "isDraft": false,
-        "updatedAt": "2026-12-15T05:48:41Z"
+        "updatedAt": "2026-12-15T05:48:54Z"
       },
       "waitingOn": [
         "unknown"
