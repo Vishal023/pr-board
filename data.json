@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:05:52.359Z",
-  "generatedIst": "15/12/2026, 15:35:52 IST",
+  "generatedAt": "2026-12-15T10:06:44.675Z",
+  "generatedIst": "15/12/2026, 15:36:44 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:23 IST",
     "channel": "#pr-reviews",
@@ -122,8 +122,8 @@
           "branch": "IO-248194-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
-          "fixRounds": 1,
-          "pendingNote": "2026-12-15 15:34 IST: Vishal said 6924 (Atul PR — not taken); Jenkins green on b4089f2; kanwersingh COMMENTED"
+          "fixRounds": 2,
+          "pendingNote": "2026-12-15 15:36 IST: Kanwer triage — launched r2 for Minor+2 Nits (reuse bc-c35edf41); Major deferred (options ask)"
         }
       ],
       "openCount": 1,
@@ -1482,8 +1482,8 @@
         "branch": "IO-248194-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
-        "fixRounds": 1,
-        "pendingNote": "2026-12-15 15:34 IST: Vishal said 6924 (Atul PR — not taken); Jenkins green on b4089f2; kanwersingh COMMENTED"
+        "fixRounds": 2,
+        "pendingNote": "2026-12-15 15:36 IST: Kanwer triage — launched r2 for Minor+2 Nits (reuse bc-c35edf41); Major deferred (options ask)"
       },
       "waitingOn": [
         "merge"
