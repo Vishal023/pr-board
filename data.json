@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:49:07.026Z",
-  "generatedIst": "15/12/2026, 10:19:07 IST",
+  "generatedAt": "2026-12-15T04:51:00.794Z",
+  "generatedIst": "15/12/2026, 10:21:00 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -892,7 +892,7 @@
       "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
       "url": "https://github.com/celigo/resource-management/pull/6991",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:44:56Z"
+      "updatedAt": "2026-12-15T04:50:34Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -1645,7 +1645,7 @@
         "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
         "url": "https://github.com/celigo/resource-management/pull/6991",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:44:56Z"
+        "updatedAt": "2026-12-15T04:50:34Z"
       },
       "waitingOn": [
         "unknown"
