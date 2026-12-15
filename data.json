@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:28:24.984Z",
-  "generatedIst": "15/12/2026, 15:58:24 IST",
+  "generatedAt": "2026-12-15T10:40:42.288Z",
+  "generatedIst": "15/12/2026, 16:10:42 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:50 IST",
     "channel": "#pr-reviews",
@@ -36,11 +36,13 @@
           "state": "OPEN",
           "isDraft": false,
           "author": "Vishal023",
-          "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:57:29Z",
+          "reviewDecision": "APPROVED",
+          "updatedAt": "2026-12-15T10:32:09Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "Vishal023": "COMMENTED"
+            "Vishal023": "COMMENTED",
+            "shankar2023celigo": "APPROVED",
+            "kanwersingh": "COMMENTED"
           },
           "live": true,
           "jira": "IO-248661",
@@ -52,7 +54,7 @@
         }
       ],
       "openCount": 1,
-      "waitingReview": true
+      "waitingReview": false
     },
     {
       "kind": "outbound",
@@ -75,16 +77,18 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T10:25:09Z",
+          "updatedAt": "2026-12-15T10:38:49Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {},
+          "humanReviews": {
+            "Vishal023": "COMMENTED"
+          },
           "live": true,
           "jira": "IO-247989",
           "branch": "IO-247989-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 3,
-          "pendingNote": "2026-12-15 15:46 IST: launched r3 (explicit ask past 2-round cap) run-22a4ea9b — merge both IO-247989 IntegrationIdsGuard tests into one generic bulkConstants/usecase file."
+          "pendingNote": "2026-12-15 16:08 IST: r3 finished 2544b37 — merged both IO-247989 guard tests into __tests__/unit/util/bulkConstants.test.js. Replied on CodeRabbit threads 4926348314/8332 (did not resolve). Jenkins PRE-COMMIT #15000 PEN"
         }
       ],
       "openCount": 1,
@@ -111,7 +115,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T10:00:28Z",
+          "updatedAt": "2026-12-15T10:39:32Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -123,7 +127,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 15:47 IST: Vishal — #7018+#6763 will close (no carry); Major reply pending his post-yes; r2 still running"
+          "pendingNote": "2026-12-15 16:10 IST: r2 done bb03eb1; verified assignable wrapper+OpenAPI; replied Minor+2 Nits; Major reply still awaiting post-yes; Jenkins PENDING"
         }
       ],
       "openCount": 1,
@@ -614,7 +618,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -892,7 +896,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:27:42Z",
+        "updatedAt": "2026-12-15T10:40:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
@@ -1334,7 +1338,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:27:42Z",
+        "updatedAt": "2026-12-15T10:40:25Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
@@ -1453,11 +1457,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:57:29Z",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-15T10:32:09Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "shankar2023celigo": "APPROVED",
+          "kanwersingh": "COMMENTED"
         },
         "live": true,
         "jira": "IO-248661",
@@ -1489,16 +1495,18 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:25:09Z",
+        "updatedAt": "2026-12-15T10:38:49Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true,
         "jira": "IO-247989",
         "branch": "IO-247989-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 3,
-        "pendingNote": "2026-12-15 15:46 IST: launched r3 (explicit ask past 2-round cap) run-22a4ea9b — merge both IO-247989 IntegrationIdsGuard tests into one generic bulkConstants/usecase file."
+        "pendingNote": "2026-12-15 16:08 IST: r3 finished 2544b37 — merged both IO-247989 guard tests into __tests__/unit/util/bulkConstants.test.js. Replied on CodeRabbit threads 4926348314/8332 (did not resolve). Jenkins PRE-COMMIT #15000 PEN"
       },
       "waitingOn": [
         "merge"
@@ -1522,7 +1530,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:00:28Z",
+        "updatedAt": "2026-12-15T10:39:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1534,7 +1542,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 15:47 IST: Vishal — #7018+#6763 will close (no carry); Major reply pending his post-yes; r2 still running"
+        "pendingNote": "2026-12-15 16:10 IST: r2 done bb03eb1; verified assignable wrapper+OpenAPI; replied Minor+2 Nits; Major reply still awaiting post-yes; Jenkins PENDING"
       },
       "waitingOn": [
         "merge"
@@ -1784,7 +1792,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
