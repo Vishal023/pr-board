@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T05:51:24.300Z",
-  "generatedIst": "15/12/2026, 11:21:24 IST",
+  "generatedAt": "2026-12-15T05:53:46.253Z",
+  "generatedIst": "15/12/2026, 11:23:46 IST",
   "source": {
-    "patchUpdated": "2026-12-15 11:20 IST",
+    "patchUpdated": "2026-12-15 11:22 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -267,7 +267,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:34:40Z",
+        "updatedAt": "2026-12-15T05:53:15Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1006,14 +1006,14 @@
       "title": "IO-248661: Gravitee endpoint key resourceName_id (JSON-encoded name)",
       "url": "https://github.com/celigo/resource-management/pull/7002",
       "isDraft": false,
-      "updatedAt": "2026-12-15T05:48:54Z"
+      "updatedAt": "2026-12-15T05:53:27Z"
     },
     {
       "key": "celigo/resource-management#6993",
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
       "isDraft": false,
-      "updatedAt": "2026-12-15T05:36:17Z"
+      "updatedAt": "2026-12-15T05:52:27Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -1183,7 +1183,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:34:40Z",
+        "updatedAt": "2026-12-15T05:53:15Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1923,7 +1923,7 @@
         "title": "IO-248661: Gravitee endpoint key resourceName_id (JSON-encoded name)",
         "url": "https://github.com/celigo/resource-management/pull/7002",
         "isDraft": false,
-        "updatedAt": "2026-12-15T05:48:54Z"
+        "updatedAt": "2026-12-15T05:53:27Z"
       },
       "waitingOn": [
         "unknown"
@@ -1941,7 +1941,7 @@
         "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
-        "updatedAt": "2026-12-15T05:36:17Z"
+        "updatedAt": "2026-12-15T05:52:27Z"
       },
       "waitingOn": [
         "unknown"
