@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:35:36.040Z",
-  "generatedIst": "15/12/2026, 20:05:36 IST",
+  "generatedAt": "2026-12-15T14:39:47.691Z",
+  "generatedIst": "15/12/2026, 20:09:47 IST",
   "source": {
     "patchUpdated": "2026-12-15 18:39 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 18,
+    "inbound": 17,
     "authoredUnwatched": 10,
     "waitingOnMe": 8,
-    "waitingOnOthers": 13,
+    "waitingOnOthers": 12,
     "drafts": 12
   },
   "outbound": [
@@ -247,39 +247,6 @@
       "vishalReview": "review running",
       "openComments": [],
       "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#7103",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7103,
-        "title": "[NoAutoMerge] IO-247987: address review on distributed import PUT and file-definition share check",
-        "url": "https://github.com/celigo/resource-management/pull/7103",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "kanwersingh",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T14:25:17Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "APPROVED",
-          "kanwersingh": "COMMENTED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-247987",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "status": "APPROVED at 9132e7d5; waiting merge",
-      "awaiting": "merge",
-      "author": "Kanwer Singh / kanwersingh",
-      "vishalReview": "APPROVED",
-      "openComments": [],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689",
       "isDraft": false,
       "hold": null
     },
@@ -1239,37 +1206,6 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-247987",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "pr": {
-        "key": "celigo/resource-management#7103",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7103,
-        "title": "[NoAutoMerge] IO-247987: address review on distributed import PUT and file-definition share check",
-        "url": "https://github.com/celigo/resource-management/pull/7103",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "kanwersingh",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T14:25:17Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "APPROVED",
-          "kanwersingh": "COMMENTED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689"
     },
     {
       "jira": "IO-246763",
