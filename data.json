@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:44:29.082Z",
-  "generatedIst": "15/12/2026, 14:14:29 IST",
+  "generatedAt": "2026-12-15T08:47:19.213Z",
+  "generatedIst": "15/12/2026, 14:17:19 IST",
   "source": {
     "patchUpdated": "2026-12-15 13:55 IST",
     "channel": "#pr-reviews",
@@ -1006,7 +1006,7 @@
       "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
       "url": "https://github.com/celigo/resource-management/pull/7055",
       "isDraft": false,
-      "updatedAt": "2026-12-15T08:34:49Z"
+      "updatedAt": "2026-12-15T08:44:48Z"
     },
     {
       "key": "celigo/resource-management#7019",
@@ -1996,7 +1996,7 @@
         "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
         "url": "https://github.com/celigo/resource-management/pull/7055",
         "isDraft": false,
-        "updatedAt": "2026-12-15T08:34:49Z"
+        "updatedAt": "2026-12-15T08:44:48Z"
       },
       "waitingOn": [
         "unknown"
