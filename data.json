@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:11:28.469Z",
-  "generatedIst": "15/12/2026, 09:41:28 IST",
+  "generatedAt": "2026-12-15T04:16:26.645Z",
+  "generatedIst": "15/12/2026, 09:46:26 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -790,8 +790,8 @@
       },
       "story": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
-      "status": "Re-approved at c4eaddcb; 30m merge-watch (09-19 IST)",
-      "awaiting": "merge (Atul re-approval; Atul CHANGES_REQUESTED 6330343914 still on PR)",
+      "status": "Atul APPROVED c4eaddcb (2026-12-15 09:40 IST); merge blocked on pending review requests: kanwersingh + anushab01",
+      "awaiting": "merge (Kanwer / Anusha review requests)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 951482)",
       "vishalReview": "APPROVED 6343940429 at c4eaddcb (2026-12-15 09:05 IST)",
       "openComments": [
