@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:40:42.288Z",
-  "generatedIst": "15/12/2026, 16:10:42 IST",
+  "generatedAt": "2026-12-15T10:43:08.523Z",
+  "generatedIst": "15/12/2026, 16:13:08 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:50 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 7,
     "outboundOpenPrs": 8,
-    "inbound": 20,
+    "inbound": 19,
     "authoredUnwatched": 10,
-    "waitingOnMe": 11,
+    "waitingOnMe": 10,
     "waitingOnOthers": 15,
     "drafts": 12
   },
@@ -618,7 +618,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -880,39 +880,6 @@
         "2026.11.x back-port (Vinay's call)"
       ],
       "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6913",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6913,
-        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
-        "url": "https://github.com/celigo/resource-management/pull/6913",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:40:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "APPROVED",
-          "vineetbro": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-247763",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
-      "status": "Stage 4 running",
-      "awaiting": "stage4",
-      "author": "sj-celigo (Core agent; Slack ask by Kanwer Singh U093DGB4L9M)",
-      "vishalReview": null,
-      "openComments": [],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199",
       "isDraft": false,
       "hold": null
     },
@@ -1323,37 +1290,6 @@
       "note": "COMMENTED (r1 at d34e5332); r2 review of f96748f0 done but not posted (superseded). Next run: re-review 1ded3c5c (bot round-2 summary 15:36 IST = author signal); new agent needed (reply refused).",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794911947012479"
-    },
-    {
-      "jira": "IO-247763",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247763",
-      "pr": {
-        "key": "celigo/resource-management#6913",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6913,
-        "title": "IO-247763: Stop logging Gravitee bearer tokens on APIM error paths",
-        "url": "https://github.com/celigo/resource-management/pull/6913",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "sj-celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:40:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "APPROVED",
-          "vineetbro": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 running",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199"
     },
     {
       "jira": "IO-247994",
@@ -1792,7 +1728,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
