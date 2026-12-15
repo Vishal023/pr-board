@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T10:49:09.177Z",
-  "generatedIst": "15/12/2026, 16:19:09 IST",
+  "generatedAt": "2026-12-15T10:52:16.495Z",
+  "generatedIst": "15/12/2026, 16:22:16 IST",
   "source": {
-    "patchUpdated": "2026-12-15 15:50 IST",
+    "patchUpdated": "2026-12-15 16:21 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -77,7 +77,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T10:38:49Z",
+          "updatedAt": "2026-12-15T10:49:35Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED"
@@ -896,7 +896,7 @@
         "isDraft": false,
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:47:30Z",
+        "updatedAt": "2026-12-15T10:52:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -918,7 +918,7 @@
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797318139593989",
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused"
     },
     {
       "kind": "inbound",
@@ -974,9 +974,11 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:44:42Z",
+        "updatedAt": "2026-12-15T10:51:50Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": "IO-248650",
@@ -1340,9 +1342,11 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:44:42Z",
+        "updatedAt": "2026-12-15T10:51:50Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "waitingOn": [
@@ -1406,7 +1410,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:38:49Z",
+        "updatedAt": "2026-12-15T10:49:35Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1856,7 +1860,7 @@
         "isDraft": false,
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:47:30Z",
+        "updatedAt": "2026-12-15T10:52:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
