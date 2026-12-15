@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:14:49.488Z",
-  "generatedIst": "15/12/2026, 15:44:49 IST",
+  "generatedAt": "2026-12-15T10:18:27.095Z",
+  "generatedIst": "15/12/2026, 15:48:27 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:38 IST",
     "channel": "#pr-reviews",
@@ -83,8 +83,8 @@
           "branch": "IO-247989-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
-          "fixRounds": 2,
-          "pendingNote": "2026-12-15 15:38 IST: /patch tick — head b626a623 MERGEABLE; Jenkins #14993 still PENDING (BuildStarted); bots green; no new human comments; no fix launched; skip Slack/Jira. Parent silence (no change)."
+          "fixRounds": 3,
+          "pendingNote": "2026-12-15 15:46 IST: launched r3 (explicit ask past 2-round cap) run-22a4ea9b — merge both IO-247989 IntegrationIdsGuard tests into one generic bulkConstants/usecase file."
         }
       ],
       "openCount": 1,
@@ -123,7 +123,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 15:36 IST: Kanwer triage — launched r2 for Minor+2 Nits (reuse bc-c35edf41); Major deferred (options ask)"
+          "pendingNote": "2026-12-15 15:47 IST: Vishal — #7018+#6763 will close (no carry); Major reply pending his post-yes; r2 still running"
         }
       ],
       "openCount": 1,
@@ -346,7 +346,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -893,7 +893,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T17:05:45Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
           "vineetbro": "COMMENTED"
@@ -925,7 +925,7 @@
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T09:16:39Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Sai-Srikar": "COMMENTED"
@@ -1183,7 +1183,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1305,7 +1305,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T17:05:45Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
           "vineetbro": "COMMENTED"
@@ -1335,7 +1335,7 @@
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T09:16:39Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Sai-Srikar": "COMMENTED"
@@ -1439,8 +1439,8 @@
         "branch": "IO-247989-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
-        "fixRounds": 2,
-        "pendingNote": "2026-12-15 15:38 IST: /patch tick — head b626a623 MERGEABLE; Jenkins #14993 still PENDING (BuildStarted); bots green; no new human comments; no fix launched; skip Slack/Jira. Parent silence (no change)."
+        "fixRounds": 3,
+        "pendingNote": "2026-12-15 15:46 IST: launched r3 (explicit ask past 2-round cap) run-22a4ea9b — merge both IO-247989 IntegrationIdsGuard tests into one generic bulkConstants/usecase file."
       },
       "waitingOn": [
         "merge"
@@ -1476,7 +1476,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 15:36 IST: Kanwer triage — launched r2 for Minor+2 Nits (reuse bc-c35edf41); Major deferred (options ask)"
+        "pendingNote": "2026-12-15 15:47 IST: Vishal — #7018+#6763 will close (no carry); Major reply pending his post-yes; r2 still running"
       },
       "waitingOn": [
         "merge"
