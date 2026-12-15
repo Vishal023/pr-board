@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:24:20.126Z",
-  "generatedIst": "15/12/2026, 19:54:20 IST",
+  "generatedAt": "2026-12-15T14:26:47.782Z",
+  "generatedIst": "15/12/2026, 19:56:47 IST",
   "source": {
     "patchUpdated": "2026-12-15 18:39 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 17,
+    "inbound": 18,
     "authoredUnwatched": 10,
     "waitingOnMe": 8,
-    "waitingOnOthers": 12,
+    "waitingOnOthers": 13,
     "drafts": 12
   },
   "outbound": [
@@ -222,6 +222,37 @@
     {
       "kind": "inbound",
       "pr": {
+        "key": "celigo/resource-management#7128",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7128,
+        "title": "IO-247985: address PR #6922 account-transfer approval review findings",
+        "url": "https://github.com/celigo/resource-management/pull/7128",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T13:41:03Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Sai-Srikar": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-247985",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
+      "status": "Stage 4 r1 running at 7877da9f",
+      "awaiting": "stage4",
+      "author": "Atul Goel / celigo-atul",
+      "vishalReview": "review running",
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
         "key": "celigo/resource-management#7103",
         "owner": "celigo",
         "repo": "resource-management",
@@ -232,20 +263,21 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T13:45:47Z",
+        "updatedAt": "2026-12-15T14:25:17Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "COMMENTED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
       "story": "IO-247987",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
-      "status": "Stage 4 r1 running at 9132e7d5",
-      "awaiting": "stage4",
+      "status": "APPROVED at 9132e7d5; waiting merge",
+      "awaiting": "merge",
       "author": "Kanwer Singh / kanwersingh",
-      "vishalReview": "review running",
+      "vishalReview": "APPROVED",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689",
       "isDraft": false,
@@ -984,24 +1016,23 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
-      "jira": "IO-247987",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
+      "jira": "IO-247985",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
       "pr": {
-        "key": "celigo/resource-management#7103",
+        "key": "celigo/resource-management#7128",
         "owner": "celigo",
         "repo": "resource-management",
-        "number": 7103,
-        "title": "[NoAutoMerge] IO-247987: address review on distributed import PUT and file-definition share check",
-        "url": "https://github.com/celigo/resource-management/pull/7103",
+        "number": 7128,
+        "title": "IO-247985: address PR #6922 account-transfer approval review findings",
+        "url": "https://github.com/celigo/resource-management/pull/7128",
         "state": "OPEN",
         "isDraft": false,
-        "author": "kanwersingh",
+        "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T13:45:47Z",
+        "updatedAt": "2026-12-15T13:41:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "APPROVED",
-          "kanwersingh": "COMMENTED"
+          "Sai-Srikar": "APPROVED"
         },
         "live": true
       },
@@ -1009,9 +1040,9 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 r1 running at 9132e7d5",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689"
+      "note": "Stage 4 r1 running at 7877da9f",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": "IO-240384 (Bug, no parent Story)",
@@ -1208,6 +1239,37 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-247987",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247987",
+      "pr": {
+        "key": "celigo/resource-management#7103",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7103,
+        "title": "[NoAutoMerge] IO-247987: address review on distributed import PUT and file-definition share check",
+        "url": "https://github.com/celigo/resource-management/pull/7103",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "kanwersingh",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T14:25:17Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "celigo-atul": "APPROVED",
+          "kanwersingh": "COMMENTED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797340176300689"
     },
     {
       "jira": "IO-246763",
