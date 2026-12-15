@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:32:24.723Z",
-  "generatedIst": "15/12/2026, 11:02:24 IST",
+  "generatedAt": "2026-12-15T05:35:31.637Z",
+  "generatedIst": "15/12/2026, 11:05:31 IST",
   "source": {
     "patchUpdated": "2026-12-15 10:50 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 24,
+    "inbound": 23,
     "authoredUnwatched": 3,
     "waitingOnMe": 13,
-    "waitingOnOthers": 14,
+    "waitingOnOthers": 13,
     "drafts": 5
   },
   "outbound": [
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:31:47Z",
+          "updatedAt": "2026-12-15T05:33:38Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {},
           "live": true,
@@ -131,10 +131,10 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:31:04Z",
+          "updatedAt": "2026-12-15T05:32:24Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "celigo-atul": "COMMENTED"
+            "celigo-atul": "CHANGES_REQUESTED"
           },
           "live": true,
           "jira": "IO-246835",
@@ -155,7 +155,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T05:31:40Z",
+          "updatedAt": "2026-12-15T05:33:32Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED"
@@ -194,7 +194,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -260,7 +260,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:24:08Z",
+        "updatedAt": "2026-12-15T05:34:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -268,8 +268,8 @@
         },
         "live": true
       },
-      "story": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
+      "story": "IO-249118",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249118",
       "status": "STAGE4_RUNNING",
       "awaiting": "stage4",
       "author": "Atul Goel / celigo-atul",
@@ -292,7 +292,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:29:29Z",
+        "updatedAt": "2026-12-15T05:34:18Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -752,40 +752,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6927",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6927,
-        "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
-        "url": "https://github.com/celigo/resource-management/pull/6927",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T14:04:02Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED",
-          "celigo-atul": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-248661",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 954348)",
-      "vishalReview": "APPROVED 6329246202 at 7ffdf4ec (r1 CLEAN; 1 minor inline: description test gap)",
-      "openComments": [
-        "minor (non-blocking): route test seeding poisoned description"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246026170949",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#6763",
         "owner": "celigo",
         "repo": "resource-management",
@@ -1065,7 +1031,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:31:47Z",
+        "updatedAt": "2026-12-15T05:33:38Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true,
@@ -1099,10 +1065,10 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:31:04Z",
+        "updatedAt": "2026-12-15T05:32:24Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "COMMENTED"
+          "celigo-atul": "CHANGES_REQUESTED"
         },
         "live": true,
         "jira": "IO-246835",
@@ -1113,6 +1079,7 @@
         "pendingNote": "2026-12-15 10:50 IST. Migrated from corebot im#5054 to Vishal023 fork PR. Reviewers Atul IO-247466, Kanwer IO-247467. Product=manage-everywhere."
       },
       "waitingOn": [
+        "Atul Goel",
         "Kanwer Singh"
       ],
       "mine": true,
@@ -1134,7 +1101,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:31:40Z",
+        "updatedAt": "2026-12-15T05:33:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED"
@@ -1188,8 +1155,8 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256346343669"
     },
     {
-      "jira": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
+      "jira": "IO-249118",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249118",
       "pr": {
         "key": "celigo/resource-management#6948",
         "owner": "celigo",
@@ -1201,7 +1168,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:24:08Z",
+        "updatedAt": "2026-12-15T05:34:40Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1231,7 +1198,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T05:29:29Z",
+        "updatedAt": "2026-12-15T05:34:18Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1513,7 +1480,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -1746,36 +1713,6 @@
       "note": "approved earlier, waiting on author",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1795514192544719"
-    },
-    {
-      "jira": "IO-248661",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
-      "pr": {
-        "key": "celigo/resource-management#6927",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6927,
-        "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
-        "url": "https://github.com/celigo/resource-management/pull/6927",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T14:04:02Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "APPROVED",
-          "celigo-atul": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246026170949",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246026170949"
     },
     {
       "jira": "IO-248194",
