@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:47:07.491Z",
-  "generatedIst": "15/12/2026, 10:17:07 IST",
+  "generatedAt": "2026-12-15T04:49:07.026Z",
+  "generatedIst": "15/12/2026, 10:19:07 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -885,7 +885,7 @@
       "title": "IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)",
       "url": "https://github.com/celigo/resource-management/pull/6992",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:46:22Z"
+      "updatedAt": "2026-12-15T04:47:08Z"
     },
     {
       "key": "celigo/resource-management#6991",
@@ -1627,7 +1627,7 @@
         "title": "IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)",
         "url": "https://github.com/celigo/resource-management/pull/6992",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:46:22Z"
+        "updatedAt": "2026-12-15T04:47:08Z"
       },
       "waitingOn": [
         "unknown"
