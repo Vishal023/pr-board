@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T09:27:27.425Z",
-  "generatedIst": "15/12/2026, 14:57:27 IST",
+  "generatedAt": "2026-12-15T09:33:34.401Z",
+  "generatedIst": "15/12/2026, 15:03:34 IST",
   "source": {
-    "patchUpdated": "2026-12-15 14:56 IST",
+    "patchUpdated": "2026-12-15 15:02 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -37,7 +37,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:26:26Z",
+          "updatedAt": "2026-12-15T09:27:26Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED"
@@ -111,16 +111,18 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:19:07Z",
+          "updatedAt": "2026-12-15T09:32:26Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {},
+          "humanReviews": {
+            "Vishal023": "COMMENTED"
+          },
           "live": true,
           "jira": "IO-248194",
           "branch": "IO-248194-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
-          "fixRounds": 0,
-          "pendingNote": "2026-12-15 14:40 IST: daemonized tick loop pid=12825 ppid=1"
+          "fixRounds": 1,
+          "pendingNote": "2026-12-15 15:02 IST: fix r1 finished head b4089f2; verified OpenAPI additionalProperties/minLength + isIntegrationAccessLevelSupplied x3; replies 4927049731/4927050424 present; CR threads already resolved; Jenkins PENDI"
         }
       ],
       "openCount": 1,
@@ -1442,7 +1444,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:26:26Z",
+        "updatedAt": "2026-12-15T09:27:26Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1510,16 +1512,18 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:19:07Z",
+        "updatedAt": "2026-12-15T09:32:26Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true,
         "jira": "IO-248194",
         "branch": "IO-248194-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-15 14:40 IST: daemonized tick loop pid=12825 ppid=1"
+        "fixRounds": 1,
+        "pendingNote": "2026-12-15 15:02 IST: fix r1 finished head b4089f2; verified OpenAPI additionalProperties/minLength + isIntegrationAccessLevelSupplied x3; replies 4927049731/4927050424 present; CR threads already resolved; Jenkins PENDI"
       },
       "waitingOn": [
         "merge"
