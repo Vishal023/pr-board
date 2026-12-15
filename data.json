@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:51:21.186Z",
-  "generatedIst": "15/12/2026, 17:21:21 IST",
+  "generatedAt": "2026-12-15T11:54:35.190Z",
+  "generatedIst": "15/12/2026, 17:24:35 IST",
   "source": {
     "patchUpdated": "2026-12-15 17:20 IST",
     "channel": "#pr-reviews",
@@ -79,7 +79,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T11:50:17Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "CONFLICTING",
           "humanReviews": {
             "Vishal023": "COMMENTED",
             "kanwersingh": "COMMENTED",
@@ -314,7 +314,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -902,7 +902,7 @@
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T11:43:25Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "vineetbro": "CHANGES_REQUESTED",
@@ -1124,7 +1124,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1276,7 +1276,7 @@
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T11:43:25Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "vineetbro": "CHANGES_REQUESTED",
@@ -1347,7 +1347,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T11:50:17Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
