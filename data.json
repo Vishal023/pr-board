@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:31:29.512Z",
-  "generatedIst": "15/12/2026, 12:01:29 IST",
+  "generatedAt": "2026-12-15T06:32:06.949Z",
+  "generatedIst": "15/12/2026, 12:02:06 IST",
   "source": {
     "patchUpdated": "2026-12-15 11:56 IST",
     "channel": "#pr-reviews",
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:30:23Z",
+          "updatedAt": "2026-12-15T06:31:12Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "COMMENTED",
@@ -785,8 +785,8 @@
       },
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "APPROVED",
-      "awaiting": "write-access approval, then merge",
+      "status": "PAUSED by Vishal 2026-12-15 12:00 IST — revert UMS #136; no ticks/reviews/Slack/approver pings",
+      "awaiting": "HOLD until Vishal resumes (user-management#136 revert in flight)",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 952401)",
       "vishalReview": "APPROVED 6326277228 at a106ddfc (r2 RMS-only CLEAN; UMS twin still required)",
       "openComments": [
@@ -795,7 +795,7 @@
       ],
       "slackUrl": null,
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused_IO-248194"
     },
     {
       "kind": "inbound",
@@ -821,8 +821,8 @@
       },
       "story": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
-      "status": "APPROVED",
-      "awaiting": "write-access approval, then merge",
+      "status": "PAUSED by Vishal 2026-12-15 12:00 IST — revert UMS #136; no ticks/reviews/Slack/approver pings",
+      "awaiting": "HOLD until Vishal resumes (user-management#136 revert in flight)",
       "author": "app/cursor (CORE_BUG_RESOLVER, Core_Agent_REPROCESS)",
       "vishalReview": "APPROVED 6329251538 at 87090f65 (light check; src identical to reviewed #132)",
       "openComments": [
@@ -831,7 +831,7 @@
       ],
       "slackUrl": null,
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused_IO-248194"
     },
     {
       "kind": "inbound",
@@ -1069,7 +1069,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:30:23Z",
+        "updatedAt": "2026-12-15T06:31:12Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "COMMENTED",
@@ -1782,10 +1782,10 @@
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "2 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1813,10 +1813,10 @@
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "2 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
     },
