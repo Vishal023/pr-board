@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T04:52:20.557Z",
-  "generatedIst": "15/12/2026, 10:22:20 IST",
+  "generatedAt": "2026-12-15T04:58:10.444Z",
+  "generatedIst": "15/12/2026, 10:28:10 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -878,21 +878,21 @@
       "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
       "url": "https://github.com/celigo/resource-management/pull/6993",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:52:18Z"
+      "updatedAt": "2026-12-15T04:54:26Z"
     },
     {
       "key": "celigo/resource-management#6992",
       "title": "IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)",
       "url": "https://github.com/celigo/resource-management/pull/6992",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:47:08Z"
+      "updatedAt": "2026-12-15T04:54:42Z"
     },
     {
       "key": "celigo/resource-management#6991",
       "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
       "url": "https://github.com/celigo/resource-management/pull/6991",
       "isDraft": false,
-      "updatedAt": "2026-12-15T04:50:34Z"
+      "updatedAt": "2026-12-15T04:55:35Z"
     },
     {
       "key": "celigo/resource-management#6434",
@@ -1609,7 +1609,7 @@
         "title": "IO-248194: validate integrationAccessLevel shape on invite, support-share and accept routes",
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:52:18Z"
+        "updatedAt": "2026-12-15T04:54:26Z"
       },
       "waitingOn": [
         "unknown"
@@ -1627,7 +1627,7 @@
         "title": "IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)",
         "url": "https://github.com/celigo/resource-management/pull/6992",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:47:08Z"
+        "updatedAt": "2026-12-15T04:54:42Z"
       },
       "waitingOn": [
         "unknown"
@@ -1645,7 +1645,7 @@
         "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
         "url": "https://github.com/celigo/resource-management/pull/6991",
         "isDraft": false,
-        "updatedAt": "2026-12-15T04:50:34Z"
+        "updatedAt": "2026-12-15T04:55:35Z"
       },
       "waitingOn": [
         "unknown"
