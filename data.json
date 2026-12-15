@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:12:28.141Z",
-  "generatedIst": "15/12/2026, 15:42:28 IST",
+  "generatedAt": "2026-12-15T10:14:49.488Z",
+  "generatedIst": "15/12/2026, 15:44:49 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:38 IST",
     "channel": "#pr-reviews",
@@ -893,7 +893,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T17:05:45Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "APPROVED",
           "vineetbro": "COMMENTED"
@@ -925,7 +925,7 @@
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T09:16:39Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Sai-Srikar": "COMMENTED"
@@ -1305,7 +1305,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T17:05:45Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "APPROVED",
           "vineetbro": "COMMENTED"
@@ -1335,7 +1335,7 @@
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T09:16:39Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Sai-Srikar": "COMMENTED"
