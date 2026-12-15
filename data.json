@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T10:18:27.095Z",
-  "generatedIst": "15/12/2026, 15:48:27 IST",
+  "generatedAt": "2026-12-15T10:19:11.505Z",
+  "generatedIst": "15/12/2026, 15:49:11 IST",
   "source": {
-    "patchUpdated": "2026-12-15 15:38 IST",
+    "patchUpdated": "2026-12-15 15:48 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -48,7 +48,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-15 15:38 IST: Vishal keep watch; Jenkins #14994 still building on 6e20841; loop arm-7057.sh pid 14800 alive; no re-arm"
+          "pendingNote": "2026-12-15 15:48 IST: killed duplicate loop pid 23667 (term 670859); kept arm-7057.sh pid 14800 + monitor tail"
         }
       ],
       "openCount": 1,
@@ -346,7 +346,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1183,7 +1183,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1407,7 +1407,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-15 15:38 IST: Vishal keep watch; Jenkins #14994 still building on 6e20841; loop arm-7057.sh pid 14800 alive; no re-arm"
+        "pendingNote": "2026-12-15 15:48 IST: killed duplicate loop pid 23667 (term 670859); kept arm-7057.sh pid 14800 + monitor tail"
       },
       "waitingOn": [
         "merge"
