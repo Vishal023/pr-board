@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:51:46.642Z",
-  "generatedIst": "15/12/2026, 12:21:46 IST",
+  "generatedAt": "2026-12-15T06:53:32.256Z",
+  "generatedIst": "15/12/2026, 12:23:32 IST",
   "source": {
     "patchUpdated": "2026-12-15 12:20 IST",
     "channel": "#pr-reviews",
@@ -1017,15 +1017,15 @@
       "key": "celigo/resource-management#7019",
       "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
       "url": "https://github.com/celigo/resource-management/pull/7019",
-      "isDraft": true,
-      "updatedAt": "2026-12-15T06:47:02Z"
+      "isDraft": false,
+      "updatedAt": "2026-12-15T06:53:08Z"
     },
     {
       "key": "celigo/resource-management#7018",
       "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
       "url": "https://github.com/celigo/resource-management/pull/7018",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:46:46Z"
+      "updatedAt": "2026-12-15T06:52:38Z"
     },
     {
       "key": "celigo/resource-management#7017",
@@ -1976,11 +1976,11 @@
         "key": "celigo/resource-management#7019",
         "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
         "url": "https://github.com/celigo/resource-management/pull/7019",
-        "isDraft": true,
-        "updatedAt": "2026-12-15T06:47:02Z"
+        "isDraft": false,
+        "updatedAt": "2026-12-15T06:53:08Z"
       },
       "waitingOn": [
-        "draft"
+        "unknown"
       ],
       "mine": true,
       "note": "not on a Patch watch",
@@ -1995,7 +1995,7 @@
         "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
         "url": "https://github.com/celigo/resource-management/pull/7018",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:46:46Z"
+        "updatedAt": "2026-12-15T06:52:38Z"
       },
       "waitingOn": [
         "unknown"
