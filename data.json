@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:02:03.707Z",
-  "generatedIst": "15/12/2026, 10:32:03 IST",
+  "generatedAt": "2026-12-15T05:05:08.517Z",
+  "generatedIst": "15/12/2026, 10:35:08 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 20,
+    "inbound": 24,
     "authoredUnwatched": 5,
-    "waitingOnMe": 6,
+    "waitingOnMe": 10,
     "waitingOnOthers": 15,
     "drafts": 7
   },
@@ -222,6 +222,101 @@
     }
   ],
   "inbound": [
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6909",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6909,
+        "title": "IO-247999: bound MCP template resource inflation and validate every archive read",
+        "url": "https://github.com/celigo/resource-management/pull/6909",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-15T04:48:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Muralidhar-Celigo": "COMMENTED",
+          "celigo-atul": "CHANGES_REQUESTED",
+          "vineetbro": "CHANGES_REQUESTED"
+        },
+        "live": true
+      },
+      "story": "IO-247999",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247999",
+      "status": "Stage 4 r1 running",
+      "awaiting": "stage4",
+      "author": "sj-celigo (Core bug-fix; Slack ask by Muralidhar U08RVV8QTT8)",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256346343669",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6948",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6948,
+        "title": "IO-247985: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
+        "url": "https://github.com/celigo/resource-management/pull/6948",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T13:02:45Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-247985",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
+      "status": "STAGE4_RUNNING",
+      "awaiting": "stage4",
+      "author": "Atul Goel / celigo-atul",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6926",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6926,
+        "title": "IO-247985: enforce OTT and HMAC auth on connector license routes",
+        "url": "https://github.com/celigo/resource-management/pull/6926",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T12:44:22Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "story": "IO-249119",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249119",
+      "status": "REVIEWING",
+      "awaiting": "stage4",
+      "author": "Atul Goel",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219",
+      "isDraft": false,
+      "hold": null
+    },
     {
       "kind": "inbound",
       "pr": {
@@ -884,7 +979,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T04:35:23Z",
+        "updatedAt": "2026-12-15T05:04:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -903,6 +998,38 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256294068869",
       "isDraft": false,
       "hold": "ci_failing"
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#6924",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6924,
+        "title": "IO-247985: enforce connection, stack, and script access on template clone",
+        "url": "https://github.com/celigo/resource-management/pull/6924",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-14T17:26:04Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED"
+        },
+        "live": true
+      },
+      "story": "IO-249120",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249120",
+      "status": "REVIEWING",
+      "awaiting": "stage4",
+      "author": "Atul Goel",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -943,6 +1070,95 @@
     }
   ],
   "waitingOnMe": [
+    {
+      "jira": "IO-247999",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247999",
+      "pr": {
+        "key": "celigo/resource-management#6909",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6909,
+        "title": "IO-247999: bound MCP template resource inflation and validate every archive read",
+        "url": "https://github.com/celigo/resource-management/pull/6909",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "sj-celigo",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-15T04:48:35Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Muralidhar-Celigo": "COMMENTED",
+          "celigo-atul": "CHANGES_REQUESTED",
+          "vineetbro": "CHANGES_REQUESTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 r1 running",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256346343669",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256346343669"
+    },
+    {
+      "jira": "IO-247985",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
+      "pr": {
+        "key": "celigo/resource-management#6948",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6948,
+        "title": "IO-247985: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
+        "url": "https://github.com/celigo/resource-management/pull/6948",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T13:02:45Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "STAGE4_RUNNING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459"
+    },
+    {
+      "jira": "IO-249119",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249119",
+      "pr": {
+        "key": "celigo/resource-management#6926",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6926,
+        "title": "IO-247985: enforce OTT and HMAC auth on connector license routes",
+        "url": "https://github.com/celigo/resource-management/pull/6926",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-14T12:44:22Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEWING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251043279219"
+    },
     {
       "jira": "IO-243444",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-243444",
@@ -1107,7 +1323,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T04:35:23Z",
+        "updatedAt": "2026-12-15T05:04:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1123,6 +1339,36 @@
       "note": "hold ci_failing — waiting on build",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256294068869",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256294068869"
+    },
+    {
+      "jira": "IO-249120",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249120",
+      "pr": {
+        "key": "celigo/resource-management#6924",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 6924,
+        "title": "IO-247985: enforce connection, stack, and script access on template clone",
+        "url": "https://github.com/celigo/resource-management/pull/6924",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-14T17:26:04Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "kanwersingh": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEWING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059"
     }
   ],
   "waitingOnOthers": [
