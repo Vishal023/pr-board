@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T14:41:43.717Z",
-  "generatedIst": "15/12/2026, 20:11:43 IST",
+  "generatedAt": "2026-12-15T15:05:18.391Z",
+  "generatedIst": "15/12/2026, 20:35:18 IST",
   "source": {
     "patchUpdated": "2026-12-15 18:39 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 17,
     "authoredUnwatched": 10,
-    "waitingOnMe": 7,
-    "waitingOnOthers": 13,
+    "waitingOnMe": 8,
+    "waitingOnOthers": 12,
     "drafts": 12
   },
   "outbound": [
@@ -232,7 +232,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T14:40:14Z",
+        "updatedAt": "2026-12-15T14:59:00Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Sai-Srikar": "APPROVED",
@@ -242,10 +242,10 @@
       },
       "story": "IO-247985",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
-      "status": "APPROVED watching merge at 7877da9f",
-      "awaiting": "merge",
+      "status": "Stage 4 r2 running at c4c8600a (focused: 2 Minor fixes)",
+      "awaiting": "stage4",
       "author": "Atul Goel / celigo-atul",
-      "vishalReview": "APPROVED",
+      "vishalReview": "review running",
       "openComments": [
         "Minor: /v1 ACCESSCONTROL stub [] → 500 (index.js:194)",
         "Minor: transfer_request err=%s (util.js:100)"
@@ -987,6 +987,36 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
+      "jira": "IO-247985",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
+      "pr": {
+        "key": "celigo/resource-management#7128",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7128,
+        "title": "IO-247985: address PR #6922 account-transfer approval review findings",
+        "url": "https://github.com/celigo/resource-management/pull/7128",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T14:59:00Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Sai-Srikar": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 r2 running at c4c8600a (focused: 2 Minor fixes)",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
       "jira": "IO-240384 (Bug, no parent Story)",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-240384 (Bug, no parent Story)",
       "pr": {
@@ -1178,36 +1208,6 @@
         "merge"
       ],
       "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
-      "pr": {
-        "key": "celigo/resource-management#7128",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7128,
-        "title": "IO-247985: address PR #6922 account-transfer approval review findings",
-        "url": "https://github.com/celigo/resource-management/pull/7128",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T14:40:14Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Sai-Srikar": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
