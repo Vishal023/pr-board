@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T09:26:33.026Z",
-  "generatedIst": "15/12/2026, 14:56:33 IST",
+  "generatedAt": "2026-12-15T09:27:27.425Z",
+  "generatedIst": "15/12/2026, 14:57:27 IST",
   "source": {
-    "patchUpdated": "2026-12-15 14:55 IST",
+    "patchUpdated": "2026-12-15 14:56 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -37,7 +37,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:25:33Z",
+          "updatedAt": "2026-12-15T09:26:26Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED"
@@ -48,7 +48,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-15 14:55 IST: fix r1 done head 6802860 (merge f0905fc + String(_id) endpoint key); replies on CR×2 + pr-agent; awaiting Jenkins on new head"
+          "pendingNote": "2026-12-15 14:56 IST: fix r1 landed 6802860 (merge f0905fc + String(_id) endpoint key); replied on threads 4926351649/1658/6966; awaiting Jenkins on new head"
         }
       ],
       "openCount": 1,
@@ -83,8 +83,8 @@
           "branch": "IO-247989-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
-          "fixRounds": 0,
-          "pendingNote": "2026-12-15 14:39 IST: loop already live (dup 10843 killed); kept pid=12377; fix agent still running; head 75a276e0 CONFLICTING"
+          "fixRounds": 2,
+          "pendingNote": "2026-12-15 14:56 IST: launched r2 merge-base agent run-c71d35f4 (reuse bc-52b02d79) for CONFLICTING vs IO-247985-EPIC-fb behind_by=24."
         }
       ],
       "openCount": 1,
@@ -652,7 +652,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1442,7 +1442,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:25:33Z",
+        "updatedAt": "2026-12-15T09:26:26Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1453,7 +1453,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-15 14:55 IST: fix r1 done head 6802860 (merge f0905fc + String(_id) endpoint key); replies on CR×2 + pr-agent; awaiting Jenkins on new head"
+        "pendingNote": "2026-12-15 14:56 IST: fix r1 landed 6802860 (merge f0905fc + String(_id) endpoint key); replied on threads 4926351649/1658/6966; awaiting Jenkins on new head"
       },
       "waitingOn": [
         "merge"
@@ -1485,8 +1485,8 @@
         "branch": "IO-247989-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-15 14:39 IST: loop already live (dup 10843 killed); kept pid=12377; fix agent still running; head 75a276e0 CONFLICTING"
+        "fixRounds": 2,
+        "pendingNote": "2026-12-15 14:56 IST: launched r2 merge-base agent run-c71d35f4 (reuse bc-52b02d79) for CONFLICTING vs IO-247985-EPIC-fb behind_by=24."
       },
       "waitingOn": [
         "merge"
@@ -1769,7 +1769,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
