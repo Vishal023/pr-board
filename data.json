@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:09:22.363Z",
-  "generatedIst": "15/12/2026, 16:39:22 IST",
+  "generatedAt": "2026-12-15T11:10:43.420Z",
+  "generatedIst": "15/12/2026, 16:40:43 IST",
   "source": {
     "patchUpdated": "2026-12-15 16:29 IST",
     "channel": "#pr-reviews",
@@ -37,7 +37,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T11:06:48Z",
+          "updatedAt": "2026-12-15T11:10:04Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -50,7 +50,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:29 IST: Vishal go-ahead option2+KanwerMajor; supersede fix r2 via r2b reply to bc-989b9cc3"
+          "pendingNote": "2026-12-15 16:39 IST: Vishal — wait for build only after sanitized name_id lands (not on 834bf4f)"
         }
       ],
       "openCount": 1,
@@ -88,7 +88,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 3,
-          "pendingNote": "2026-12-15 16:38 IST: /patch tick — Jenkins PRE-COMMIT #15000 SUCCESS on 2544b37 (BuildPassed). MERGEABLE BLOCKED REVIEW_REQUIRED. Open review threads: 0. Skip Slack/Jira."
+          "pendingNote": "2026-12-15 16:39 IST: /patch tick — CI still SUCCESS on 2544b37 (#15000); already parent-notified; silence."
         }
       ],
       "openCount": 1,
@@ -127,7 +127,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:38 IST: tick — Jenkins green on bb03eb1; Slack Resolved ready once Vishal picks thread"
+          "pendingNote": "2026-12-15 16:39 IST: Kanwer DM Resolved ask sent D09CVQZLL3S/p1797332994398289"
         }
       ],
       "openCount": 1,
@@ -974,7 +974,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T11:06:53Z",
+        "updatedAt": "2026-12-15T11:09:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1348,7 +1348,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T11:06:53Z",
+        "updatedAt": "2026-12-15T11:09:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1381,7 +1381,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:06:48Z",
+        "updatedAt": "2026-12-15T11:10:04Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1394,7 +1394,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:29 IST: Vishal go-ahead option2+KanwerMajor; supersede fix r2 via r2b reply to bc-989b9cc3"
+        "pendingNote": "2026-12-15 16:39 IST: Vishal — wait for build only after sanitized name_id lands (not on 834bf4f)"
       },
       "waitingOn": [
         "merge"
@@ -1429,7 +1429,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 3,
-        "pendingNote": "2026-12-15 16:38 IST: /patch tick — Jenkins PRE-COMMIT #15000 SUCCESS on 2544b37 (BuildPassed). MERGEABLE BLOCKED REVIEW_REQUIRED. Open review threads: 0. Skip Slack/Jira."
+        "pendingNote": "2026-12-15 16:39 IST: /patch tick — CI still SUCCESS on 2544b37 (#15000); already parent-notified; silence."
       },
       "waitingOn": [
         "merge"
@@ -1465,7 +1465,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:38 IST: tick — Jenkins green on bb03eb1; Slack Resolved ready once Vishal picks thread"
+        "pendingNote": "2026-12-15 16:39 IST: Kanwer DM Resolved ask sent D09CVQZLL3S/p1797332994398289"
       },
       "waitingOn": [
         "merge"
