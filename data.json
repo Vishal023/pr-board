@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:33:04.291Z",
-  "generatedIst": "15/12/2026, 14:03:04 IST",
+  "generatedAt": "2026-12-15T08:35:53.127Z",
+  "generatedIst": "15/12/2026, 14:05:53 IST",
   "source": {
     "patchUpdated": "2026-12-15 13:55 IST",
     "channel": "#pr-reviews",
@@ -985,28 +985,28 @@
       "title": "[NoAutoMerge] IO-247989 / IO-248194 / IO-248661: security fixes combined (EPIC-fb)",
       "url": "https://github.com/celigo/resource-management/pull/7058",
       "isDraft": false,
-      "updatedAt": "2026-12-15T08:23:33Z"
+      "updatedAt": "2026-12-15T08:35:18Z"
     },
     {
       "key": "celigo/resource-management#7057",
       "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
       "url": "https://github.com/celigo/resource-management/pull/7057",
       "isDraft": false,
-      "updatedAt": "2026-12-15T08:32:58Z"
+      "updatedAt": "2026-12-15T08:34:52Z"
     },
     {
       "key": "celigo/resource-management#7056",
       "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share (EPIC-fb)",
       "url": "https://github.com/celigo/resource-management/pull/7056",
       "isDraft": false,
-      "updatedAt": "2026-12-15T08:30:54Z"
+      "updatedAt": "2026-12-15T08:34:51Z"
     },
     {
       "key": "celigo/resource-management#7055",
       "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
       "url": "https://github.com/celigo/resource-management/pull/7055",
       "isDraft": false,
-      "updatedAt": "2026-12-15T08:32:14Z"
+      "updatedAt": "2026-12-15T08:34:49Z"
     },
     {
       "key": "celigo/resource-management#7019",
@@ -1942,7 +1942,7 @@
         "title": "[NoAutoMerge] IO-247989 / IO-248194 / IO-248661: security fixes combined (EPIC-fb)",
         "url": "https://github.com/celigo/resource-management/pull/7058",
         "isDraft": false,
-        "updatedAt": "2026-12-15T08:23:33Z"
+        "updatedAt": "2026-12-15T08:35:18Z"
       },
       "waitingOn": [
         "unknown"
@@ -1960,7 +1960,7 @@
         "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
         "url": "https://github.com/celigo/resource-management/pull/7057",
         "isDraft": false,
-        "updatedAt": "2026-12-15T08:32:58Z"
+        "updatedAt": "2026-12-15T08:34:52Z"
       },
       "waitingOn": [
         "unknown"
@@ -1978,7 +1978,7 @@
         "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share (EPIC-fb)",
         "url": "https://github.com/celigo/resource-management/pull/7056",
         "isDraft": false,
-        "updatedAt": "2026-12-15T08:30:54Z"
+        "updatedAt": "2026-12-15T08:34:51Z"
       },
       "waitingOn": [
         "unknown"
@@ -1996,7 +1996,7 @@
         "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
         "url": "https://github.com/celigo/resource-management/pull/7055",
         "isDraft": false,
-        "updatedAt": "2026-12-15T08:32:14Z"
+        "updatedAt": "2026-12-15T08:34:49Z"
       },
       "waitingOn": [
         "unknown"
