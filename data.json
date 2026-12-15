@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:55:48.465Z",
-  "generatedIst": "15/12/2026, 17:25:48 IST",
+  "generatedAt": "2026-12-15T11:57:48.391Z",
+  "generatedIst": "15/12/2026, 17:27:48 IST",
   "source": {
     "patchUpdated": "2026-12-15 17:24 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 7,
     "inbound": 18,
     "authoredUnwatched": 10,
-    "waitingOnMe": 9,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 8,
+    "waitingOnOthers": 15,
     "drafts": 12
   },
   "outbound": [
@@ -901,7 +901,7 @@
         "isDraft": false,
         "author": "kanwersingh",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T11:43:25Z",
+        "updatedAt": "2026-12-15T11:55:47Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -912,14 +912,12 @@
       },
       "story": "IO-248650",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Kanwer Singh / kanwersingh",
-      "vishalReview": "review running",
+      "vishalReview": "APPROVED",
       "openComments": [
-        "F1 Major: always-exact ≤2500 never checks deadline (diff.js:26) — reply 4928147101",
-        "F2 Minor: pairHunk deadline untested (ignoredPathRestore.js:148)",
-        "F3 Minor question: Target Version 2027.1.1 vs epic 2026.11.4.7"
+        "N-A Minor non-blocking: jsdiff timeout not pinned by test (thread 4928439295 +1)"
       ],
       "slackUrl": null,
       "isDraft": false,
@@ -1260,37 +1258,6 @@
       "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
-    },
-    {
-      "jira": "IO-248650",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
-      "pr": {
-        "key": "celigo/resource-management#7065",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7065,
-        "title": "[NoAutoMerge] IO-248650: bound ILM array diffs so one compare cannot block the event loop",
-        "url": "https://github.com/celigo/resource-management/pull/7065",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "kanwersingh",
-        "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T11:43:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "vineetbro": "CHANGES_REQUESTED",
-          "kanwersingh": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": null,
-      "slackPermalink": null
     }
   ],
   "waitingOnOthers": [
@@ -1745,6 +1712,37 @@
       ],
       "mine": false,
       "note": "4 open comment(s)",
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": "IO-248650",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
+      "pr": {
+        "key": "celigo/resource-management#7065",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7065,
+        "title": "[NoAutoMerge] IO-248650: bound ILM array diffs so one compare cannot block the event loop",
+        "url": "https://github.com/celigo/resource-management/pull/7065",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "kanwersingh",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-15T11:55:47Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED",
+          "kanwersingh": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
       "slackUrl": null,
       "slackPermalink": null
     }
