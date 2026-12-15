@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T09:09:28.332Z",
-  "generatedIst": "15/12/2026, 14:39:28 IST",
+  "generatedAt": "2026-12-15T09:17:49.453Z",
+  "generatedIst": "15/12/2026, 14:47:49 IST",
   "source": {
     "patchUpdated": "2026-12-15 14:36 IST",
     "channel": "#pr-reviews",
@@ -1026,7 +1026,7 @@
       "title": "[SSP:BACK_SYNC][IO-2026.11.5] main → 2026.11.5-fb",
       "url": "https://github.com/celigo/resource-management/pull/7062",
       "isDraft": false,
-      "updatedAt": "2026-12-15T09:03:55Z"
+      "updatedAt": "2026-12-15T09:12:26Z"
     },
     {
       "key": "celigo/resource-management#7058",
@@ -2005,7 +2005,7 @@
         "title": "[SSP:BACK_SYNC][IO-2026.11.5] main → 2026.11.5-fb",
         "url": "https://github.com/celigo/resource-management/pull/7062",
         "isDraft": false,
-        "updatedAt": "2026-12-15T09:03:55Z"
+        "updatedAt": "2026-12-15T09:12:26Z"
       },
       "waitingOn": [
         "unknown"
