@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:53:32.256Z",
-  "generatedIst": "15/12/2026, 12:23:32 IST",
+  "generatedAt": "2026-12-15T07:02:06.955Z",
+  "generatedIst": "15/12/2026, 12:32:06 IST",
   "source": {
     "patchUpdated": "2026-12-15 12:20 IST",
     "channel": "#pr-reviews",
@@ -272,7 +272,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:48:29Z",
+        "updatedAt": "2026-12-15T07:00:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1018,7 +1018,7 @@
       "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
       "url": "https://github.com/celigo/resource-management/pull/7019",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:53:08Z"
+      "updatedAt": "2026-12-15T07:00:31Z"
     },
     {
       "key": "celigo/resource-management#7018",
@@ -1039,14 +1039,14 @@
       "title": "Revert \"IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)\"",
       "url": "https://github.com/celigo/resource-management/pull/7015",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:38:02Z"
+      "updatedAt": "2026-12-15T06:58:01Z"
     },
     {
       "key": "celigo/resource-management#7014",
       "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
       "url": "https://github.com/celigo/resource-management/pull/7014",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:34:34Z"
+      "updatedAt": "2026-12-15T06:58:30Z"
     },
     {
       "key": "celigo/resource-management#7002",
@@ -1523,7 +1523,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:48:29Z",
+        "updatedAt": "2026-12-15T07:00:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1977,7 +1977,7 @@
         "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
         "url": "https://github.com/celigo/resource-management/pull/7019",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:53:08Z"
+        "updatedAt": "2026-12-15T07:00:31Z"
       },
       "waitingOn": [
         "unknown"
@@ -2031,7 +2031,7 @@
         "title": "Revert \"IO-247989: stop lodash treating JSON numeric length as array-like (patch 2026.11.4.7)\"",
         "url": "https://github.com/celigo/resource-management/pull/7015",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:38:02Z"
+        "updatedAt": "2026-12-15T06:58:01Z"
       },
       "waitingOn": [
         "unknown"
@@ -2049,7 +2049,7 @@
         "title": "Revert \"IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish\"",
         "url": "https://github.com/celigo/resource-management/pull/7014",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:34:34Z"
+        "updatedAt": "2026-12-15T06:58:30Z"
       },
       "waitingOn": [
         "unknown"
