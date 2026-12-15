@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:19:06.399Z",
-  "generatedIst": "15/12/2026, 11:49:06 IST",
+  "generatedAt": "2026-12-15T06:21:03.142Z",
+  "generatedIst": "15/12/2026, 11:51:03 IST",
   "source": {
     "patchUpdated": "2026-12-15 11:25 IST",
     "channel": "#pr-reviews",
@@ -983,22 +983,27 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T06:04:47Z",
+        "updatedAt": "2026-12-15T06:20:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "vineetbro": "CHANGES_REQUESTED",
-          "celigo-atul": "COMMENTED"
+          "celigo-atul": "COMMENTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true
       },
       "story": "IO-249120",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-249120",
-      "status": "REVIEWING",
-      "awaiting": "stage4",
+      "status": "NEEDS_ATTENTION",
+      "awaiting": "author",
       "author": "Atul Goel",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED 6345638368 at 75cd2d0b",
+      "openComments": [
+        "F1 Blocker: object-shaped tool.overrides skips tile check (reply 4925141616 on 4924821556)",
+        "F2 Minor: mapped template ids refused in tool.overrides for tile managers",
+        "General: confirm target branch (main vs 2026.11.4.7-fb vs 2027.1.1-fb) + rollback note"
+      ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
       "isDraft": false,
       "hold": null
@@ -1432,12 +1437,13 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T06:04:47Z",
+        "updatedAt": "2026-12-15T06:20:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "vineetbro": "CHANGES_REQUESTED",
-          "celigo-atul": "COMMENTED"
+          "celigo-atul": "COMMENTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true
       },
@@ -1445,7 +1451,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEWING",
+      "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059"
     }
