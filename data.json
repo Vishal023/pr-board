@@ -1,21 +1,93 @@
 {
-  "generatedAt": "2026-12-15T09:05:44.747Z",
-  "generatedIst": "15/12/2026, 14:35:44 IST",
+  "generatedAt": "2026-12-15T09:09:28.332Z",
+  "generatedIst": "15/12/2026, 14:39:28 IST",
   "source": {
-    "patchUpdated": "2026-12-15 14:35 IST",
+    "patchUpdated": "2026-12-15 14:36 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
-    "outboundPosts": 5,
-    "outboundOpenPrs": 6,
+    "outboundPosts": 7,
+    "outboundOpenPrs": 8,
     "inbound": 20,
-    "authoredUnwatched": 13,
+    "authoredUnwatched": 11,
     "waitingOnMe": 10,
-    "waitingOnOthers": 14,
-    "drafts": 15
+    "waitingOnOthers": 16,
+    "drafts": 13
   },
   "outbound": [
+    {
+      "kind": "outbound",
+      "jira": "IO-248661",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
+      "threadTs": null,
+      "slackUrl": null,
+      "postedIst": null,
+      "reviewers": {},
+      "trackers": {},
+      "prs": [
+        {
+          "key": "celigo/resource-management#7057",
+          "owner": "celigo",
+          "repo": "resource-management",
+          "number": 7057,
+          "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
+          "url": "https://github.com/celigo/resource-management/pull/7057",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "Vishal023",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "updatedAt": "2026-12-15T08:34:52Z",
+          "mergeable": "MERGEABLE",
+          "humanReviews": {},
+          "live": true,
+          "jira": "IO-248661",
+          "branch": "IO-248661-EPIC-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
+          "fixRounds": 1,
+          "pendingNote": "2026-12-15 14:37 IST: fix r1 agent bc-989b9cc3 launched (run-e23284e7); merge base + set groupEndpointName=String(_id)"
+        }
+      ],
+      "openCount": 1,
+      "waitingReview": true
+    },
+    {
+      "kind": "outbound",
+      "jira": "IO-247989",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
+      "threadTs": null,
+      "slackUrl": null,
+      "postedIst": null,
+      "reviewers": {},
+      "trackers": {},
+      "prs": [
+        {
+          "key": "celigo/resource-management#7055",
+          "owner": "celigo",
+          "repo": "resource-management",
+          "number": 7055,
+          "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
+          "url": "https://github.com/celigo/resource-management/pull/7055",
+          "state": "OPEN",
+          "isDraft": false,
+          "author": "Vishal023",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "updatedAt": "2026-12-15T08:44:48Z",
+          "mergeable": "CONFLICTING",
+          "humanReviews": {},
+          "live": true,
+          "jira": "IO-247989",
+          "branch": "IO-247989-EPIC-fb",
+          "followUpOnly": false,
+          "notVishalAuthored": false,
+          "fixRounds": 0,
+          "pendingNote": "2026-12-15 14:39 IST: loop already live (dup 10843 killed); kept pid=12377; fix agent still running; head 75a276e0 CONFLICTING"
+        }
+      ],
+      "openCount": 1,
+      "waitingReview": true
+    },
     {
       "kind": "outbound",
       "jira": "IO-248194",
@@ -46,7 +118,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 14:35 IST. Vishal /patch PR-only watch. Author Vishal023 fork. CI green (Jenkins SUCCESS). Open unresolved CodeRabbit Minors x2 (OpenAPI additionalProperties/minLength; falsy integrationAccessLevel guard). cel"
+          "pendingNote": "2026-12-15 14:40 IST: daemonized tick loop pid=12825 ppid=1"
         }
       ],
       "openCount": 1,
@@ -857,7 +929,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:09:40Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -892,7 +964,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T17:05:45Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
           "vineetbro": "COMMENTED"
@@ -962,20 +1034,6 @@
       "url": "https://github.com/celigo/resource-management/pull/7058",
       "isDraft": false,
       "updatedAt": "2026-12-15T08:35:18Z"
-    },
-    {
-      "key": "celigo/resource-management#7057",
-      "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
-      "url": "https://github.com/celigo/resource-management/pull/7057",
-      "isDraft": false,
-      "updatedAt": "2026-12-15T08:34:52Z"
-    },
-    {
-      "key": "celigo/resource-management#7055",
-      "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
-      "url": "https://github.com/celigo/resource-management/pull/7055",
-      "isDraft": false,
-      "updatedAt": "2026-12-15T08:44:48Z"
     },
     {
       "key": "celigo/resource-management#7019",
@@ -1319,7 +1377,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T17:05:45Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "APPROVED",
           "vineetbro": "COMMENTED"
@@ -1369,6 +1427,72 @@
   ],
   "waitingOnOthers": [
     {
+      "jira": "IO-248661",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
+      "pr": {
+        "key": "celigo/resource-management#7057",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7057,
+        "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
+        "url": "https://github.com/celigo/resource-management/pull/7057",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T08:34:52Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true,
+        "jira": "IO-248661",
+        "branch": "IO-248661-EPIC-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 1,
+        "pendingNote": "2026-12-15 14:37 IST: fix r1 agent bc-989b9cc3 launched (run-e23284e7); merge base + set groupEndpointName=String(_id)"
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": "IO-247989",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
+      "pr": {
+        "key": "celigo/resource-management#7055",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7055,
+        "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
+        "url": "https://github.com/celigo/resource-management/pull/7055",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T08:44:48Z",
+        "mergeable": "CONFLICTING",
+        "humanReviews": {},
+        "live": true,
+        "jira": "IO-247989",
+        "branch": "IO-247989-EPIC-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 0,
+        "pendingNote": "2026-12-15 14:39 IST: loop already live (dup 10843 killed); kept pid=12377; fix agent still running; head 75a276e0 CONFLICTING"
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
       "jira": "IO-248194",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248194",
       "pr": {
@@ -1391,7 +1515,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-15 14:35 IST. Vishal /patch PR-only watch. Author Vishal023 fork. CI green (Jenkins SUCCESS). Open unresolved CodeRabbit Minors x2 (OpenAPI additionalProperties/minLength; falsy integrationAccessLevel guard). cel"
+        "pendingNote": "2026-12-15 14:40 IST: daemonized tick loop pid=12825 ppid=1"
       },
       "waitingOn": [
         "merge"
@@ -1795,7 +1919,7 @@
         "author": "sj-celigo",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:09:40Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -1900,42 +2024,6 @@
         "url": "https://github.com/celigo/resource-management/pull/7058",
         "isDraft": false,
         "updatedAt": "2026-12-15T08:35:18Z"
-      },
-      "waitingOn": [
-        "unknown"
-      ],
-      "mine": true,
-      "note": "not on a Patch watch",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#7057",
-        "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
-        "url": "https://github.com/celigo/resource-management/pull/7057",
-        "isDraft": false,
-        "updatedAt": "2026-12-15T08:34:52Z"
-      },
-      "waitingOn": [
-        "unknown"
-      ],
-      "mine": true,
-      "note": "not on a Patch watch",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#7055",
-        "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (EPIC-fb)",
-        "url": "https://github.com/celigo/resource-management/pull/7055",
-        "isDraft": false,
-        "updatedAt": "2026-12-15T08:44:48Z"
       },
       "waitingOn": [
         "unknown"
