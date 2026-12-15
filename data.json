@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T10:58:51.400Z",
-  "generatedIst": "15/12/2026, 16:28:51 IST",
+  "generatedAt": "2026-12-15T10:59:54.467Z",
+  "generatedIst": "15/12/2026, 16:29:54 IST",
   "source": {
-    "patchUpdated": "2026-12-15 16:23 IST",
+    "patchUpdated": "2026-12-15 16:29 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -50,7 +50,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:23 IST: Jenkins #14994 GREEN on 6e20841 (Vishal ping); update-branch → cdbeb95 (behind 0); Shankar APPROVED; Kanwer Major 4927871861 + Minor 4927871890 → fix r2 launched run-f6605c49 (reuse bc-989b9cc3)"
+          "pendingNote": "2026-12-15 16:29 IST: Vishal go-ahead option2+KanwerMajor; supersede fix r2 via r2b reply to bc-989b9cc3"
         }
       ],
       "openCount": 1,
@@ -1390,7 +1390,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:23 IST: Jenkins #14994 GREEN on 6e20841 (Vishal ping); update-branch → cdbeb95 (behind 0); Shankar APPROVED; Kanwer Major 4927871861 + Minor 4927871890 → fix r2 launched run-f6605c49 (reuse bc-989b9cc3)"
+        "pendingNote": "2026-12-15 16:29 IST: Vishal go-ahead option2+KanwerMajor; supersede fix r2 via r2b reply to bc-989b9cc3"
       },
       "waitingOn": [
         "merge"
