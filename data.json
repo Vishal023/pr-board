@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T05:17:02.780Z",
-  "generatedIst": "15/12/2026, 10:47:02 IST",
+  "generatedAt": "2026-12-15T05:18:17.654Z",
+  "generatedIst": "15/12/2026, 10:48:17 IST",
   "source": {
     "patchUpdated": "2026-12-15 10:46 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
     "inbound": 24,
-    "authoredUnwatched": 4,
+    "authoredUnwatched": 3,
     "waitingOnMe": 10,
     "waitingOnOthers": 15,
-    "drafts": 6
+    "drafts": 5
   },
   "outbound": [
     {
@@ -1041,13 +1041,6 @@
       "updatedAt": "2026-12-15T04:54:26Z"
     },
     {
-      "key": "celigo/resource-management#6991",
-      "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
-      "url": "https://github.com/celigo/resource-management/pull/6991",
-      "isDraft": false,
-      "updatedAt": "2026-12-15T04:55:35Z"
-    },
-    {
       "key": "celigo/resource-management#6434",
       "title": "IO-246482: surface 404 when the integration is deleted during register",
       "url": "https://github.com/celigo/resource-management/pull/6434",
@@ -1913,24 +1906,6 @@
         "url": "https://github.com/celigo/resource-management/pull/6993",
         "isDraft": false,
         "updatedAt": "2026-12-15T04:54:26Z"
-      },
-      "waitingOn": [
-        "unknown"
-      ],
-      "mine": true,
-      "note": "not on a Patch watch",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#6991",
-        "title": "IO-248661: Use safe endpoint id and JSON-encode display fields on APIM publish",
-        "url": "https://github.com/celigo/resource-management/pull/6991",
-        "isDraft": false,
-        "updatedAt": "2026-12-15T04:55:35Z"
       },
       "waitingOn": [
         "unknown"
