@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T11:28:43.300Z",
-  "generatedIst": "15/12/2026, 16:58:43 IST",
+  "generatedAt": "2026-12-15T11:40:05.671Z",
+  "generatedIst": "15/12/2026, 17:10:05 IST",
   "source": {
     "patchUpdated": "2026-12-15 16:50 IST",
     "channel": "#pr-reviews",
@@ -89,7 +89,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 3,
-          "pendingNote": "2026-12-15 16:39 IST: /patch tick — CI still SUCCESS on 2544b37 (#15000); already parent-notified; silence."
+          "pendingNote": "2026-12-15 17:08 IST: /patch tick — NEW: kanwersingh COMMENT review (11:12Z). 7 open threads: 6 minor/nit (dbUtil forEach, netsuite $E, ROUTES_BATCH_SIZE source shape, OpenAPI connectors maxItems, pick privileged keys, p"
         }
       ],
       "openCount": 1,
@@ -116,11 +116,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T11:04:58Z",
+          "updatedAt": "2026-12-15T11:39:32Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
-            "kanwersingh": "COMMENTED"
+            "kanwersingh": "APPROVED"
           },
           "live": true,
           "jira": "IO-248194",
@@ -128,7 +128,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:39 IST: Kanwer DM Resolved ask sent D09CVQZLL3S/p1797332994398289"
+          "pendingNote": "2026-12-15 17:09 IST: Kanwer APPROVED bb03eb1; asked (1) confirm security timing if #7018/#6763 close (2) doc 422→400 — added to PR desc; follow-up PUT /ashares + CR OpenAPI minors deferred"
         }
       ],
       "openCount": 1,
@@ -1431,7 +1431,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 3,
-        "pendingNote": "2026-12-15 16:39 IST: /patch tick — CI still SUCCESS on 2544b37 (#15000); already parent-notified; silence."
+        "pendingNote": "2026-12-15 17:08 IST: /patch tick — NEW: kanwersingh COMMENT review (11:12Z). 7 open threads: 6 minor/nit (dbUtil forEach, netsuite $E, ROUTES_BATCH_SIZE source shape, OpenAPI connectors maxItems, pick privileged keys, p"
       },
       "waitingOn": [
         "merge"
@@ -1455,11 +1455,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T11:04:58Z",
+        "updatedAt": "2026-12-15T11:39:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "kanwersingh": "COMMENTED"
+          "kanwersingh": "APPROVED"
         },
         "live": true,
         "jira": "IO-248194",
@@ -1467,7 +1467,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:39 IST: Kanwer DM Resolved ask sent D09CVQZLL3S/p1797332994398289"
+        "pendingNote": "2026-12-15 17:09 IST: Kanwer APPROVED bb03eb1; asked (1) confirm security timing if #7018/#6763 close (2) doc 422→400 — added to PR desc; follow-up PUT /ashares + CR OpenAPI minors deferred"
       },
       "waitingOn": [
         "merge"
