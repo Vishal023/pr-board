@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T03:34:52.461Z",
-  "generatedIst": "15/12/2026, 09:04:52 IST",
+  "generatedAt": "2026-12-15T03:56:04.283Z",
+  "generatedIst": "15/12/2026, 09:26:04 IST",
   "source": {
     "patchUpdated": "2026-12-14 16:43 IST",
     "channel": "#pr-reviews",
@@ -684,7 +684,7 @@
       "story": "IO-248661",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
       "status": "APPROVED",
-      "awaiting": "merge (needs write-access approver: Vishal023 is read-only on rm)",
+      "awaiting": "merge",
       "author": "cursor[bot] (CORE_BUG_RESOLVER; Jira Analysis 954348)",
       "vishalReview": "APPROVED 6329246202 at 7ffdf4ec (r1 CLEAN; 1 minor inline: description test gap)",
       "openComments": [
@@ -779,7 +779,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T03:31:59Z",
+        "updatedAt": "2026-12-15T03:39:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1470,7 +1470,7 @@
         "isDraft": false,
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T03:31:59Z",
+        "updatedAt": "2026-12-15T03:39:10Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
