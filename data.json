@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T09:51:48.232Z",
-  "generatedIst": "15/12/2026, 15:21:48 IST",
+  "generatedAt": "2026-12-15T09:53:43.280Z",
+  "generatedIst": "15/12/2026, 15:23:43 IST",
   "source": {
-    "patchUpdated": "2026-12-15 15:20 IST",
+    "patchUpdated": "2026-12-15 15:23 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -37,7 +37,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:27:26Z",
+          "updatedAt": "2026-12-15T09:53:09Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED"
@@ -48,7 +48,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-15 15:18 IST: tick — head 6802860 Jenkins #14974 building; behind base 2 (defer update until CI); bot ack/resolve comments marked handled"
+          "pendingNote": "2026-12-15 15:23 IST: Jenkins #14974 SUCCESS on 6802860; cleared wait on that SHA; update-branch clean (behind 2→0) → head 6e20841; awaiting CI on new head; no new actionable comments; PR-only watch (no tagged reviewers)"
         }
       ],
       "openCount": 1,
@@ -75,7 +75,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:48:31Z",
+          "updatedAt": "2026-12-15T09:52:02Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {},
           "live": true,
@@ -84,7 +84,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 14:56 IST: launched r2 merge-base agent run-c71d35f4 (reuse bc-52b02d79) for CONFLICTING vs IO-247985-EPIC-fb behind_by=24."
+          "pendingNote": "2026-12-15 15:22 IST: r2 finished — conflicts cleared. Head b626a623 (merge 5e49196 + invalid_template pin). MERGEABLE ahead 4 behind 0; CI pending on new head; REVIEW_REQUIRED; no human reviewers. Chat → waiting approva"
         }
       ],
       "openCount": 1,
@@ -1444,7 +1444,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:27:26Z",
+        "updatedAt": "2026-12-15T09:53:09Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED"
@@ -1455,7 +1455,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-15 15:18 IST: tick — head 6802860 Jenkins #14974 building; behind base 2 (defer update until CI); bot ack/resolve comments marked handled"
+        "pendingNote": "2026-12-15 15:23 IST: Jenkins #14974 SUCCESS on 6802860; cleared wait on that SHA; update-branch clean (behind 2→0) → head 6e20841; awaiting CI on new head; no new actionable comments; PR-only watch (no tagged reviewers)"
       },
       "waitingOn": [
         "merge"
@@ -1479,7 +1479,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:48:31Z",
+        "updatedAt": "2026-12-15T09:52:02Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true,
@@ -1488,7 +1488,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 14:56 IST: launched r2 merge-base agent run-c71d35f4 (reuse bc-52b02d79) for CONFLICTING vs IO-247985-EPIC-fb behind_by=24."
+        "pendingNote": "2026-12-15 15:22 IST: r2 finished — conflicts cleared. Head b626a623 (merge 5e49196 + invalid_template pin). MERGEABLE ahead 4 behind 0; CI pending on new head; REVIEW_REQUIRED; no human reviewers. Chat → waiting approva"
       },
       "waitingOn": [
         "merge"
