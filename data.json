@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:01:34.949Z",
-  "generatedIst": "15/12/2026, 15:31:34 IST",
+  "generatedAt": "2026-12-15T10:04:53.609Z",
+  "generatedIst": "15/12/2026, 15:34:53 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:23 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 7,
     "outboundOpenPrs": 8,
-    "inbound": 20,
+    "inbound": 19,
     "authoredUnwatched": 11,
-    "waitingOnMe": 11,
+    "waitingOnMe": 10,
     "waitingOnOthers": 15,
     "drafts": 13
   },
@@ -914,44 +914,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#6924",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6924,
-        "title": "IO-249120: Enforce connection, stack, and script access on template clone (MED-10)",
-        "url": "https://github.com/celigo/resource-management/pull/6924",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T09:53:58Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "vineetbro": "CHANGES_REQUESTED",
-          "celigo-atul": "COMMENTED",
-          "Vishal023": "COMMENTED",
-          "Sai-Srikar": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-249120",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249120",
-      "status": "NEEDS_ATTENTION",
-      "awaiting": "author",
-      "author": "Atul Goel",
-      "vishalReview": "COMMENTED 6346620594 at c8b5d941 (r2; F1/F2 fixed)",
-      "openComments": [
-        "N1 Minor: pin Connection hasNonArrayWildcardRefPath with nested AI tools object test",
-        "General: confirm hotfix branch (main vs 2026.11.4.7) + rollback + PR description point 2"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#6999",
         "owner": "celigo",
         "repo": "resource-management",
@@ -1364,39 +1326,6 @@
       "note": "Stage 4 running",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797246498987199"
-    },
-    {
-      "jira": "IO-249120",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249120",
-      "pr": {
-        "key": "celigo/resource-management#6924",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6924,
-        "title": "IO-249120: Enforce connection, stack, and script access on template clone (MED-10)",
-        "url": "https://github.com/celigo/resource-management/pull/6924",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T09:53:58Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "vineetbro": "CHANGES_REQUESTED",
-          "celigo-atul": "COMMENTED",
-          "Vishal023": "COMMENTED",
-          "Sai-Srikar": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "NEEDS_ATTENTION",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251045031059"
     },
     {
       "jira": "IO-247994",
