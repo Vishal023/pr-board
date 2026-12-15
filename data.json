@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T09:21:38.779Z",
-  "generatedIst": "15/12/2026, 14:51:38 IST",
+  "generatedAt": "2026-12-15T09:26:33.026Z",
+  "generatedIst": "15/12/2026, 14:56:33 IST",
   "source": {
-    "patchUpdated": "2026-12-15 14:50 IST",
+    "patchUpdated": "2026-12-15 14:55 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -37,16 +37,18 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T08:34:52Z",
+          "updatedAt": "2026-12-15T09:25:33Z",
           "mergeable": "MERGEABLE",
-          "humanReviews": {},
+          "humanReviews": {
+            "Vishal023": "COMMENTED"
+          },
           "live": true,
           "jira": "IO-248661",
           "branch": "IO-248661-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 1,
-          "pendingNote": "2026-12-15 14:37 IST: fix r1 agent bc-989b9cc3 launched (run-e23284e7); merge base + set groupEndpointName=String(_id)"
+          "pendingNote": "2026-12-15 14:55 IST: fix r1 done head 6802860 (merge f0905fc + String(_id) endpoint key); replies on CR×2 + pr-agent; awaiting Jenkins on new head"
         }
       ],
       "openCount": 1,
@@ -73,7 +75,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T09:18:51Z",
+          "updatedAt": "2026-12-15T09:25:59Z",
           "mergeable": "CONFLICTING",
           "humanReviews": {},
           "live": true,
@@ -650,7 +652,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1440,16 +1442,18 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T08:34:52Z",
+        "updatedAt": "2026-12-15T09:25:33Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true,
         "jira": "IO-248661",
         "branch": "IO-248661-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 1,
-        "pendingNote": "2026-12-15 14:37 IST: fix r1 agent bc-989b9cc3 launched (run-e23284e7); merge base + set groupEndpointName=String(_id)"
+        "pendingNote": "2026-12-15 14:55 IST: fix r1 done head 6802860 (merge f0905fc + String(_id) endpoint key); replies on CR×2 + pr-agent; awaiting Jenkins on new head"
       },
       "waitingOn": [
         "merge"
@@ -1473,7 +1477,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T09:18:51Z",
+        "updatedAt": "2026-12-15T09:25:59Z",
         "mergeable": "CONFLICTING",
         "humanReviews": {},
         "live": true,
@@ -1765,7 +1769,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
