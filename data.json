@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T07:21:19.165Z",
-  "generatedIst": "15/12/2026, 12:51:19 IST",
+  "generatedAt": "2026-12-15T07:24:48.732Z",
+  "generatedIst": "15/12/2026, 12:54:48 IST",
   "source": {
-    "patchUpdated": "2026-12-15 12:20 IST",
+    "patchUpdated": "2026-12-15 12:55 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:31:12Z",
+          "updatedAt": "2026-12-15T07:24:13Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "COMMENTED",
@@ -55,7 +55,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 11:55 IST: Atul CR fixed (Gravitee setup mocks, post-disable reconcile re-read, audit isolate, validate fail-closed). Head 55cedb8c5. Waiting Jenkins green before Slack Resolved. Hold Atul nudges. Merge-order "
+          "pendingNote": "2026-12-15 12:55 IST: Jenkins #14932 FAIL — fixed Transfer ObjectId fixture + ValidationError kind; pushed e35990b; awaiting CI"
         }
       ],
       "openCount": 1,
@@ -134,7 +134,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T07:14:13Z",
+          "updatedAt": "2026-12-15T07:21:44Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
@@ -305,7 +305,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:33:34Z",
+        "updatedAt": "2026-12-15T07:23:31Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -986,7 +986,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T07:17:54Z",
+        "updatedAt": "2026-12-15T07:24:38Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1018,14 +1018,14 @@
       "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
       "url": "https://github.com/celigo/resource-management/pull/7019",
       "isDraft": false,
-      "updatedAt": "2026-12-15T07:00:31Z"
+      "updatedAt": "2026-12-15T07:24:17Z"
     },
     {
       "key": "celigo/resource-management#7018",
       "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
       "url": "https://github.com/celigo/resource-management/pull/7018",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:52:38Z"
+      "updatedAt": "2026-12-15T07:24:19Z"
     },
     {
       "key": "celigo/resource-management#7017",
@@ -1092,7 +1092,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:31:12Z",
+        "updatedAt": "2026-12-15T07:24:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "COMMENTED",
@@ -1104,7 +1104,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-15 11:55 IST: Atul CR fixed (Gravitee setup mocks, post-disable reconcile re-read, audit isolate, validate fail-closed). Head 55cedb8c5. Waiting Jenkins green before Slack Resolved. Hold Atul nudges. Merge-order "
+        "pendingNote": "2026-12-15 12:55 IST: Jenkins #14932 FAIL — fixed Transfer ObjectId fixture + ValidationError kind; pushed e35990b; awaiting CI"
       },
       "waitingOn": [
         "Kanwer Singh"
@@ -1128,7 +1128,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:14:13Z",
+        "updatedAt": "2026-12-15T07:21:44Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1415,7 +1415,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T07:17:54Z",
+        "updatedAt": "2026-12-15T07:24:38Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1554,7 +1554,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:33:34Z",
+        "updatedAt": "2026-12-15T07:23:31Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1977,7 +1977,7 @@
         "title": "[NoAutoMerge] IO-247989: stop lodash treating JSON numeric length as array-like (main)",
         "url": "https://github.com/celigo/resource-management/pull/7019",
         "isDraft": false,
-        "updatedAt": "2026-12-15T07:00:31Z"
+        "updatedAt": "2026-12-15T07:24:17Z"
       },
       "waitingOn": [
         "unknown"
@@ -1995,7 +1995,7 @@
         "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share",
         "url": "https://github.com/celigo/resource-management/pull/7018",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:52:38Z"
+        "updatedAt": "2026-12-15T07:24:19Z"
       },
       "waitingOn": [
         "unknown"
