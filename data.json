@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:05:29.511Z",
-  "generatedIst": "15/12/2026, 12:35:29 IST",
+  "generatedAt": "2026-12-15T07:17:22.093Z",
+  "generatedIst": "15/12/2026, 12:47:22 IST",
   "source": {
     "patchUpdated": "2026-12-15 12:20 IST",
     "channel": "#pr-reviews",
@@ -134,7 +134,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T07:02:51Z",
+          "updatedAt": "2026-12-15T07:14:13Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
@@ -272,7 +272,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:04:36Z",
+        "updatedAt": "2026-12-15T07:08:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -986,7 +986,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T06:29:07Z",
+        "updatedAt": "2026-12-15T07:17:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1032,7 +1032,7 @@
       "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields",
       "url": "https://github.com/celigo/resource-management/pull/7017",
       "isDraft": false,
-      "updatedAt": "2026-12-15T06:47:36Z"
+      "updatedAt": "2026-12-15T07:14:16Z"
     },
     {
       "key": "celigo/resource-management#7015",
@@ -1128,7 +1128,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:02:51Z",
+        "updatedAt": "2026-12-15T07:14:13Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1415,7 +1415,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T06:29:07Z",
+        "updatedAt": "2026-12-15T07:17:07Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -1523,7 +1523,7 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:04:36Z",
+        "updatedAt": "2026-12-15T07:08:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
@@ -2013,7 +2013,7 @@
         "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields",
         "url": "https://github.com/celigo/resource-management/pull/7017",
         "isDraft": false,
-        "updatedAt": "2026-12-15T06:47:36Z"
+        "updatedAt": "2026-12-15T07:14:16Z"
       },
       "waitingOn": [
         "unknown"
