@@ -1,62 +1,21 @@
 {
-  "generatedAt": "2026-12-15T12:03:58.107Z",
-  "generatedIst": "15/12/2026, 17:33:58 IST",
+  "generatedAt": "2026-12-15T12:10:36.260Z",
+  "generatedIst": "15/12/2026, 17:40:36 IST",
   "source": {
     "patchUpdated": "2026-12-15 17:24 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
-    "outboundPosts": 6,
-    "outboundOpenPrs": 7,
+    "outboundPosts": 5,
+    "outboundOpenPrs": 6,
     "inbound": 17,
     "authoredUnwatched": 10,
     "waitingOnMe": 8,
-    "waitingOnOthers": 14,
+    "waitingOnOthers": 13,
     "drafts": 12
   },
   "outbound": [
-    {
-      "kind": "outbound",
-      "jira": "IO-248661",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
-      "threadTs": null,
-      "slackUrl": null,
-      "postedIst": null,
-      "reviewers": {},
-      "trackers": {},
-      "prs": [
-        {
-          "key": "celigo/resource-management#7057",
-          "owner": "celigo",
-          "repo": "resource-management",
-          "number": 7057,
-          "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
-          "url": "https://github.com/celigo/resource-management/pull/7057",
-          "state": "OPEN",
-          "isDraft": false,
-          "author": "Vishal023",
-          "reviewDecision": "APPROVED",
-          "updatedAt": "2026-12-15T12:01:27Z",
-          "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "Vishal023": "COMMENTED",
-            "shankar2023celigo": "APPROVED",
-            "kanwersingh": "COMMENTED",
-            "celigo-atul": "APPROVED"
-          },
-          "live": true,
-          "jira": "IO-248661",
-          "branch": "IO-248661-EPIC-fb",
-          "followUpOnly": false,
-          "notVishalAuthored": false,
-          "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:42 IST: option2+KanwerMajor landed head 80b3b97 (sanitize name_id POST/PUT; Kanwer Major assert + Minor rename from 834bf4f); conflict-marker cleanup 80b3b97; replied 4927871861/1890; PR body examples updat"
-        }
-      ],
-      "openCount": 1,
-      "waitingReview": false
-    },
     {
       "kind": "outbound",
       "jira": "IO-247989",
@@ -90,8 +49,8 @@
           "branch": "IO-247989-EPIC-fb",
           "followUpOnly": false,
           "notVishalAuthored": false,
-          "fixRounds": 3,
-          "pendingNote": "2026-12-15 17:08 IST: /patch tick — NEW: kanwersingh COMMENT review (11:12Z). 7 open threads: 6 minor/nit (dbUtil forEach, netsuite $E, ROUTES_BATCH_SIZE source shape, OpenAPI connectors maxItems, pick privileged keys, p"
+          "fixRounds": 4,
+          "pendingNote": "2026-12-15 17:39 IST: CRITICAL — Vishal: #7055 is NOT merged; never mark done without gh state==MERGED. Undo complete: PR stayed in pending; pidfile restored for loop 12377; r4 still running. Chat not done."
         }
       ],
       "openCount": 1,
@@ -314,7 +273,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1087,7 +1046,7 @@
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
         "updatedAt": "2026-12-15T06:16:41Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "celigo-atul": "CHANGES_REQUESTED",
@@ -1227,44 +1186,6 @@
   ],
   "waitingOnOthers": [
     {
-      "jira": "IO-248661",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248661",
-      "pr": {
-        "key": "celigo/resource-management#7057",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7057,
-        "title": "[NoAutoMerge] IO-248661: APIM publish — safe endpoint key and JSON-encoded display fields (EPIC-fb)",
-        "url": "https://github.com/celigo/resource-management/pull/7057",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-15T12:01:27Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "shankar2023celigo": "APPROVED",
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "APPROVED"
-        },
-        "live": true,
-        "jira": "IO-248661",
-        "branch": "IO-248661-EPIC-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:42 IST: option2+KanwerMajor landed head 80b3b97 (sanitize name_id POST/PUT; Kanwer Major assert + Minor rename from 834bf4f); conflict-marker cleanup 80b3b97; replied 4927871861/1890; PR body examples updat"
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-247989",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247989",
       "pr": {
@@ -1290,8 +1211,8 @@
         "branch": "IO-247989-EPIC-fb",
         "followUpOnly": false,
         "notVishalAuthored": false,
-        "fixRounds": 3,
-        "pendingNote": "2026-12-15 17:08 IST: /patch tick — NEW: kanwersingh COMMENT review (11:12Z). 7 open threads: 6 minor/nit (dbUtil forEach, netsuite $E, ROUTES_BATCH_SIZE source shape, OpenAPI connectors maxItems, pick privileged keys, p"
+        "fixRounds": 4,
+        "pendingNote": "2026-12-15 17:39 IST: CRITICAL — Vishal: #7055 is NOT merged; never mark done without gh state==MERGED. Undo complete: PR stayed in pending; pidfile restored for loop 12377; r4 still running. Chat not done."
       },
       "waitingOn": [
         "merge"
