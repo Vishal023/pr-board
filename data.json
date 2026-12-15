@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T08:51:40.206Z",
-  "generatedIst": "15/12/2026, 14:21:40 IST",
+  "generatedAt": "2026-12-15T09:02:21.335Z",
+  "generatedIst": "15/12/2026, 14:32:21 IST",
   "source": {
     "patchUpdated": "2026-12-15 14:20 IST",
     "channel": "#pr-reviews",
@@ -44,7 +44,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T08:04:31Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "celigo-atul": "COMMENTED",
             "Vishal023": "COMMENTED"
@@ -160,7 +160,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T08:17:07Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
             "Vishal023": "COMMENTED"
@@ -314,7 +314,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -616,7 +616,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -647,7 +647,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -711,7 +711,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -783,7 +783,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -965,7 +965,7 @@
       "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share (EPIC-fb)",
       "url": "https://github.com/celigo/resource-management/pull/7056",
       "isDraft": false,
-      "updatedAt": "2026-12-15T08:34:51Z"
+      "updatedAt": "2026-12-15T08:58:12Z"
     },
     {
       "key": "celigo/resource-management#7055",
@@ -1054,7 +1054,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T08:04:31Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "COMMENTED",
           "Vishal023": "COMMENTED"
@@ -1127,7 +1127,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T08:17:07Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Vishal023": "COMMENTED"
@@ -1257,7 +1257,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -1286,7 +1286,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1485,7 +1485,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -1697,7 +1697,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1759,7 +1759,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -1912,7 +1912,7 @@
         "title": "[NoAutoMerge] IO-248194: reject malformed integrationAccessLevel on invite, accept, support-share (EPIC-fb)",
         "url": "https://github.com/celigo/resource-management/pull/7056",
         "isDraft": false,
-        "updatedAt": "2026-12-15T08:34:51Z"
+        "updatedAt": "2026-12-15T08:58:12Z"
       },
       "waitingOn": [
         "unknown"
