@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T05:11:50.256Z",
-  "generatedIst": "15/12/2026, 10:41:50 IST",
+  "generatedAt": "2026-12-15T05:15:49.673Z",
+  "generatedIst": "15/12/2026, 10:45:49 IST",
   "source": {
-    "patchUpdated": "2026-12-14 16:43 IST",
+    "patchUpdated": "2026-12-15 10:45 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -56,7 +56,7 @@
           "followUpOnly": true,
           "notVishalAuthored": true,
           "fixRounds": 0,
-          "pendingNote": "2026-12-14 14:42 IST: Atul CHANGES_REQUESTED; bot round-cap needs-human; waiting Vishal"
+          "pendingNote": "2026-12-15 10:45 IST: Vishal resumed — clear hold; raising Vishal023 fork PR and fixing Atul comments locally (address-bot round cap)"
         }
       ],
       "openCount": 1,
@@ -235,7 +235,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T04:48:35Z",
+        "updatedAt": "2026-12-15T05:12:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1084,7 +1084,7 @@
         "isDraft": false,
         "author": "sj-celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-15T04:48:35Z",
+        "updatedAt": "2026-12-15T05:12:16Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1399,7 +1399,7 @@
         "followUpOnly": true,
         "notVishalAuthored": true,
         "fixRounds": 0,
-        "pendingNote": "2026-12-14 14:42 IST: Atul CHANGES_REQUESTED; bot round-cap needs-human; waiting Vishal"
+        "pendingNote": "2026-12-15 10:45 IST: Vishal resumed — clear hold; raising Vishal023 fork PR and fixing Atul comments locally (address-bot round cap)"
       },
       "waitingOn": [
         "Atul Goel"
