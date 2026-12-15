@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:59:54.467Z",
-  "generatedIst": "15/12/2026, 16:29:54 IST",
+  "generatedAt": "2026-12-15T11:03:44.973Z",
+  "generatedIst": "15/12/2026, 16:33:44 IST",
   "source": {
     "patchUpdated": "2026-12-15 16:29 IST",
     "channel": "#pr-reviews",
@@ -36,12 +36,12 @@
           "state": "OPEN",
           "isDraft": false,
           "author": "Vishal023",
-          "reviewDecision": "APPROVED",
-          "updatedAt": "2026-12-15T10:53:32Z",
+          "reviewDecision": "REVIEW_REQUIRED",
+          "updatedAt": "2026-12-15T11:02:54Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
-            "shankar2023celigo": "APPROVED",
+            "shankar2023celigo": "DISMISSED",
             "kanwersingh": "COMMENTED"
           },
           "live": true,
@@ -54,7 +54,7 @@
         }
       ],
       "openCount": 1,
-      "waitingReview": false
+      "waitingReview": true
     },
     {
       "kind": "outbound",
@@ -115,7 +115,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T10:45:31Z",
+          "updatedAt": "2026-12-15T11:02:22Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -127,7 +127,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 2,
-          "pendingNote": "2026-12-15 16:10 IST: r2 done bb03eb1; verified assignable wrapper+OpenAPI; replied Minor+2 Nits; Major reply still awaiting post-yes; Jenkins PENDING"
+          "pendingNote": "2026-12-15 16:33 IST: Slack Resolved blocked — Jenkins PENDING + no #7056 thread (draft ready)"
         }
       ],
       "openCount": 1,
@@ -896,7 +896,7 @@
         "isDraft": false,
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:52:25Z",
+        "updatedAt": "2026-12-15T11:02:04Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
@@ -973,11 +973,12 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "kanwersingh",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:52:55Z",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-15T11:01:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED"
         },
         "live": true
       },
@@ -1345,11 +1346,12 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "kanwersingh",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:52:55Z",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-15T11:01:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED"
         },
         "live": true
       },
@@ -1376,12 +1378,12 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Vishal023",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-15T10:53:32Z",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T11:02:54Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
-          "shankar2023celigo": "APPROVED",
+          "shankar2023celigo": "DISMISSED",
           "kanwersingh": "COMMENTED"
         },
         "live": true,
@@ -1449,7 +1451,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:45:31Z",
+        "updatedAt": "2026-12-15T11:02:22Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1461,7 +1463,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 2,
-        "pendingNote": "2026-12-15 16:10 IST: r2 done bb03eb1; verified assignable wrapper+OpenAPI; replied Minor+2 Nits; Major reply still awaiting post-yes; Jenkins PENDING"
+        "pendingNote": "2026-12-15 16:33 IST: Slack Resolved blocked — Jenkins PENDING + no #7056 thread (draft ready)"
       },
       "waitingOn": [
         "merge"
@@ -1864,7 +1866,7 @@
         "isDraft": false,
         "author": "saitejawork27",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:52:25Z",
+        "updatedAt": "2026-12-15T11:02:04Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
