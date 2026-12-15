@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:21:44.714Z",
-  "generatedIst": "15/12/2026, 15:51:44 IST",
+  "generatedAt": "2026-12-15T10:26:26.497Z",
+  "generatedIst": "15/12/2026, 15:56:26 IST",
   "source": {
     "patchUpdated": "2026-12-15 15:50 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 7,
     "outboundOpenPrs": 8,
-    "inbound": 19,
+    "inbound": 20,
     "authoredUnwatched": 10,
-    "waitingOnMe": 10,
+    "waitingOnMe": 11,
     "waitingOnOthers": 15,
     "drafts": 12
   },
@@ -75,7 +75,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T10:20:25Z",
+          "updatedAt": "2026-12-15T10:25:09Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {},
           "live": true,
@@ -983,6 +983,35 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "isDraft": false,
       "hold": "owner_paused"
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#7065",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7065,
+        "title": "[NoAutoMerge] IO-248650: bound ILM array diffs so one compare cannot block the event loop",
+        "url": "https://github.com/celigo/resource-management/pull/7065",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "kanwersingh",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T10:17:09Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": "IO-248650",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4",
+      "author": "Kanwer Singh / kanwersingh",
+      "vishalReview": "review running",
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -1379,6 +1408,33 @@
       "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
+    },
+    {
+      "jira": "IO-248650",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248650",
+      "pr": {
+        "key": "celigo/resource-management#7065",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7065,
+        "title": "[NoAutoMerge] IO-248650: bound ILM array diffs so one compare cannot block the event loop",
+        "url": "https://github.com/celigo/resource-management/pull/7065",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "kanwersingh",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-15T10:17:09Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEW_RUNNING",
+      "slackUrl": null,
+      "slackPermalink": null
     }
   ],
   "waitingOnOthers": [
@@ -1431,7 +1487,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T10:20:25Z",
+        "updatedAt": "2026-12-15T10:25:09Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true,
