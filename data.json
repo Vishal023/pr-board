@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:26:33.304Z",
-  "generatedIst": "15/12/2026, 12:56:33 IST",
+  "generatedAt": "2026-12-15T07:32:09.622Z",
+  "generatedIst": "15/12/2026, 13:02:09 IST",
   "source": {
     "patchUpdated": "2026-12-15 12:56 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 23,
+    "inbound": 22,
     "authoredUnwatched": 9,
     "waitingOnMe": 11,
-    "waitingOnOthers": 15,
+    "waitingOnOthers": 14,
     "drafts": 11
   },
   "outbound": [
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T07:24:38Z",
+          "updatedAt": "2026-12-15T07:30:06Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "COMMENTED",
@@ -256,39 +256,6 @@
         "PR description stale"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797256346343669",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6948",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6948,
-        "title": "IO-249118: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
-        "url": "https://github.com/celigo/resource-management/pull/6948",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:08:03Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "COMMENTED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-249118",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249118",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "Atul Goel / celigo-atul",
-      "vishalReview": "APPROVED 6345947529 at 93100b71 (r2 CLEAN; approve body posted)",
-      "openComments": [],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459",
       "isDraft": false,
       "hold": null
     },
@@ -1093,7 +1060,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:24:38Z",
+        "updatedAt": "2026-12-15T07:30:06Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "COMMENTED",
@@ -1509,37 +1476,6 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-249118",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249118",
-      "pr": {
-        "key": "celigo/resource-management#6948",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6948,
-        "title": "IO-249118: Block administrators from accepting or dismissing inbound account-ownership transfers (LOW-19)",
-        "url": "https://github.com/celigo/resource-management/pull/6948",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T07:08:03Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "kanwersingh": "COMMENTED",
-          "celigo-atul": "COMMENTED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797251041799459"
     },
     {
       "jira": "IO-249119",
