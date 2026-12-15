@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T06:21:03.142Z",
-  "generatedIst": "15/12/2026, 11:51:03 IST",
+  "generatedAt": "2026-12-15T06:22:40.224Z",
+  "generatedIst": "15/12/2026, 11:52:40 IST",
   "source": {
-    "patchUpdated": "2026-12-15 11:25 IST",
+    "patchUpdated": "2026-12-15 11:55 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,10 +43,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T06:07:08Z",
+          "updatedAt": "2026-12-15T06:22:01Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "celigo-atul": "CHANGES_REQUESTED"
+            "celigo-atul": "CHANGES_REQUESTED",
+            "Vishal023": "COMMENTED"
           },
           "live": true,
           "jira": "IO-246804",
@@ -54,7 +55,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-15 10:56 IST: Raised from Vishal023 fork; supersedes/continues #6420 after address-bot round cap. Atul comments fixed locally. Slack Resolved/re-ask ts 1797311962.318439 tagged Atul+Kanwer. No other human approve"
+          "pendingNote": "2026-12-15 11:55 IST: Atul CR round2 — Gravitee setup mocks + post-disable reconcile pushed; Slack 1797315705.213969; Jenkins was #14907 red"
         }
       ],
       "openCount": 1,
@@ -1054,10 +1055,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T06:07:08Z",
+        "updatedAt": "2026-12-15T06:22:01Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "celigo-atul": "CHANGES_REQUESTED"
+          "celigo-atul": "CHANGES_REQUESTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true,
         "jira": "IO-246804",
@@ -1065,7 +1067,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-15 10:56 IST: Raised from Vishal023 fork; supersedes/continues #6420 after address-bot round cap. Atul comments fixed locally. Slack Resolved/re-ask ts 1797311962.318439 tagged Atul+Kanwer. No other human approve"
+        "pendingNote": "2026-12-15 11:55 IST: Atul CR round2 — Gravitee setup mocks + post-disable reconcile pushed; Slack 1797315705.213969; Jenkins was #14907 red"
       },
       "waitingOn": [
         "Atul Goel",
