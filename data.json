@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T10:43:04.600Z",
-  "generatedIst": "16/12/2026, 16:13:04 IST",
+  "generatedAt": "2026-12-16T11:12:00.363Z",
+  "generatedIst": "16/12/2026, 16:42:00 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
     "inbound": 17,
-    "authoredUnwatched": 10,
+    "authoredUnwatched": 11,
     "waitingOnMe": 8,
     "waitingOnOthers": 12,
-    "drafts": 12
+    "drafts": 13
   },
   "outbound": [
     {
@@ -364,7 +364,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -780,10 +780,11 @@
         "isDraft": false,
         "author": "AbinMadathil07",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T07:16:36Z",
+        "updatedAt": "2026-12-16T11:11:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "AbinMadathil07": "COMMENTED"
+          "AbinMadathil07": "COMMENTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true
       },
@@ -800,6 +801,13 @@
     }
   ],
   "authoredUnwatched": [
+    {
+      "key": "celigo/resource-management#7285",
+      "title": "IO-248627: register diagnostics/memory only behind a flag, one run per pod",
+      "url": "https://github.com/celigo/resource-management/pull/7285",
+      "isDraft": false,
+      "updatedAt": "2026-12-16T11:03:16Z"
+    },
     {
       "key": "celigo/resource-management#7062",
       "title": "[SSP:BACK_SYNC][IO-2026.11.5] main → 2026.11.5-fb",
@@ -1116,10 +1124,11 @@
         "isDraft": false,
         "author": "AbinMadathil07",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T07:16:36Z",
+        "updatedAt": "2026-12-16T11:11:30Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "AbinMadathil07": "COMMENTED"
+          "AbinMadathil07": "COMMENTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true
       },
@@ -1529,7 +1538,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -1573,6 +1582,24 @@
       "note": "held as draft",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819"
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#7285",
+        "title": "IO-248627: register diagnostics/memory only behind a flag, one run per pod",
+        "url": "https://github.com/celigo/resource-management/pull/7285",
+        "isDraft": false,
+        "updatedAt": "2026-12-16T11:03:16Z"
+      },
+      "waitingOn": [
+        "unknown"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": null,
