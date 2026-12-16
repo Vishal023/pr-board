@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T11:12:00.363Z",
-  "generatedIst": "16/12/2026, 16:42:00 IST",
+  "generatedAt": "2026-12-16T11:15:52.620Z",
+  "generatedIst": "16/12/2026, 16:45:52 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 17,
     "authoredUnwatched": 11,
-    "waitingOnMe": 8,
-    "waitingOnOthers": 12,
+    "waitingOnMe": 7,
+    "waitingOnOthers": 13,
     "drafts": 13
   },
   "outbound": [
@@ -364,7 +364,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -790,11 +790,15 @@
       },
       "story": "IO-248903",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248903",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Abin Madathil",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "APPROVED 6369930738 at 0741efca (r1 CLEAN)",
+      "openComments": [
+        "Minor: logger Bearer Authentication Failed masking (package.json)",
+        "Minor: stale PR description + Jira #3 N/A note",
+        "Minor Q: patch current prod + rotate AGENT_EXTENSION_SYSTEM_TOKEN"
+      ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839",
       "isDraft": false,
       "hold": null
@@ -1109,36 +1113,6 @@
       "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
-    },
-    {
-      "jira": "IO-248903",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248903",
-      "pr": {
-        "key": "celigo/agent-management-service#259",
-        "owner": "celigo",
-        "repo": "agent-management-service",
-        "number": 259,
-        "title": "IO-248903: stop dumping axios request headers in tunnel error paths",
-        "url": "https://github.com/celigo/agent-management-service/pull/259",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T11:11:30Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839"
     }
   ],
   "waitingOnOthers": [
@@ -1520,6 +1494,36 @@
       "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-248903",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248903",
+      "pr": {
+        "key": "celigo/agent-management-service#259",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 259,
+        "title": "IO-248903: stop dumping axios request headers in tunnel error paths",
+        "url": "https://github.com/celigo/agent-management-service/pull/259",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "AbinMadathil07",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-16T11:11:30Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "AbinMadathil07": "COMMENTED",
+          "Vishal023": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839"
     }
   ],
   "drafts": [
@@ -1538,7 +1542,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
