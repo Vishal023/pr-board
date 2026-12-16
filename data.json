@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T11:31:13.216Z",
-  "generatedIst": "16/12/2026, 17:01:13 IST",
+  "generatedAt": "2026-12-16T14:42:51.366Z",
+  "generatedIst": "16/12/2026, 20:12:51 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
     "inbound": 17,
-    "authoredUnwatched": 11,
+    "authoredUnwatched": 10,
     "waitingOnMe": 7,
     "waitingOnOthers": 13,
-    "drafts": 13
+    "drafts": 12
   },
   "outbound": [
     {
@@ -233,7 +233,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -535,7 +535,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -566,7 +566,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -702,7 +702,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -740,7 +740,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -779,12 +779,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T11:31:08Z",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-16T13:12:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "git-bharti-celigo": "APPROVED"
         },
         "live": true
       },
@@ -805,13 +806,6 @@
     }
   ],
   "authoredUnwatched": [
-    {
-      "key": "celigo/resource-management#7285",
-      "title": "IO-248627: register diagnostics/memory only behind a flag, one run per pod",
-      "url": "https://github.com/celigo/resource-management/pull/7285",
-      "isDraft": false,
-      "updatedAt": "2026-12-16T11:28:22Z"
-    },
     {
       "key": "celigo/resource-management#7062",
       "title": "[SSP:BACK_SYNC][IO-2026.11.5] main → 2026.11.5-fb",
@@ -1040,7 +1034,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -1069,7 +1063,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1099,7 +1093,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1205,7 +1199,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -1479,7 +1473,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -1508,12 +1502,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T11:31:08Z",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-16T13:12:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "git-bharti-celigo": "APPROVED"
         },
         "live": true
       },
@@ -1586,24 +1581,6 @@
       "note": "held as draft",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819"
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#7285",
-        "title": "IO-248627: register diagnostics/memory only behind a flag, one run per pod",
-        "url": "https://github.com/celigo/resource-management/pull/7285",
-        "isDraft": false,
-        "updatedAt": "2026-12-16T11:28:22Z"
-      },
-      "waitingOn": [
-        "unknown"
-      ],
-      "mine": true,
-      "note": "not on a Patch watch",
-      "slackUrl": null,
-      "slackPermalink": null
     },
     {
       "jira": null,
