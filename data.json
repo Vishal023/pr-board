@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T09:45:02.205Z",
-  "generatedIst": "16/12/2026, 15:15:02 IST",
+  "generatedAt": "2026-12-16T10:15:13.243Z",
+  "generatedIst": "16/12/2026, 15:45:13 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 17,
+    "inbound": 16,
     "authoredUnwatched": 10,
-    "waitingOnMe": 8,
+    "waitingOnMe": 7,
     "waitingOnOthers": 12,
     "drafts": 12
   },
@@ -219,35 +219,6 @@
     }
   ],
   "inbound": [
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#6958",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6958,
-        "title": "IO-248773: strip sharedWithUser.authTypeSSO from GET /sshares responses",
-        "url": "https://github.com/celigo/resource-management/pull/6958",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:13:17Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "story": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
-      "status": "Stage 4 r1 running",
-      "awaiting": "stage4",
-      "author": "cursor[bot] / Core bug-fix agent",
-      "vishalReview": null,
-      "openComments": [],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
     {
       "kind": "inbound",
       "pr": {
@@ -769,7 +740,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -981,33 +952,6 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
-      "jira": "IO-247985",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247985",
-      "pr": {
-        "key": "celigo/resource-management#6958",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6958,
-        "title": "IO-248773: strip sharedWithUser.authTypeSSO from GET /sshares responses",
-        "url": "https://github.com/celigo/resource-management/pull/6958",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-14T13:13:17Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage 4 r1 running",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-240384 (Bug, no parent Story)",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-240384 (Bug, no parent Story)",
       "pr": {
@@ -1112,7 +1056,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
