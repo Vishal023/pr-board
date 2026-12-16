@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T05:28:49.069Z",
-  "generatedIst": "16/12/2026, 10:58:49 IST",
+  "generatedAt": "2026-12-16T05:58:41.616Z",
+  "generatedIst": "16/12/2026, 11:28:41 IST",
   "source": {
-    "patchUpdated": "2026-12-16 10:58 IST",
+    "patchUpdated": "2026-12-16 11:28 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -89,7 +89,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-10T08:32:42Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "APPROVED",
             "celigo-atul": "APPROVED",
@@ -199,7 +199,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -740,7 +740,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1056,7 +1056,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1088,7 +1088,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T08:32:42Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -1125,7 +1125,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
