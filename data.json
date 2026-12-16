@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T11:15:52.620Z",
-  "generatedIst": "16/12/2026, 16:45:52 IST",
+  "generatedAt": "2026-12-16T11:31:13.216Z",
+  "generatedIst": "16/12/2026, 17:01:13 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -780,7 +780,7 @@
         "isDraft": false,
         "author": "AbinMadathil07",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T11:11:30Z",
+        "updatedAt": "2026-12-16T11:31:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
@@ -810,7 +810,7 @@
       "title": "IO-248627: register diagnostics/memory only behind a flag, one run per pod",
       "url": "https://github.com/celigo/resource-management/pull/7285",
       "isDraft": false,
-      "updatedAt": "2026-12-16T11:03:16Z"
+      "updatedAt": "2026-12-16T11:28:22Z"
     },
     {
       "key": "celigo/resource-management#7062",
@@ -1509,7 +1509,7 @@
         "isDraft": false,
         "author": "AbinMadathil07",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-16T11:11:30Z",
+        "updatedAt": "2026-12-16T11:31:08Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
@@ -1595,7 +1595,7 @@
         "title": "IO-248627: register diagnostics/memory only behind a flag, one run per pod",
         "url": "https://github.com/celigo/resource-management/pull/7285",
         "isDraft": false,
-        "updatedAt": "2026-12-16T11:03:16Z"
+        "updatedAt": "2026-12-16T11:28:22Z"
       },
       "waitingOn": [
         "unknown"
