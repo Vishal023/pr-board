@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:58:04.188Z",
-  "generatedIst": "17/12/2026, 11:28:04 IST",
+  "generatedAt": "2026-12-17T05:59:59.600Z",
+  "generatedIst": "17/12/2026, 11:29:59 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -244,13 +244,13 @@
       "story": "IO-248014",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
       "status": "APPROVED",
-      "awaiting": "merge",
+      "awaiting": "owner_paused",
       "author": "Bharti Singh",
       "vishalReview": "APPROVED 6385881953 at 3d81d055 (r1 CLEAN)",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused"
     },
     {
       "kind": "inbound",
@@ -277,13 +277,13 @@
       "story": "IO-247435",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247435",
       "status": "APPROVED",
-      "awaiting": "merge",
+      "awaiting": "owner_paused",
       "author": "Bharti Singh",
       "vishalReview": "APPROVED 6385882166 at b0a75cc3 (r1 CLEAN)",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused"
     },
     {
       "kind": "inbound",
@@ -1341,10 +1341,10 @@
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "approved earlier, waiting on author",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
     },
@@ -1372,10 +1372,10 @@
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "approved earlier, waiting on author",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
     },
