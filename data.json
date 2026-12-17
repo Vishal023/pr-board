@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:45:11.580Z",
-  "generatedIst": "17/12/2026, 16:15:11 IST",
+  "generatedAt": "2026-12-17T10:51:28.873Z",
+  "generatedIst": "17/12/2026, 16:21:28 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -233,25 +233,26 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Muralidhar-Celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:44:04Z",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-17T10:50:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "vineetbro": "CHANGES_REQUESTED"
         },
         "live": true
       },
       "story": "IO-247998",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247998",
       "status": "APPROVED",
-      "awaiting": "merge",
+      "awaiting": "owner_paused",
       "author": "Muralidhar Reddy Kanikireddy",
       "vishalReview": "APPROVED 6389596451 at 3fec3d9d (owner override: simple-model verify after author fix)",
       "openComments": [],
       "slackUrl": null,
       "isDraft": false,
-      "hold": null
+      "hold": "owner_paused"
     },
     {
       "kind": "inbound",
@@ -1351,20 +1352,21 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Muralidhar-Celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:44:04Z",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-17T10:50:59Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "vineetbro": "CHANGES_REQUESTED"
         },
         "live": true
       },
       "waitingOn": [
-        "merge"
+        "author"
       ],
       "mine": false,
-      "note": null,
+      "note": "approved earlier, waiting on author",
       "slackUrl": null,
       "slackPermalink": null
     },
