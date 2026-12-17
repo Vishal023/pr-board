@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:42:16.907Z",
-  "generatedIst": "17/12/2026, 16:12:16 IST",
+  "generatedAt": "2026-12-17T10:45:11.580Z",
+  "generatedIst": "17/12/2026, 16:15:11 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 20,
     "authoredUnwatched": 10,
-    "waitingOnMe": 9,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 8,
+    "waitingOnOthers": 15,
     "drafts": 12
   },
   "outbound": [
@@ -234,27 +234,21 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:38:00Z",
+        "updatedAt": "2026-12-17T10:44:04Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
-          "Vishal023": "COMMENTED"
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
       "story": "IO-247998",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247998",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4_r2",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Muralidhar Reddy Kanikireddy",
-      "vishalReview": "COMMENTED 6389251548 at 5aa08f63 (r1 NEEDS_ATTENTION)",
-      "openComments": [
-        "M1 Api single-object builder.routers skips body check (Major)",
-        "m1 PATCH object path 500 (Minor)",
-        "m2 Connector iClient attachable question (Minor)",
-        "n1 AsyncHelper/IClient missing from PATCH path test (Nit)",
-        "n2 PR description second commit + rollback (Nit)"
-      ],
+      "vishalReview": "APPROVED 6389596451 at 3fec3d9d (owner override: simple-model verify after author fix)",
+      "openComments": [],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -1120,36 +1114,6 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
-      "jira": "IO-247998",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247998",
-      "pr": {
-        "key": "celigo/resource-management#7386",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7386,
-        "title": "IO-247998: Check script, stack and iClient references on tile writes [NoAutoMerge]",
-        "url": "https://github.com/celigo/resource-management/pull/7386",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Muralidhar-Celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:38:00Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Muralidhar-Celigo": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-240384 (Bug, no parent Story)",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-240384 (Bug, no parent Story)",
       "pr": {
@@ -1370,6 +1334,36 @@
         "merge"
       ],
       "mine": true,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": "IO-247998",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247998",
+      "pr": {
+        "key": "celigo/resource-management#7386",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7386,
+        "title": "IO-247998: Check script, stack and iClient references on tile writes [NoAutoMerge]",
+        "url": "https://github.com/celigo/resource-management/pull/7386",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Muralidhar-Celigo",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-17T10:44:04Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Muralidhar-Celigo": "COMMENTED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
