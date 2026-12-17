@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:43:40.322Z",
-  "generatedIst": "17/12/2026, 13:13:40 IST",
+  "generatedAt": "2026-12-17T07:47:04.597Z",
+  "generatedIst": "17/12/2026, 13:17:04 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -164,7 +164,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-17 12:41 IST: Patch pickup for ticket-only PR on 2026.11.4.9-core-temp-fb (supersedes closed #6996). Self-review OK vs IO-246804. Product grounding: user_concepts disable lifecycle + my_account environments-as-ac"
+          "pendingNote": "2026-12-17 13:16 IST: head moved to ae60ff465 (assert delete-failure id after spy, not inside); Jenkins #15356 was SUCCESS on ff6380449; new PRE-COMMIT #15364 PENDING. Slack/reviewers still ON HOLD until Vishal follow-up"
         }
       ],
       "openCount": 1,
@@ -1220,7 +1220,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-17 12:41 IST: Patch pickup for ticket-only PR on 2026.11.4.9-core-temp-fb (supersedes closed #6996). Self-review OK vs IO-246804. Product grounding: user_concepts disable lifecycle + my_account environments-as-ac"
+        "pendingNote": "2026-12-17 13:16 IST: head moved to ae60ff465 (assert delete-failure id after spy, not inside); Jenkins #15356 was SUCCESS on ff6380449; new PRE-COMMIT #15364 PENDING. Slack/reviewers still ON HOLD until Vishal follow-up"
       },
       "waitingOn": [
         "merge"
