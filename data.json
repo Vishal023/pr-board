@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:56:19.029Z",
-  "generatedIst": "17/12/2026, 11:26:19 IST",
+  "generatedAt": "2026-12-17T05:58:04.188Z",
+  "generatedIst": "17/12/2026, 11:28:04 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 20,
     "authoredUnwatched": 10,
-    "waitingOnMe": 10,
-    "waitingOnOthers": 13,
+    "waitingOnMe": 8,
+    "waitingOnOthers": 15,
     "drafts": 12
   },
   "outbound": [
@@ -243,10 +243,10 @@
       },
       "story": "IO-248014",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Bharti Singh",
-      "vishalReview": "review running (shared Stage4 with #266)",
+      "vishalReview": "APPROVED 6385881953 at 3d81d055 (r1 CLEAN)",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
       "isDraft": false,
@@ -276,10 +276,10 @@
       },
       "story": "IO-247435",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247435",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Bharti Singh",
-      "vishalReview": "review running (shared Stage4 with #256)",
+      "vishalReview": "APPROVED 6385882166 at b0a75cc3 (r1 CLEAN)",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
       "isDraft": false,
@@ -1092,68 +1092,6 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
-      "jira": "IO-248014",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
-      "pr": {
-        "key": "celigo/agent-management-service#256",
-        "owner": "celigo",
-        "repo": "agent-management-service",
-        "number": 256,
-        "title": "IO-248014: reject malformed agent log batches before batching",
-        "url": "https://github.com/celigo/agent-management-service/pull/256",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "git-bharti-celigo",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T05:55:04Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "sai-teja-celigo": "APPROVED",
-          "aryanj01": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
-    },
-    {
-      "jira": "IO-247435",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247435",
-      "pr": {
-        "key": "celigo/agent-management-service#266",
-        "owner": "celigo",
-        "repo": "agent-management-service",
-        "number": 266,
-        "title": "IO-247435: Stop leaking agent-extension system token in tunnel errors",
-        "url": "https://github.com/celigo/agent-management-service/pull/266",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "git-bharti-celigo",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T05:55:05Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "sai-teja-celigo": "APPROVED",
-          "aryanj01": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
-    },
-    {
       "jira": null,
       "jiraUrl": null,
       "pr": {
@@ -1378,6 +1316,68 @@
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
+    },
+    {
+      "jira": "IO-248014",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
+      "pr": {
+        "key": "celigo/agent-management-service#256",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 256,
+        "title": "IO-248014: reject malformed agent log batches before batching",
+        "url": "https://github.com/celigo/agent-management-service/pull/256",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "git-bharti-celigo",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T05:55:04Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "sai-teja-celigo": "APPROVED",
+          "aryanj01": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
+    },
+    {
+      "jira": "IO-247435",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247435",
+      "pr": {
+        "key": "celigo/agent-management-service#266",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 266,
+        "title": "IO-247435: Stop leaking agent-extension system token in tunnel errors",
+        "url": "https://github.com/celigo/agent-management-service/pull/266",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "git-bharti-celigo",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T05:55:05Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "sai-teja-celigo": "APPROVED",
+          "aryanj01": "APPROVED",
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
+      "note": null,
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
     },
     {
       "jira": "IO-246763",
