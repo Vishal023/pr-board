@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:12:29.137Z",
-  "generatedIst": "17/12/2026, 12:42:29 IST",
+  "generatedAt": "2026-12-17T07:13:16.543Z",
+  "generatedIst": "17/12/2026, 12:43:16 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 19,
     "authoredUnwatched": 10,
-    "waitingOnMe": 8,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 7,
+    "waitingOnOthers": 15,
     "drafts": 12
   },
   "outbound": [
@@ -225,18 +225,24 @@
         "isDraft": false,
         "author": "vineetbro",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T07:09:54Z",
+        "updatedAt": "2026-12-17T07:12:22Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
         "live": true
       },
       "story": "IO-248810",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-248810",
-      "status": "review_running",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Vineet Panwar",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "APPROVED",
+      "openComments": [
+        "refresh path result.template on 403 (minor)",
+        "403 tests assert full error entry (nit)",
+        "free-template latch vs #7293 before forward-port (question)"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -1004,33 +1010,6 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
-      "jira": "IO-248810",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248810",
-      "pr": {
-        "key": "celigo/resource-management#7383",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7383,
-        "title": "IO-248810: check connector licence on a warm template cache hit",
-        "url": "https://github.com/celigo/resource-management/pull/7383",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "vineetbro",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T07:09:54Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "review_running",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-240384 (Bug, no parent Story)",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-240384 (Bug, no parent Story)",
       "pr": {
@@ -1284,6 +1263,35 @@
         "merge"
       ],
       "mine": true,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": "IO-248810",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248810",
+      "pr": {
+        "key": "celigo/resource-management#7383",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7383,
+        "title": "IO-248810: check connector licence on a warm template cache hit",
+        "url": "https://github.com/celigo/resource-management/pull/7383",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "vineetbro",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-17T07:12:22Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
