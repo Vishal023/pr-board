@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T04:59:12.123Z",
-  "generatedIst": "17/12/2026, 10:29:12 IST",
+  "generatedAt": "2026-12-17T05:34:46.426Z",
+  "generatedIst": "17/12/2026, 11:04:46 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 18,
+    "inbound": 20,
     "authoredUnwatched": 10,
-    "waitingOnMe": 8,
+    "waitingOnMe": 10,
     "waitingOnOthers": 13,
     "drafts": 12
   },
@@ -222,6 +222,70 @@
     {
       "kind": "inbound",
       "pr": {
+        "key": "celigo/agent-management-service#256",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 256,
+        "title": "IO-248014: reject malformed agent log batches before batching",
+        "url": "https://github.com/celigo/agent-management-service/pull/256",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "git-bharti-celigo",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T05:14:28Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "sai-teja-celigo": "APPROVED",
+          "aryanj01": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-248014",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4",
+      "author": "Bharti Singh",
+      "vishalReview": "review running (shared Stage4 with #266)",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/agent-management-service#266",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 266,
+        "title": "IO-247435: Stop leaking agent-extension system token in tunnel errors",
+        "url": "https://github.com/celigo/agent-management-service/pull/266",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "git-bharti-celigo",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T05:26:36Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "sai-teja-celigo": "APPROVED",
+          "aryanj01": "APPROVED"
+        },
+        "live": true
+      },
+      "story": "IO-247435",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247435",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4",
+      "author": "Bharti Singh",
+      "vishalReview": "review running (shared Stage4 with #256)",
+      "openComments": [],
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
+      "isDraft": false,
+      "hold": null
+    },
+    {
+      "kind": "inbound",
+      "pr": {
         "key": "celigo/resource-management#7311",
         "owner": "celigo",
         "repo": "resource-management",
@@ -232,10 +296,11 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T04:58:13Z",
+        "updatedAt": "2026-12-17T05:33:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
@@ -1025,6 +1090,66 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
+      "jira": "IO-248014",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248014",
+      "pr": {
+        "key": "celigo/agent-management-service#256",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 256,
+        "title": "IO-248014: reject malformed agent log batches before batching",
+        "url": "https://github.com/celigo/agent-management-service/pull/256",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "git-bharti-celigo",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T05:14:28Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "sai-teja-celigo": "APPROVED",
+          "aryanj01": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEW_RUNNING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
+    },
+    {
+      "jira": "IO-247435",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-247435",
+      "pr": {
+        "key": "celigo/agent-management-service#266",
+        "owner": "celigo",
+        "repo": "agent-management-service",
+        "number": 266,
+        "title": "IO-247435: Stop leaking agent-extension system token in tunnel errors",
+        "url": "https://github.com/celigo/agent-management-service/pull/266",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "git-bharti-celigo",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T05:26:36Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "sai-teja-celigo": "APPROVED",
+          "aryanj01": "APPROVED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEW_RUNNING",
+      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489",
+      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797485343447489"
+    },
+    {
       "jira": null,
       "jiraUrl": null,
       "pr": {
@@ -1038,10 +1163,11 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T04:58:13Z",
+        "updatedAt": "2026-12-17T05:33:41Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "celigo-atul": "COMMENTED"
         },
         "live": true
       },
