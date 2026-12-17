@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T08:41:17.380Z",
-  "generatedIst": "17/12/2026, 14:11:17 IST",
+  "generatedAt": "2026-12-17T08:50:44.321Z",
+  "generatedIst": "17/12/2026, 14:20:44 IST",
   "source": {
-    "patchUpdated": "2026-12-17 14:10 IST",
+    "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 5,
     "inbound": 19,
     "authoredUnwatched": 10,
-    "waitingOnMe": 8,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 7,
+    "waitingOnOthers": 15,
     "drafts": 12
   },
   "outbound": [
@@ -42,12 +42,13 @@
           "state": "OPEN",
           "isDraft": false,
           "author": "Vishal023",
-          "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-17T08:38:02Z",
+          "reviewDecision": "APPROVED",
+          "updatedAt": "2026-12-17T08:41:29Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
-            "Muralidhar-Celigo": "APPROVED"
+            "Muralidhar-Celigo": "APPROVED",
+            "vineetbro": "APPROVED"
           },
           "live": true,
           "jira": "IO-246804",
@@ -55,11 +56,11 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-17 14:10 IST: 30m tick — Jenkins SUCCESS on ae60ff465; Murali APPROVED (tracker IO-250169 Done); Vineet DM sent ts 1797496816.008609 (D07TSM5FT51). Waiting Vineet. No #pr-reviews post."
+          "pendingNote": "2026-12-17 14:20 IST: both APPROVED (Muralidhar-Celigo + vineetbro); mergeState CLEAN; trackers IO-250169 + IO-250171 Done; watching merge (do not merge)."
         }
       ],
       "openCount": 1,
-      "waitingReview": true
+      "waitingReview": false
     },
     {
       "kind": "outbound",
@@ -160,7 +161,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T08:17:07Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
             "Vishal023": "COMMENTED"
@@ -268,7 +269,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -570,7 +571,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -601,7 +602,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -665,7 +666,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -737,7 +738,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -967,42 +968,6 @@
   ],
   "waitingOnMe": [
     {
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "pr": {
-        "key": "celigo/resource-management#7385",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7385,
-        "title": "IO-246804: return 422 when env copy writes fail on prod admin downgrade or disable",
-        "url": "https://github.com/celigo/resource-management/pull/7385",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T08:38:02Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "Muralidhar-Celigo": "APPROVED"
-        },
-        "live": true,
-        "jira": "IO-246804",
-        "branch": "IO-246804-2026.11.4.9-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-17 14:10 IST: 30m tick — Jenkins SUCCESS on ae60ff465; Murali APPROVED (tracker IO-250169 Done); Vineet DM sent ts 1797496816.008609 (D07TSM5FT51). Waiting Vineet. No #pr-reviews post."
-      },
-      "waitingOn": [
-        "Vineet Panwar"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-246835",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246835",
       "pr": {
@@ -1054,7 +1019,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T08:17:07Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Vishal023": "COMMENTED"
@@ -1122,7 +1087,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -1151,7 +1116,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1227,6 +1192,43 @@
     }
   ],
   "waitingOnOthers": [
+    {
+      "jira": "IO-246804",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
+      "pr": {
+        "key": "celigo/resource-management#7385",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7385,
+        "title": "IO-246804: return 422 when env copy writes fail on prod admin downgrade or disable",
+        "url": "https://github.com/celigo/resource-management/pull/7385",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "Vishal023",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-17T08:41:29Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED",
+          "Muralidhar-Celigo": "APPROVED",
+          "vineetbro": "APPROVED"
+        },
+        "live": true,
+        "jira": "IO-246804",
+        "branch": "IO-246804-2026.11.4.9-fb",
+        "followUpOnly": false,
+        "notVishalAuthored": false,
+        "fixRounds": 0,
+        "pendingNote": "2026-12-17 14:20 IST: both APPROVED (Muralidhar-Celigo + vineetbro); mergeState CLEAN; trackers IO-250169 + IO-250171 Done; watching merge (do not merge)."
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": true,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
     {
       "jira": "IO-247149",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247149",
@@ -1345,7 +1347,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -1557,7 +1559,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1619,7 +1621,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
