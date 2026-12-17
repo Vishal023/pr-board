@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T08:13:56.874Z",
-  "generatedIst": "17/12/2026, 13:43:56 IST",
+  "generatedAt": "2026-12-17T08:41:17.380Z",
+  "generatedIst": "17/12/2026, 14:11:17 IST",
   "source": {
-    "patchUpdated": "2026-12-17 13:39 IST",
+    "patchUpdated": "2026-12-17 14:10 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
@@ -43,10 +43,11 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-17T07:42:29Z",
+          "updatedAt": "2026-12-17T08:38:02Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
-            "Vishal023": "COMMENTED"
+            "Vishal023": "COMMENTED",
+            "Muralidhar-Celigo": "APPROVED"
           },
           "live": true,
           "jira": "IO-246804",
@@ -54,7 +55,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-17 13:43 IST: Vishal asked DM pings to Murali+Vineet (not #pr-reviews). Slack MCP unavailable to Patch worker (mcp_auth rejected for subagent; namespace not in session). Drafts returned to Vishal."
+          "pendingNote": "2026-12-17 14:10 IST: 30m tick — Jenkins SUCCESS on ae60ff465; Murali APPROVED (tracker IO-250169 Done); Vineet DM sent ts 1797496816.008609 (D07TSM5FT51). Waiting Vineet. No #pr-reviews post."
         }
       ],
       "openCount": 1,
@@ -159,7 +160,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T08:17:07Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
             "Vishal023": "COMMENTED"
@@ -267,7 +268,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -569,7 +570,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -600,7 +601,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -664,7 +665,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -736,7 +737,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -979,10 +980,11 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T07:42:29Z",
+        "updatedAt": "2026-12-17T08:38:02Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "Muralidhar-Celigo": "APPROVED"
         },
         "live": true,
         "jira": "IO-246804",
@@ -990,10 +992,9 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-17 13:43 IST: Vishal asked DM pings to Murali+Vineet (not #pr-reviews). Slack MCP unavailable to Patch worker (mcp_auth rejected for subagent; namespace not in session). Drafts returned to Vishal."
+        "pendingNote": "2026-12-17 14:10 IST: 30m tick — Jenkins SUCCESS on ae60ff465; Murali APPROVED (tracker IO-250169 Done); Vineet DM sent ts 1797496816.008609 (D07TSM5FT51). Waiting Vineet. No #pr-reviews post."
       },
       "waitingOn": [
-        "Muralidhar Reddy Kanikireddy",
         "Vineet Panwar"
       ],
       "mine": true,
@@ -1053,7 +1054,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T08:17:07Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Vishal023": "COMMENTED"
@@ -1121,7 +1122,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -1150,7 +1151,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1344,7 +1345,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -1556,7 +1557,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1618,7 +1619,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
