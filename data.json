@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:15:45.674Z",
-  "generatedIst": "17/12/2026, 15:45:45 IST",
+  "generatedAt": "2026-12-17T10:21:24.272Z",
+  "generatedIst": "17/12/2026, 15:51:24 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-17T09:55:21Z",
+          "updatedAt": "2026-12-17T10:17:01Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -234,20 +234,27 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T09:14:38Z",
+        "updatedAt": "2026-12-17T10:20:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Muralidhar-Celigo": "COMMENTED"
+          "Muralidhar-Celigo": "COMMENTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true
       },
       "story": "IO-247998",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247998",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "COMMENTED",
+      "awaiting": "author",
       "author": "Muralidhar Reddy Kanikireddy",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED 6389251548 at 5aa08f63 (r1 NEEDS_ATTENTION)",
+      "openComments": [
+        "M1 Api single-object builder.routers skips body check (Major)",
+        "m1 PATCH object path 500 (Minor)",
+        "m2 Connector iClient attachable question (Minor)",
+        "n1 AsyncHelper/IClient missing from PATCH path test (Nit)",
+        "n2 PR description second commit + rollback (Nit)"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -530,7 +537,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1014,7 +1021,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T09:55:21Z",
+        "updatedAt": "2026-12-17T10:17:01Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1126,10 +1133,11 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T09:14:38Z",
+        "updatedAt": "2026-12-17T10:20:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Muralidhar-Celigo": "COMMENTED"
+          "Muralidhar-Celigo": "COMMENTED",
+          "Vishal023": "COMMENTED"
         },
         "live": true
       },
@@ -1137,7 +1145,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "REVIEW_RUNNING",
+      "note": "COMMENTED",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1562,7 +1570,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
