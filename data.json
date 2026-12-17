@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T09:56:39.586Z",
-  "generatedIst": "17/12/2026, 15:26:39 IST",
+  "generatedAt": "2026-12-17T10:15:45.674Z",
+  "generatedIst": "17/12/2026, 15:45:45 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -265,10 +265,11 @@
         "isDraft": false,
         "author": "vineetbro",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T07:12:22Z",
+        "updatedAt": "2026-12-17T10:01:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "Muralidhar-Celigo": "APPROVED"
         },
         "live": true
       },
@@ -770,7 +771,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -847,13 +848,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "AbinMadathil07",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T09:53:07Z",
-        "mergeable": "CONFLICTING",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-17T10:13:11Z",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
           "Vishal023": "COMMENTED",
-          "git-bharti-celigo": "APPROVED"
+          "git-bharti-celigo": "DISMISSED"
         },
         "live": true
       },
@@ -1379,10 +1380,11 @@
         "isDraft": false,
         "author": "vineetbro",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T07:12:22Z",
+        "updatedAt": "2026-12-17T10:01:32Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "Muralidhar-Celigo": "APPROVED"
         },
         "live": true
       },
@@ -1683,7 +1685,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -1712,13 +1714,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "AbinMadathil07",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T09:53:07Z",
-        "mergeable": "CONFLICTING",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-17T10:13:11Z",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "AbinMadathil07": "COMMENTED",
           "Vishal023": "COMMENTED",
-          "git-bharti-celigo": "APPROVED"
+          "git-bharti-celigo": "DISMISSED"
         },
         "live": true
       },
