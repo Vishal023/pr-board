@@ -1,66 +1,21 @@
 {
-  "generatedAt": "2026-12-17T06:41:34.426Z",
-  "generatedIst": "17/12/2026, 12:11:34 IST",
+  "generatedAt": "2026-12-17T06:51:12.594Z",
+  "generatedIst": "17/12/2026, 12:21:12 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
-    "outboundPosts": 4,
-    "outboundOpenPrs": 5,
-    "inbound": 19,
-    "authoredUnwatched": 10,
-    "waitingOnMe": 8,
-    "waitingOnOthers": 14,
-    "drafts": 12
+    "outboundPosts": 3,
+    "outboundOpenPrs": 4,
+    "inbound": 18,
+    "authoredUnwatched": 11,
+    "waitingOnMe": 7,
+    "waitingOnOthers": 13,
+    "drafts": 13
   },
   "outbound": [
-    {
-      "kind": "outbound",
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "threadTs": "1796800268.139209",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209",
-      "postedIst": "2026-12-09 12:41",
-      "reviewers": {
-        "U0A66AGMJS0": "Atul Goel",
-        "U093DGB4L9M": "Kanwer Singh"
-      },
-      "trackers": {
-        "U0A66AGMJS0": "IO-248488",
-        "U093DGB4L9M": "IO-248489"
-      },
-      "prs": [
-        {
-          "key": "celigo/resource-management#6996",
-          "owner": "celigo",
-          "repo": "resource-management",
-          "number": 6996,
-          "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-          "url": "https://github.com/celigo/resource-management/pull/6996",
-          "state": "OPEN",
-          "isDraft": false,
-          "author": "Vishal023",
-          "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-15T08:04:31Z",
-          "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "celigo-atul": "COMMENTED",
-            "Vishal023": "COMMENTED"
-          },
-          "live": true,
-          "jira": "IO-246804",
-          "branch": "IO-246804-fb",
-          "followUpOnly": false,
-          "notVishalAuthored": false,
-          "fixRounds": 0,
-          "pendingNote": "2026-12-15 12:56 IST: tick: e35990b awaiting PRE-COMMIT (no Jenkins status yet; queue busy)"
-        }
-      ],
-      "openCount": 1,
-      "waitingReview": true
-    },
     {
       "kind": "outbound",
       "jira": "IO-247149",
@@ -89,7 +44,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-10T08:32:42Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "kanwersingh": "APPROVED",
             "celigo-atul": "APPROVED",
@@ -199,7 +154,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -232,7 +187,7 @@
         "isDraft": false,
         "author": "vineetbro",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T06:40:59Z",
+        "updatedAt": "2026-12-17T06:48:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -244,41 +199,6 @@
       "author": "Vineet Panwar",
       "vishalReview": null,
       "openComments": [],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#7311",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7311,
-        "title": "IO-249873: Guard NetSuite JDBC role lookup against malformed jdbc.properties and auth-header throws",
-        "url": "https://github.com/celigo/resource-management/pull/7311",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T06:20:29Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "celigo-atul": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": null,
-      "jiraUrl": null,
-      "status": "APPROVED watching merge at 356956c1",
-      "awaiting": "merge",
-      "author": "Atul Goel / celigo-atul",
-      "vishalReview": "APPROVED (6386134500)",
-      "openComments": [
-        "non-blocking: S-9 baseURI follow-up ticket",
-        "non-blocking: Fix Version + forward-port owners"
-      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -804,7 +724,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -870,6 +790,13 @@
     }
   ],
   "authoredUnwatched": [
+    {
+      "key": "celigo/resource-management#7385",
+      "title": "IO-246804: return 422 when env copy writes fail on prod admin downgrade or disable",
+      "url": "https://github.com/celigo/resource-management/pull/7385",
+      "isDraft": false,
+      "updatedAt": "2026-12-17T06:44:27Z"
+    },
     {
       "key": "celigo/resource-management#7062",
       "title": "[SSP:BACK_SYNC][IO-2026.11.5] main → 2026.11.5-fb",
@@ -942,42 +869,6 @@
     }
   ],
   "waitingOnMe": [
-    {
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "pr": {
-        "key": "celigo/resource-management#6996",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 6996,
-        "title": "IO-246804: Return 422 when env-copy writes fail on prod admin downgrade/disable",
-        "url": "https://github.com/celigo/resource-management/pull/6996",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-15T08:04:31Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "celigo-atul": "COMMENTED",
-          "Vishal023": "COMMENTED"
-        },
-        "live": true,
-        "jira": "IO-246804",
-        "branch": "IO-246804-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-15 12:56 IST: tick: e35990b awaiting PRE-COMMIT (no Jenkins status yet; queue busy)"
-      },
-      "waitingOn": [
-        "Kanwer Singh"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796800268139209"
-    },
     {
       "jira": "IO-246835",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246835",
@@ -1066,7 +957,7 @@
         "isDraft": false,
         "author": "vineetbro",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T06:40:59Z",
+        "updatedAt": "2026-12-17T06:48:23Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -1184,7 +1075,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1216,7 +1107,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T08:32:42Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -1253,7 +1144,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
@@ -1271,36 +1162,6 @@
         "merge"
       ],
       "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
-      "jira": null,
-      "jiraUrl": null,
-      "pr": {
-        "key": "celigo/resource-management#7311",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7311,
-        "title": "IO-249873: Guard NetSuite JDBC role lookup against malformed jdbc.properties and auth-header throws",
-        "url": "https://github.com/celigo/resource-management/pull/7311",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "celigo-atul",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T06:20:29Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "celigo-atul": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
@@ -1702,6 +1563,24 @@
       "note": "held as draft",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819"
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#7385",
+        "title": "IO-246804: return 422 when env copy writes fail on prod admin downgrade or disable",
+        "url": "https://github.com/celigo/resource-management/pull/7385",
+        "isDraft": false,
+        "updatedAt": "2026-12-17T06:44:27Z"
+      },
+      "waitingOn": [
+        "unknown"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": null,
