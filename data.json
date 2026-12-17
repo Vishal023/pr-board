@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:51:28.873Z",
-  "generatedIst": "17/12/2026, 16:21:28 IST",
+  "generatedAt": "2026-12-17T11:38:24.330Z",
+  "generatedIst": "17/12/2026, 17:08:24 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 20,
+    "inbound": 19,
     "authoredUnwatched": 10,
     "waitingOnMe": 8,
-    "waitingOnOthers": 15,
+    "waitingOnOthers": 14,
     "drafts": 12
   },
   "outbound": [
@@ -43,7 +43,7 @@
           "isDraft": false,
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-17T10:29:19Z",
+          "updatedAt": "2026-12-17T11:36:03Z",
           "mergeable": "MERGEABLE",
           "humanReviews": {
             "Vishal023": "COMMENTED",
@@ -234,12 +234,12 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-17T10:50:59Z",
+        "updatedAt": "2026-12-17T11:37:43Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
-          "vineetbro": "CHANGES_REQUESTED"
+          "vineetbro": "COMMENTED"
         },
         "live": true
       },
@@ -841,43 +841,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/agent-management-service#259",
-        "owner": "celigo",
-        "repo": "agent-management-service",
-        "number": 259,
-        "title": "IO-248903: stop dumping axios request headers in tunnel error paths",
-        "url": "https://github.com/celigo/agent-management-service/pull/259",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:33:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "COMMENTED",
-          "Vishal023": "COMMENTED",
-          "git-bharti-celigo": "DISMISSED"
-        },
-        "live": true
-      },
-      "story": "IO-248903",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248903",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "Abin Madathil",
-      "vishalReview": "APPROVED 6369930738 at 0741efca (r1 CLEAN)",
-      "openComments": [
-        "Minor: logger Bearer Authentication Failed masking (package.json)",
-        "Minor: stale PR description + Jira #3 N/A note",
-        "Minor Q: patch current prod + rotate AGENT_EXTENSION_SYSTEM_TOKEN"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#7373",
         "owner": "celigo",
         "repo": "resource-management",
@@ -1016,7 +979,7 @@
         "isDraft": false,
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:29:19Z",
+        "updatedAt": "2026-12-17T11:36:03Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
@@ -1353,12 +1316,12 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "CHANGES_REQUESTED",
-        "updatedAt": "2026-12-17T10:50:59Z",
+        "updatedAt": "2026-12-17T11:37:43Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
-          "vineetbro": "CHANGES_REQUESTED"
+          "vineetbro": "COMMENTED"
         },
         "live": true
       },
@@ -1704,37 +1667,6 @@
       "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-248903",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248903",
-      "pr": {
-        "key": "celigo/agent-management-service#259",
-        "owner": "celigo",
-        "repo": "agent-management-service",
-        "number": 259,
-        "title": "IO-248903: stop dumping axios request headers in tunnel error paths",
-        "url": "https://github.com/celigo/agent-management-service/pull/259",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T10:33:25Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "COMMENTED",
-          "Vishal023": "COMMENTED",
-          "git-bharti-celigo": "DISMISSED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797410161413839"
     }
   ],
   "drafts": [
