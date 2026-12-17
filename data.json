@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T03:51:32.862Z",
-  "generatedIst": "17/12/2026, 09:21:32 IST",
+  "generatedAt": "2026-12-17T04:29:38.873Z",
+  "generatedIst": "17/12/2026, 09:59:38 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 17,
+    "inbound": 18,
     "authoredUnwatched": 10,
-    "waitingOnMe": 7,
+    "waitingOnMe": 8,
     "waitingOnOthers": 13,
     "drafts": 12
   },
@@ -219,6 +219,35 @@
     }
   ],
   "inbound": [
+    {
+      "kind": "inbound",
+      "pr": {
+        "key": "celigo/resource-management#7311",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7311,
+        "title": "IO-249873: Guard NetSuite JDBC role lookup against malformed jdbc.properties and auth-header throws",
+        "url": "https://github.com/celigo/resource-management/pull/7311",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-17T04:28:36Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "story": null,
+      "jiraUrl": null,
+      "status": "Stage 4 r1 running",
+      "awaiting": "stage4",
+      "author": "Atul Goel / celigo-atul",
+      "vishalReview": null,
+      "openComments": [],
+      "slackUrl": null,
+      "isDraft": false,
+      "hold": null
+    },
     {
       "kind": "inbound",
       "pr": {
@@ -987,6 +1016,33 @@
       "note": null,
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#7311",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7311,
+        "title": "IO-249873: Guard NetSuite JDBC role lookup against malformed jdbc.properties and auth-header throws",
+        "url": "https://github.com/celigo/resource-management/pull/7311",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "celigo-atul",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-17T04:28:36Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "Stage 4 r1 running",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": "IO-240384 (Bug, no parent Story)",
