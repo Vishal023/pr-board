@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:45:14.781Z",
-  "generatedIst": "17/12/2026, 11:15:14 IST",
+  "generatedAt": "2026-12-17T05:56:19.029Z",
+  "generatedIst": "17/12/2026, 11:26:19 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -89,7 +89,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-10T08:32:42Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "APPROVED",
             "celigo-atul": "APPROVED",
@@ -199,7 +199,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -232,11 +232,12 @@
         "isDraft": false,
         "author": "git-bharti-celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T05:14:28Z",
+        "updatedAt": "2026-12-17T05:55:04Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "sai-teja-celigo": "APPROVED",
-          "aryanj01": "APPROVED"
+          "aryanj01": "APPROVED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
@@ -264,11 +265,12 @@
         "isDraft": false,
         "author": "git-bharti-celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T05:26:36Z",
+        "updatedAt": "2026-12-17T05:55:05Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "sai-teja-celigo": "APPROVED",
-          "aryanj01": "APPROVED"
+          "aryanj01": "APPROVED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
@@ -306,8 +308,8 @@
       },
       "story": null,
       "jiraUrl": null,
-      "status": "NEEDS_ATTENTION — waiting on Atul",
-      "awaiting": "author",
+      "status": "Stage 4 r2 running (re-review)",
+      "awaiting": "stage4",
       "author": "Atul Goel / celigo-atul",
       "vishalReview": "COMMENTED (6385377198)",
       "openComments": [
@@ -1103,11 +1105,12 @@
         "isDraft": false,
         "author": "git-bharti-celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T05:14:28Z",
+        "updatedAt": "2026-12-17T05:55:04Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "sai-teja-celigo": "APPROVED",
-          "aryanj01": "APPROVED"
+          "aryanj01": "APPROVED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
@@ -1133,11 +1136,12 @@
         "isDraft": false,
         "author": "git-bharti-celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T05:26:36Z",
+        "updatedAt": "2026-12-17T05:55:05Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "sai-teja-celigo": "APPROVED",
-          "aryanj01": "APPROVED"
+          "aryanj01": "APPROVED",
+          "Vishal023": "APPROVED"
         },
         "live": true
       },
@@ -1175,7 +1179,7 @@
         "Vishal023"
       ],
       "mine": true,
-      "note": "NEEDS_ATTENTION — waiting on Atul",
+      "note": "Stage 4 r2 running (re-review)",
       "slackUrl": null,
       "slackPermalink": null
     },
@@ -1316,7 +1320,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T08:32:42Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -1353,7 +1357,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
