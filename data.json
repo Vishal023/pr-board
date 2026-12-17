@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T08:10:04.414Z",
-  "generatedIst": "17/12/2026, 13:40:04 IST",
+  "generatedAt": "2026-12-17T08:13:56.874Z",
+  "generatedIst": "17/12/2026, 13:43:56 IST",
   "source": {
     "patchUpdated": "2026-12-17 13:39 IST",
     "channel": "#pr-reviews",
@@ -54,7 +54,7 @@
           "followUpOnly": false,
           "notVishalAuthored": false,
           "fixRounds": 0,
-          "pendingNote": "2026-12-17 13:39 IST: Outbound follow-up go. Trackers Murali IO-250169, Vineet IO-250171. Master GIT PRs appended #7385. GH request reviewers DENIED (RequestReviewsByLogin). Slack #pr-reviews BLOCKED — plugin-celigo-slac"
+          "pendingNote": "2026-12-17 13:43 IST: Vishal asked DM pings to Murali+Vineet (not #pr-reviews). Slack MCP unavailable to Patch worker (mcp_auth rejected for subagent; namespace not in session). Drafts returned to Vishal."
         }
       ],
       "openCount": 1,
@@ -398,7 +398,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
@@ -495,7 +495,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -990,7 +990,7 @@
         "followUpOnly": false,
         "notVishalAuthored": false,
         "fixRounds": 0,
-        "pendingNote": "2026-12-17 13:39 IST: Outbound follow-up go. Trackers Murali IO-250169, Vineet IO-250171. Master GIT PRs appended #7385. GH request reviewers DENIED (RequestReviewsByLogin). Slack #pr-reviews BLOCKED — plugin-celigo-slac"
+        "pendingNote": "2026-12-17 13:43 IST: Vishal asked DM pings to Murali+Vineet (not #pr-reviews). Slack MCP unavailable to Patch worker (mcp_auth rejected for subagent; namespace not in session). Drafts returned to Vishal."
       },
       "waitingOn": [
         "Muralidhar Reddy Kanikireddy",
@@ -1495,7 +1495,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1682,7 +1682,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-11-18T08:46:18Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "celigo-atul": "COMMENTED",
