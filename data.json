@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T04:57:39.728Z",
-  "generatedIst": "17/12/2026, 10:27:39 IST",
+  "generatedAt": "2026-12-17T04:59:12.123Z",
+  "generatedIst": "17/12/2026, 10:29:12 IST",
   "source": {
     "patchUpdated": "2026-12-16 11:58 IST",
     "channel": "#pr-reviews",
@@ -232,18 +232,25 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T04:28:36Z",
+        "updatedAt": "2026-12-17T04:58:13Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": null,
       "jiraUrl": null,
-      "status": "Stage 4 r1 running",
-      "awaiting": "stage4",
+      "status": "NEEDS_ATTENTION — waiting on Atul",
+      "awaiting": "author",
       "author": "Atul Goel / celigo-atul",
-      "vishalReview": null,
-      "openComments": [],
+      "vishalReview": "COMMENTED (6385377198)",
+      "openComments": [
+        "Major: new utilUnit test file fails to load (tokenStoreTestSetup + drop inject)",
+        "Minor: _connectionId undefined on PUT warn — stamp before populateRoleIDForNSJDBC",
+        "Minor/scope: S-9 baseURI .includes crash — follow-up ticket or fold in",
+        "Minor: test plan / rollback / Fix Version / forward-port"
+      ],
       "slackUrl": null,
       "isDraft": false,
       "hold": null
@@ -1031,16 +1038,18 @@
         "isDraft": false,
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T04:28:36Z",
+        "updatedAt": "2026-12-17T04:58:13Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "waitingOn": [
         "Vishal023"
       ],
       "mine": true,
-      "note": "Stage 4 r1 running",
+      "note": "NEEDS_ATTENTION — waiting on Atul",
       "slackUrl": null,
       "slackPermalink": null
     },
