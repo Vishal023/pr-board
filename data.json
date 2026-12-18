@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T14:20:54.390Z",
-  "generatedIst": "18/12/2026, 19:50:54 IST",
+  "generatedAt": "2026-12-18T14:31:27.498Z",
+  "generatedIst": "18/12/2026, 20:01:27 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -11,8 +11,8 @@
     "outboundOpenPrs": 4,
     "inbound": 19,
     "authoredUnwatched": 11,
-    "waitingOnMe": 7,
-    "waitingOnOthers": 14,
+    "waitingOnMe": 6,
+    "waitingOnOthers": 15,
     "drafts": 13
   },
   "outbound": [
@@ -187,17 +187,19 @@
         "isDraft": false,
         "author": "AbinMadathil07",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T13:57:54Z",
+        "updatedAt": "2026-12-18T14:29:33Z",
         "mergeable": "MERGEABLE",
-        "humanReviews": {},
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
         "live": true
       },
       "story": "IO-250986",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
-      "status": "REVIEW_RUNNING",
-      "awaiting": "stage4",
+      "status": "APPROVED",
+      "awaiting": "merge",
       "author": "Abin Madathil",
-      "vishalReview": "no review yet",
+      "vishalReview": "APPROVED 6412211570 at f33c6ccf",
       "openComments": [],
       "slackUrl": null,
       "isDraft": false,
@@ -975,33 +977,6 @@
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
     },
     {
-      "jira": "IO-250986",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
-      "pr": {
-        "key": "celigo/resource-management#7595",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7595,
-        "title": "apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
-        "url": "https://github.com/celigo/resource-management/pull/7595",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T13:57:54Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "REVIEW_RUNNING",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-240384 (Bug, no parent Story)",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-240384 (Bug, no parent Story)",
       "pr": {
@@ -1193,6 +1168,35 @@
         "merge"
       ],
       "mine": true,
+      "note": null,
+      "slackUrl": null,
+      "slackPermalink": null
+    },
+    {
+      "jira": "IO-250986",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
+      "pr": {
+        "key": "celigo/resource-management#7595",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7595,
+        "title": "apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
+        "url": "https://github.com/celigo/resource-management/pull/7595",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "AbinMadathil07",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-18T14:29:33Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {
+          "Vishal023": "COMMENTED"
+        },
+        "live": true
+      },
+      "waitingOn": [
+        "merge"
+      ],
+      "mine": false,
       "note": null,
       "slackUrl": null,
       "slackPermalink": null
