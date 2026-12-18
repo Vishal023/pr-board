@@ -1,68 +1,21 @@
 {
-  "generatedAt": "2026-12-18T03:56:22.491Z",
-  "generatedIst": "18/12/2026, 09:26:22 IST",
+  "generatedAt": "2026-12-18T04:21:36.366Z",
+  "generatedIst": "18/12/2026, 09:51:36 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
     "channelId": "C0ABWSRC317"
   },
   "summary": {
-    "outboundPosts": 4,
-    "outboundOpenPrs": 5,
+    "outboundPosts": 3,
+    "outboundOpenPrs": 4,
     "inbound": 18,
     "authoredUnwatched": 10,
-    "waitingOnMe": 7,
+    "waitingOnMe": 6,
     "waitingOnOthers": 14,
     "drafts": 12
   },
   "outbound": [
-    {
-      "kind": "outbound",
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "threadTs": null,
-      "slackUrl": null,
-      "postedIst": null,
-      "reviewers": {
-        "U08RVV8QTT8": "Muralidhar Reddy Kanikireddy",
-        "U03N76BPH0R": "Vineet Panwar"
-      },
-      "trackers": {
-        "U08RVV8QTT8": "IO-250169",
-        "U03N76BPH0R": "IO-250171"
-      },
-      "prs": [
-        {
-          "key": "celigo/resource-management#7385",
-          "owner": "celigo",
-          "repo": "resource-management",
-          "number": 7385,
-          "title": "IO-246804: return 422 when env copy writes fail on prod admin downgrade or disable",
-          "url": "https://github.com/celigo/resource-management/pull/7385",
-          "state": "OPEN",
-          "isDraft": false,
-          "author": "Vishal023",
-          "reviewDecision": "REVIEW_REQUIRED",
-          "updatedAt": "2026-12-17T12:16:16Z",
-          "mergeable": "MERGEABLE",
-          "humanReviews": {
-            "Vishal023": "COMMENTED",
-            "Muralidhar-Celigo": "APPROVED",
-            "vineetbro": "DISMISSED",
-            "vbharath2809": "COMMENTED"
-          },
-          "live": true,
-          "jira": "IO-246804",
-          "branch": "IO-246804-2026.11.4.9-fb",
-          "followUpOnly": false,
-          "notVishalAuthored": false,
-          "fixRounds": 0,
-          "pendingNote": "2026-12-17 14:20 IST: both APPROVED (Muralidhar-Celigo + vineetbro); mergeState CLEAN; trackers IO-250169 + IO-250171 Done; watching merge (do not merge)."
-        }
-      ],
-      "openCount": 1,
-      "waitingReview": true
-    },
     {
       "kind": "outbound",
       "jira": "IO-247149",
@@ -235,7 +188,7 @@
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
         "updatedAt": "2026-12-17T12:19:38Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
@@ -913,44 +866,6 @@
   ],
   "waitingOnMe": [
     {
-      "jira": "IO-246804",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-246804",
-      "pr": {
-        "key": "celigo/resource-management#7385",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7385,
-        "title": "IO-246804: return 422 when env copy writes fail on prod admin downgrade or disable",
-        "url": "https://github.com/celigo/resource-management/pull/7385",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Vishal023",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T12:16:16Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "Muralidhar-Celigo": "APPROVED",
-          "vineetbro": "DISMISSED",
-          "vbharath2809": "COMMENTED"
-        },
-        "live": true,
-        "jira": "IO-246804",
-        "branch": "IO-246804-2026.11.4.9-fb",
-        "followUpOnly": false,
-        "notVishalAuthored": false,
-        "fixRounds": 0,
-        "pendingNote": "2026-12-17 14:20 IST: both APPROVED (Muralidhar-Celigo + vineetbro); mergeState CLEAN; trackers IO-250169 + IO-250171 Done; watching merge (do not merge)."
-      },
-      "waitingOn": [
-        "Vineet Panwar"
-      ],
-      "mine": true,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-246835",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-246835",
       "pr": {
@@ -1235,7 +1150,7 @@
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
         "updatedAt": "2026-12-17T12:19:38Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
