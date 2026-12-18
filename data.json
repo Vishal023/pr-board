@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:44:39.314Z",
-  "generatedIst": "18/12/2026, 19:14:39 IST",
+  "generatedAt": "2026-12-18T14:15:56.862Z",
+  "generatedIst": "18/12/2026, 19:45:56 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -11,9 +11,9 @@
     "outboundOpenPrs": 4,
     "inbound": 19,
     "authoredUnwatched": 11,
-    "waitingOnMe": 6,
+    "waitingOnMe": 7,
     "waitingOnOthers": 14,
-    "drafts": 14
+    "drafts": 13
   },
   "outbound": [
     {
@@ -181,13 +181,13 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 7595,
-        "title": "apply register-connections rule to IA install-step connection binding",
+        "title": "apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
         "url": "https://github.com/celigo/resource-management/pull/7595",
         "state": "OPEN",
-        "isDraft": true,
+        "isDraft": false,
         "author": "AbinMadathil07",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T13:21:22Z",
+        "updatedAt": "2026-12-18T13:57:54Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {},
         "live": true
@@ -200,7 +200,7 @@
       "vishalReview": "no review yet",
       "openComments": [],
       "slackUrl": null,
-      "isDraft": true,
+      "isDraft": false,
       "hold": null
     },
     {
@@ -826,7 +826,7 @@
       "title": "IO-250984: Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
       "url": "https://github.com/celigo/resource-management/pull/7549",
       "isDraft": false,
-      "updatedAt": "2026-12-18T13:42:41Z"
+      "updatedAt": "2026-12-18T14:12:02Z"
     },
     {
       "key": "celigo/resource-management#7062",
@@ -973,6 +973,33 @@
       "note": null,
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796808915528099"
+    },
+    {
+      "jira": "IO-250986",
+      "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
+      "pr": {
+        "key": "celigo/resource-management#7595",
+        "owner": "celigo",
+        "repo": "resource-management",
+        "number": 7595,
+        "title": "apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
+        "url": "https://github.com/celigo/resource-management/pull/7595",
+        "state": "OPEN",
+        "isDraft": false,
+        "author": "AbinMadathil07",
+        "reviewDecision": "REVIEW_REQUIRED",
+        "updatedAt": "2026-12-18T13:57:54Z",
+        "mergeable": "MERGEABLE",
+        "humanReviews": {},
+        "live": true
+      },
+      "waitingOn": [
+        "Vishal023"
+      ],
+      "mine": true,
+      "note": "REVIEW_RUNNING",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": "IO-240384 (Bug, no parent Story)",
@@ -1540,33 +1567,6 @@
   ],
   "drafts": [
     {
-      "jira": "IO-250986",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
-      "pr": {
-        "key": "celigo/resource-management#7595",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7595,
-        "title": "apply register-connections rule to IA install-step connection binding",
-        "url": "https://github.com/celigo/resource-management/pull/7595",
-        "state": "OPEN",
-        "isDraft": true,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T13:21:22Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {},
-        "live": true
-      },
-      "waitingOn": [
-        "ready_for_review"
-      ],
-      "mine": false,
-      "note": "held as draft",
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-234798",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-234798",
       "pr": {
@@ -1634,7 +1634,7 @@
         "title": "IO-250984: Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
         "url": "https://github.com/celigo/resource-management/pull/7549",
         "isDraft": false,
-        "updatedAt": "2026-12-18T13:42:41Z"
+        "updatedAt": "2026-12-18T14:12:02Z"
       },
       "waitingOn": [
         "unknown"
