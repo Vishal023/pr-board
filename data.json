@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:19:53.675Z",
-  "generatedIst": "18/12/2026, 13:49:53 IST",
+  "generatedAt": "2026-12-18T08:30:42.400Z",
+  "generatedIst": "18/12/2026, 14:00:42 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -768,7 +768,7 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:19:03Z",
+        "updatedAt": "2026-12-18T08:29:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -787,7 +787,8 @@
         "Major: parent manage does not cover child (multiEnvClone.js + Vineet)",
         "Minor: test suite stubs findChildIntegrations empty",
         "Nit: rollback note in PR description",
-        "CI: PRE-COMMIT red"
+        "CI: PRE-COMMIT red",
+        "Nit: callback should be last param (validateConnectionsAndExecuteWithAShare)"
       ],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797576015970229",
       "isDraft": false,
@@ -806,11 +807,12 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:15:27Z",
+        "updatedAt": "2026-12-18T08:27:42Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "vineetbro": "COMMENTED"
         },
         "live": true
       },
@@ -1110,7 +1112,7 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:19:03Z",
+        "updatedAt": "2026-12-18T08:29:46Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1553,11 +1555,12 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:15:27Z",
+        "updatedAt": "2026-12-18T08:27:42Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "vineetbro": "COMMENTED"
         },
         "live": true
       },
