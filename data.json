@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T03:41:43.939Z",
-  "generatedIst": "18/12/2026, 09:11:43 IST",
+  "generatedAt": "2026-12-18T03:56:22.491Z",
+  "generatedIst": "18/12/2026, 09:26:22 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -9,9 +9,9 @@
   "summary": {
     "outboundPosts": 4,
     "outboundOpenPrs": 5,
-    "inbound": 19,
+    "inbound": 18,
     "authoredUnwatched": 10,
-    "waitingOnMe": 8,
+    "waitingOnMe": 7,
     "waitingOnOthers": 14,
     "drafts": 12
   },
@@ -91,7 +91,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-10T08:32:42Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "APPROVED",
             "celigo-atul": "APPROVED",
@@ -201,7 +201,7 @@
           "author": "Vishal023",
           "reviewDecision": null,
           "updatedAt": "2026-12-14T03:57:55Z",
-          "mergeable": "UNKNOWN",
+          "mergeable": "MERGEABLE",
           "humanReviews": {
             "kanwersingh": "COMMENTED",
             "Vishal023": "COMMENTED",
@@ -811,7 +811,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -837,59 +837,6 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "isDraft": false,
       "hold": "owner_paused"
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#7373",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7373,
-        "title": "IO-248006: [NoAutoMerge] gate unsetDraft with UNSET_DRAFT and require leading slash on JSON pointers",
-        "url": "https://github.com/celigo/resource-management/pull/7373",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Sai-Srikar",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T13:34:52Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-248006",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248006",
-      "status": "Stage4 r2 running @ bdf6c60a (author push addressing C1-C3)",
-      "awaiting": "stage4",
-      "author": "Simgamsetty Sai Srikar / Sai-Srikar",
-      "vishalReview": "review running",
-      "openComments": [
-        {
-          "id": 4958871190,
-          "sev": "Important",
-          "path": "src/routes/apiRegisterar.js",
-          "line": 678,
-          "gist": "per-ref unsetDraft authorizer changes manage/tile-manage (plugin off); no-op with plugin on; drop from HF"
-        },
-        {
-          "id": 4958871202,
-          "sev": "Nit",
-          "path": "src/accessControl/roles.js",
-          "line": 467,
-          "gist": "monitor inherits tileMonitor; fix PR body / assert inherited binding"
-        },
-        {
-          "id": 4958871215,
-          "sev": "Nit",
-          "path": "__tests__/component-tests/test-data/payloads/Patch_Stack.json",
-          "line": 4,
-          "gist": "use slash-less path so fixture pins the new 422"
-        }
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797491003795249",
-      "isDraft": false,
-      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -1182,7 +1129,7 @@
         "author": "celigo-atul",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T09:43:23Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "celigo-atul": "COMMENTED"
@@ -1196,35 +1143,6 @@
       "note": "NEEDS_ATTENTION",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789"
-    },
-    {
-      "jira": "IO-248006",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-248006",
-      "pr": {
-        "key": "celigo/resource-management#7373",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7373,
-        "title": "IO-248006: [NoAutoMerge] gate unsetDraft with UNSET_DRAFT and require leading slash on JSON pointers",
-        "url": "https://github.com/celigo/resource-management/pull/7373",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Sai-Srikar",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-17T13:34:52Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "Vishal023"
-      ],
-      "mine": true,
-      "note": "Stage4 r2 running @ bdf6c60a (author push addressing C1-C3)",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797491003795249",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797491003795249"
     }
   ],
   "waitingOnOthers": [
@@ -1243,7 +1161,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-10T08:32:42Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "celigo-atul": "APPROVED",
@@ -1280,7 +1198,7 @@
         "author": "Vishal023",
         "reviewDecision": null,
         "updatedAt": "2026-12-14T03:57:55Z",
-        "mergeable": "UNKNOWN",
+        "mergeable": "MERGEABLE",
         "humanReviews": {
           "kanwersingh": "COMMENTED",
           "Vishal023": "COMMENTED",
