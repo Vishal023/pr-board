@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:30:42.400Z",
-  "generatedIst": "18/12/2026, 14:00:42 IST",
+  "generatedAt": "2026-12-18T09:56:05.048Z",
+  "generatedIst": "18/12/2026, 15:26:05 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -10,10 +10,10 @@
     "outboundPosts": 3,
     "outboundOpenPrs": 4,
     "inbound": 19,
-    "authoredUnwatched": 10,
+    "authoredUnwatched": 11,
     "waitingOnMe": 7,
     "waitingOnOthers": 14,
-    "drafts": 12
+    "drafts": 13
   },
   "outbound": [
     {
@@ -768,7 +768,7 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:29:46Z",
+        "updatedAt": "2026-12-18T08:36:35Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -806,13 +806,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Muralidhar-Celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:27:42Z",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-18T09:25:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
-          "vineetbro": "COMMENTED"
+          "vineetbro": "APPROVED"
         },
         "live": true
       },
@@ -832,6 +832,13 @@
     }
   ],
   "authoredUnwatched": [
+    {
+      "key": "celigo/resource-management#7549",
+      "title": "Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
+      "url": "https://github.com/celigo/resource-management/pull/7549",
+      "isDraft": false,
+      "updatedAt": "2026-12-18T08:56:24Z"
+    },
     {
       "key": "celigo/resource-management#7062",
       "title": "[SSP:BACK_SYNC][IO-2026.11.5] main → 2026.11.5-fb",
@@ -1112,7 +1119,7 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:29:46Z",
+        "updatedAt": "2026-12-18T08:36:35Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
@@ -1554,13 +1561,13 @@
         "state": "OPEN",
         "isDraft": false,
         "author": "Muralidhar-Celigo",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T08:27:42Z",
+        "reviewDecision": "APPROVED",
+        "updatedAt": "2026-12-18T09:25:37Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
-          "vineetbro": "COMMENTED"
+          "vineetbro": "APPROVED"
         },
         "live": true
       },
@@ -1633,6 +1640,24 @@
       "note": "held as draft",
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1794779023370819"
+    },
+    {
+      "jira": null,
+      "jiraUrl": null,
+      "pr": {
+        "key": "celigo/resource-management#7549",
+        "title": "Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
+        "url": "https://github.com/celigo/resource-management/pull/7549",
+        "isDraft": false,
+        "updatedAt": "2026-12-18T08:56:24Z"
+      },
+      "waitingOn": [
+        "unknown"
+      ],
+      "mine": true,
+      "note": "not on a Patch watch",
+      "slackUrl": null,
+      "slackPermalink": null
     },
     {
       "jira": null,
