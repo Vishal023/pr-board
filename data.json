@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T13:35:28.231Z",
-  "generatedIst": "18/12/2026, 19:05:28 IST",
+  "generatedAt": "2026-12-18T13:44:39.314Z",
+  "generatedIst": "18/12/2026, 19:14:39 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -194,14 +194,14 @@
       },
       "story": "IO-250986",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
-      "status": "DRAFT_HOLD",
-      "awaiting": "author",
+      "status": "REVIEW_RUNNING",
+      "awaiting": "stage4",
       "author": "Abin Madathil",
       "vishalReview": "no review yet",
       "openComments": [],
       "slackUrl": null,
       "isDraft": true,
-      "hold": "draft"
+      "hold": null
     },
     {
       "kind": "inbound",
@@ -826,7 +826,7 @@
       "title": "IO-250984: Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
       "url": "https://github.com/celigo/resource-management/pull/7549",
       "isDraft": false,
-      "updatedAt": "2026-12-18T13:32:20Z"
+      "updatedAt": "2026-12-18T13:42:41Z"
     },
     {
       "key": "celigo/resource-management#7062",
@@ -1634,7 +1634,7 @@
         "title": "IO-250984: Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
         "url": "https://github.com/celigo/resource-management/pull/7549",
         "isDraft": false,
-        "updatedAt": "2026-12-18T13:32:20Z"
+        "updatedAt": "2026-12-18T13:42:41Z"
       },
       "waitingOn": [
         "unknown"
