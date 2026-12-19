@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T16:25:29.436Z",
-  "generatedIst": "18/12/2026, 21:55:29 IST",
+  "generatedAt": "2026-12-19T09:31:05.117Z",
+  "generatedIst": "19/12/2026, 15:01:05 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -480,7 +480,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -799,12 +799,13 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-18T11:10:33Z",
+        "updatedAt": "2026-12-19T08:26:15Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "vineetbro": "APPROVED",
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "vbharath2809": "COMMENTED"
         },
         "live": true
       },
@@ -1398,7 +1399,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1551,12 +1552,13 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-18T11:10:33Z",
+        "updatedAt": "2026-12-19T08:26:15Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "vineetbro": "APPROVED",
-          "Vishal023": "APPROVED"
+          "Vishal023": "APPROVED",
+          "vbharath2809": "COMMENTED"
         },
         "live": true
       },
