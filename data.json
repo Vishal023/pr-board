@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:45:15.105Z",
-  "generatedIst": "20/12/2026, 21:15:15 IST",
+  "generatedAt": "2026-12-21T10:59:21.089Z",
+  "generatedIst": "21/12/2026, 16:29:21 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 3,
     "outboundOpenPrs": 4,
-    "inbound": 19,
+    "inbound": 17,
     "authoredUnwatched": 11,
     "waitingOnMe": 6,
-    "waitingOnOthers": 15,
+    "waitingOnOthers": 13,
     "drafts": 13
   },
   "outbound": [
@@ -90,7 +90,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T07:21:44Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "CONFLICTING",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
             "Vishal023": "COMMENTED"
@@ -181,16 +181,18 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 7595,
-        "title": "apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
+        "title": "IO-250986: apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
         "url": "https://github.com/celigo/resource-management/pull/7595",
         "state": "OPEN",
         "isDraft": false,
         "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T14:29:33Z",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-21T10:30:09Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED",
+          "AbinMadathil07": "COMMENTED"
         },
         "live": true
       },
@@ -218,8 +220,8 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T12:19:38Z",
-        "mergeable": "MERGEABLE",
+        "updatedAt": "2026-12-21T05:51:45Z",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
@@ -302,70 +304,6 @@
       "vishalReview": "APPROVED 2026-10-21 IST at 83c8c94b (review 5594801562)",
       "openComments": [],
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792553405065359",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/integrator-models#4000",
-        "owner": "celigo",
-        "repo": "integrator-models",
-        "number": 4000,
-        "title": "IO-233951: exclude the tag itself from the tag-name uniqueness check",
-        "url": "https://github.com/celigo/integrator-models/pull/4000",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-10-22T03:55:21Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Muralidhar-Celigo": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-233951",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-233951",
-      "status": "APPROVED",
-      "awaiting": null,
-      "author": "Muralidhar Reddy Kanikireddy (Slack U08RVV8QTT8, GitHub Muralidhar-Celigo) — PR opened by cursor[bot] from the IO-233951 core-development-agents pipeline",
-      "vishalReview": "APPROVED 5609050474 at 3fef7ab8",
-      "openComments": [],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792580242667679",
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#5340",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 5340,
-        "title": "IO-234835: align @celigo/emailer with integrator-models so ACCESSTOKEN_* templates load",
-        "url": "https://github.com/celigo/resource-management/pull/5340",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-10-27T11:40:20Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "story": "IO-234835",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-234835",
-      "status": "APPROVED",
-      "awaiting": null,
-      "author": "Abin Madathil (Slack U08QZDKKSS1, GitHub AbinMadathil07) — PR opened by cursor[bot]",
-      "vishalReview": "APPROVED",
-      "openComments": [],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792747790592839",
       "isDraft": false,
       "hold": null
     },
@@ -800,7 +738,7 @@
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
         "updatedAt": "2026-12-19T08:26:15Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "vineetbro": "APPROVED",
@@ -829,7 +767,7 @@
       "title": "IO-250984: Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
       "url": "https://github.com/celigo/resource-management/pull/7549",
       "isDraft": false,
-      "updatedAt": "2026-12-18T14:12:02Z"
+      "updatedAt": "2026-12-21T01:52:11Z"
     },
     {
       "key": "celigo/resource-management#7062",
@@ -918,7 +856,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T07:21:44Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Vishal023": "COMMENTED"
@@ -1181,16 +1119,18 @@
         "owner": "celigo",
         "repo": "resource-management",
         "number": 7595,
-        "title": "apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
+        "title": "IO-250986: apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
         "url": "https://github.com/celigo/resource-management/pull/7595",
         "state": "OPEN",
         "isDraft": false,
         "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-18T14:29:33Z",
+        "reviewDecision": "CHANGES_REQUESTED",
+        "updatedAt": "2026-12-21T10:30:09Z",
         "mergeable": "MERGEABLE",
         "humanReviews": {
-          "Vishal023": "COMMENTED"
+          "Vishal023": "COMMENTED",
+          "vineetbro": "CHANGES_REQUESTED",
+          "AbinMadathil07": "COMMENTED"
         },
         "live": true
       },
@@ -1216,8 +1156,8 @@
         "isDraft": false,
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-17T12:19:38Z",
-        "mergeable": "MERGEABLE",
+        "updatedAt": "2026-12-21T05:51:45Z",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
@@ -1292,66 +1232,6 @@
       "note": null,
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792553405065359",
       "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792553405065359"
-    },
-    {
-      "jira": "IO-233951",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-233951",
-      "pr": {
-        "key": "celigo/integrator-models#4000",
-        "owner": "celigo",
-        "repo": "integrator-models",
-        "number": 4000,
-        "title": "IO-233951: exclude the tag itself from the tag-name uniqueness check",
-        "url": "https://github.com/celigo/integrator-models/pull/4000",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-10-22T03:55:21Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Muralidhar-Celigo": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "author"
-      ],
-      "mine": false,
-      "note": "approved earlier, waiting on author",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792580242667679",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792580242667679"
-    },
-    {
-      "jira": "IO-234835",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-234835",
-      "pr": {
-        "key": "celigo/resource-management#5340",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 5340,
-        "title": "IO-234835: align @celigo/emailer with integrator-models so ACCESSTOKEN_* templates load",
-        "url": "https://github.com/celigo/resource-management/pull/5340",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "app/cursor",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-10-27T11:40:20Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "AbinMadathil07": "APPROVED",
-          "Vishal023": "APPROVED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "author"
-      ],
-      "mine": false,
-      "note": "approved earlier, waiting on author",
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792747790592839",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1792747790592839"
     },
     {
       "jira": "IO-240383 (Bug, no parent Story)",
@@ -1553,7 +1433,7 @@
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
         "updatedAt": "2026-12-19T08:26:15Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "CONFLICTING",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "vineetbro": "APPROVED",
@@ -1640,7 +1520,7 @@
         "title": "IO-250984: Fix tileManage _connectorId authorization bypass on PUT/POST/clone",
         "url": "https://github.com/celigo/resource-management/pull/7549",
         "isDraft": false,
-        "updatedAt": "2026-12-18T14:12:02Z"
+        "updatedAt": "2026-12-21T01:52:11Z"
       },
       "waitingOn": [
         "unknown"
