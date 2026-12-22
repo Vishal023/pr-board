@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T20:22:40.417Z",
-  "generatedIst": "22/12/2026, 01:52:40 IST",
+  "generatedAt": "2026-12-22T10:37:02.057Z",
+  "generatedIst": "22/12/2026, 16:07:02 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -9,10 +9,10 @@
   "summary": {
     "outboundPosts": 3,
     "outboundOpenPrs": 4,
-    "inbound": 16,
+    "inbound": 14,
     "authoredUnwatched": 11,
     "waitingOnMe": 6,
-    "waitingOnOthers": 13,
+    "waitingOnOthers": 11,
     "drafts": 12
   },
   "outbound": [
@@ -90,7 +90,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T07:21:44Z",
-          "mergeable": "CONFLICTING",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
             "Vishal023": "COMMENTED"
@@ -115,7 +115,7 @@
           "author": "Vishal023",
           "reviewDecision": "REVIEW_REQUIRED",
           "updatedAt": "2026-12-15T08:17:07Z",
-          "mergeable": "MERGEABLE",
+          "mergeable": "UNKNOWN",
           "humanReviews": {
             "celigo-atul": "CHANGES_REQUESTED",
             "Vishal023": "COMMENTED"
@@ -177,39 +177,6 @@
     {
       "kind": "inbound",
       "pr": {
-        "key": "celigo/resource-management#7595",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7595,
-        "title": "IO-250986: apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
-        "url": "https://github.com/celigo/resource-management/pull/7595",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-21T20:00:22Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "vineetbro": "DISMISSED",
-          "AbinMadathil07": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-250986",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "Abin Madathil",
-      "vishalReview": "APPROVED 6412211570 at f33c6ccf",
-      "openComments": [],
-      "slackUrl": null,
-      "isDraft": false,
-      "hold": null
-    },
-    {
-      "kind": "inbound",
-      "pr": {
         "key": "celigo/resource-management#7386",
         "owner": "celigo",
         "repo": "resource-management",
@@ -221,7 +188,7 @@
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
         "updatedAt": "2026-12-21T05:51:45Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
@@ -254,7 +221,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -387,7 +354,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -461,7 +428,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -492,7 +459,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -556,7 +523,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -628,7 +595,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -692,42 +659,6 @@
       "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1796801717410789",
       "isDraft": false,
       "hold": "owner_paused"
-    },
-    {
-      "kind": "inbound",
-      "pr": {
-        "key": "celigo/resource-management#7521",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7521,
-        "title": "IO-249846: Require destination manage for cross-env flow/API clone [NoAutoMerge]",
-        "url": "https://github.com/celigo/resource-management/pull/7521",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Muralidhar-Celigo",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-19T08:26:15Z",
-        "mergeable": "CONFLICTING",
-        "humanReviews": {
-          "Muralidhar-Celigo": "COMMENTED",
-          "vineetbro": "APPROVED",
-          "Vishal023": "APPROVED",
-          "vbharath2809": "COMMENTED"
-        },
-        "live": true
-      },
-      "story": "IO-249846",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249846",
-      "status": "APPROVED",
-      "awaiting": "merge",
-      "author": "Muralidhar Reddy",
-      "vishalReview": "APPROVED 6408736977 at 961ba52 (owner override; nit+CI in body)",
-      "openComments": [
-        "Nit: callback last param (non-blocking, mentioned in approve)"
-      ],
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797576015970229",
-      "isDraft": false,
-      "hold": null
     }
   ],
   "authoredUnwatched": [
@@ -825,7 +756,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T07:21:44Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Vishal023": "COMMENTED"
@@ -862,7 +793,7 @@
         "author": "Vishal023",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T08:17:07Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "celigo-atul": "CHANGES_REQUESTED",
           "Vishal023": "COMMENTED"
@@ -930,7 +861,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-18T09:04:49Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "YouCanDoIt12": "APPROVED"
         },
@@ -959,7 +890,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-25T09:47:23Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "kanwersingh": "APPROVED",
           "Vishal023": "APPROVED"
@@ -1081,37 +1012,6 @@
       "slackPermalink": null
     },
     {
-      "jira": "IO-250986",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-250986",
-      "pr": {
-        "key": "celigo/resource-management#7595",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7595,
-        "title": "IO-250986: apply register-connections rule to IA install-step connection binding [NoAutoMerge]",
-        "url": "https://github.com/celigo/resource-management/pull/7595",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "AbinMadathil07",
-        "reviewDecision": "REVIEW_REQUIRED",
-        "updatedAt": "2026-12-21T20:00:22Z",
-        "mergeable": "MERGEABLE",
-        "humanReviews": {
-          "Vishal023": "COMMENTED",
-          "vineetbro": "DISMISSED",
-          "AbinMadathil07": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": null,
-      "slackPermalink": null
-    },
-    {
       "jira": "IO-247998",
       "jiraUrl": "https://celigo.atlassian.net/browse/IO-247998",
       "pr": {
@@ -1126,7 +1026,7 @@
         "author": "Muralidhar-Celigo",
         "reviewDecision": "APPROVED",
         "updatedAt": "2026-12-21T05:51:45Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Muralidhar-Celigo": "COMMENTED",
           "Vishal023": "APPROVED",
@@ -1157,7 +1057,7 @@
         "author": "celigo-atul",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-10T10:28:33Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "APPROVED",
@@ -1248,7 +1148,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1309,7 +1209,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-14T13:10:10Z",
-        "mergeable": "MERGEABLE",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1371,7 +1271,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-12-15T04:10:30Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "COMMENTED",
           "kanwersingh": "COMMENTED",
@@ -1386,38 +1286,6 @@
       "note": "4 open comment(s)",
       "slackUrl": null,
       "slackPermalink": null
-    },
-    {
-      "jira": "IO-249846",
-      "jiraUrl": "https://celigo.atlassian.net/browse/IO-249846",
-      "pr": {
-        "key": "celigo/resource-management#7521",
-        "owner": "celigo",
-        "repo": "resource-management",
-        "number": 7521,
-        "title": "IO-249846: Require destination manage for cross-env flow/API clone [NoAutoMerge]",
-        "url": "https://github.com/celigo/resource-management/pull/7521",
-        "state": "OPEN",
-        "isDraft": false,
-        "author": "Muralidhar-Celigo",
-        "reviewDecision": "APPROVED",
-        "updatedAt": "2026-12-19T08:26:15Z",
-        "mergeable": "CONFLICTING",
-        "humanReviews": {
-          "Muralidhar-Celigo": "COMMENTED",
-          "vineetbro": "APPROVED",
-          "Vishal023": "APPROVED",
-          "vbharath2809": "COMMENTED"
-        },
-        "live": true
-      },
-      "waitingOn": [
-        "merge"
-      ],
-      "mine": false,
-      "note": null,
-      "slackUrl": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797576015970229",
-      "slackPermalink": "https://celigo.enterprise.slack.com/archives/C0ABWSRC317/p1797576015970229"
     }
   ],
   "drafts": [
