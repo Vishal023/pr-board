@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T18:06:30.329Z",
-  "generatedIst": "22/12/2026, 23:36:30 IST",
+  "generatedAt": "2026-12-23T10:38:17.841Z",
+  "generatedIst": "23/12/2026, 16:08:17 IST",
   "source": {
     "patchUpdated": "2026-12-17 14:20 IST",
     "channel": "#pr-reviews",
@@ -354,7 +354,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
@@ -1148,7 +1148,7 @@
         "author": "app/cursor",
         "reviewDecision": "REVIEW_REQUIRED",
         "updatedAt": "2026-11-17T04:13:32Z",
-        "mergeable": "CONFLICTING",
+        "mergeable": "UNKNOWN",
         "humanReviews": {
           "Vishal023": "APPROVED",
           "kanwersingh": "APPROVED",
